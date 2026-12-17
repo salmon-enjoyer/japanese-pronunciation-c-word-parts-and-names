@@ -19,7 +19,7 @@
 
 **Sources:** every section says where its information comes from. The full list is in [Credits](#credits). Nothing is guessed: if no source has it, it says —. The topics come from the sources. The order of the sections is a recommendation.
 
-**Last updated:** December 15th, 2026
+**Last updated:** December 17th, 2026
 
 > [!TIP]
 > For counters and suffixes, read the general patterns first: [12.5 General Patterns](#125-general-patterns) and [14.6 General Patterns](#146-general-patterns).
@@ -65,7 +65,7 @@
 
 | Section | Covers | Status |
 |---|---|---|
-| [12. Counters](#12-counters) | How the pitch falls when you count things | ✅ 586 entries |
+| [12. Counters](#12-counters) | How the pitch falls when you count things | ✅ 614 entries |
 | [13. Prefixes](#13-prefixes) | What a word beginning does to the pitch | ✅ Filled in |
 | [14. Suffixes](#14-suffixes) | What a word ending does to the pitch | ✅ 1292 entries |
 | [15. Honorifics](#15-honorifics) | What お, ご, み, おん and ぎょ do to the pitch | ✅ 1,963 words |
@@ -73,7 +73,7 @@
 
 **Jump inside the sections**
 
-**[12. Counters](#12-counters):** [12.1 Animals](#121-animals) (5) · [12.2 Everything Else](#122-everything-else) (353) · [12.3 ～つ](#123-つ) (10) · [12.4 ～人](#124-人) (20) · [12.5 General Patterns](#125-general-patterns) (6) · [12.6 Numbers and Measurement](#126-numbers-and-measurement) (92) · [12.7 ～十](#127-十) (18) · [12.8 ～百](#128-百) (9) · [12.9 Time and Date](#129-time-and-date) (6) · [12.10 ～年](#1210-年) (20) · [12.11 ～日](#1211-日) (34) · [12.12 ～月](#1212-月) (13) · [12.13 More counter rules](#1213-more-counter-rules)
+**[12. Counters](#12-counters):** [12.1 Animals](#121-animals) (5) · [12.2 Everything Else](#122-everything-else) (353) · [12.3 ～つ](#123-つ) (10) · [12.4 ～人](#124-人) (20) · [12.5 General Patterns](#125-general-patterns) (6) · [12.6 Numbers and Measurement](#126-numbers-and-measurement) (92) · [12.7 ～十](#127-十) (31) · [12.8 ～百](#128-百) (9) · [12.9 Time and Date](#129-time-and-date) (6) · [12.10 ～年](#1210-年) (20) · [12.11 ～日](#1211-日) (35) · [12.12 ～月](#1212-月) (13) · [12.13 More counter rules](#1213-more-counter-rules)
 
 **[13. Prefixes](#13-prefixes):** [13.1 General patterns](#131-general-patterns) · [13.2 今〜](#132-今) · [13.3 先〜 and 前〜](#133-先-and-前) · [13.4 毎〜](#134-毎) · [13.5 来〜](#135-来)
 
@@ -90,8 +90,8 @@
 > [!NOTE]
 > - **＼ at the start** means the drop comes just before the counter or suffix.
 > - **⚠ entries** show only the reading, because no source gives an accent for the entry on its own.
-> - **Counters follow NotOrange's layout:** one rule per counter, and only the numbers that break it are listed. Nothing listed = the sources give no exceptions.
-> - **Sound changes** lists only the numbers where the reading shifts (三匹 さ＼んびき). 10 is shown as じゅっ; じっ is also correct.
+> - **Counters:** the Accent column shows how most numbers sound with the counter, and only the numbers that break the pattern are listed. Every number from 1 up is in [COUNTERS.md](COUNTERS.md) and [COUNTERS-11-AND-UP.md](COUNTERS-11-AND-UP.md).
+> - **“2nd”, “3rd”** after a dictionary: it lists this accent second or third. Its main accent has no number. **“also”** (NHK only): accepted, but NHK prefers another form. **“by use”:** the accent depends on the meaning.
 
 ---
 
@@ -99,9 +99,20 @@
 
 - **Use the rule with any number:** 個 is ＼こ, so 二個 is に＼こ.
 - **The drop can't sit on ん, っ or ー (or the う of きゅう and じゅう).** It moves one kana back: 三個 さ＼んこ, 一個 い＼っこ, 九個 きゅ＼うこ.
-- **◯っ◯◯ words drop at the end:** 一匹 いっぴき＼, 一冊 いっさつ＼. These aren't listed as exceptions.
-- **Bigger numbers split into blocks,** each with its own accent: 2022年 にせ＼ん・に＼じゅう・に＼ねん.
-- **十 joins the next block flat:** 315個 さ＼んびゃく・じゅうご＼こ.
+- **◯っ◯◯ words usually drop at the end:** 一匹 いっぴき＼, 一冊 いっさつ＼.
+- **Bigger numbers split into blocks,** each with its own accent: 2022年 にせ＼ん に＼じゅう に＼ねん. The space shows where a new block starts.
+- **Some number words go flat when used as an adverb.** These are the ones that drop at the end, or end in a long vowel, ん or a vowel pair: ついたち＼ “the 1st”, but ついたち￣ 開店する “opens on the 1st”.
+- **15 before a short counter has two accents.** NHK gives two blocks first (15年 じゅ＼う ごねん￣), then one block with an early drop (じゅ＼うごねん). 14 and 19 sometimes do the same.
+- **Every number is in its own file:** [1 to 10 and 何](COUNTERS.md) · [11 and up](COUNTERS-11-AND-UP.md).
+
+**How to read the tables below:**
+
+- **Accent** shows how most of the numbers 2–10 sound with this counter. ＼ひき means “drop right before ひき”. (NHK) means it comes from NHK's counting table.
+- If no table exists, **Accent** shows a number word that a dictionary prints, such as 一案. ⚠ means no dictionary has one.
+- **Exceptions** lists the numbers that break the pattern or change their sound. **(also)** = NHK accepts this form but prefers the one before it.
+- **“counts: … (Tofugu)”** is from Tofugu's list. All other meanings are from JMdict.
+
+<sub>Sources: NHK appendix, pp. 51–52; NotOrange</sub>
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -111,15 +122,20 @@
 
 ### 12.1 Animals
 
-| Card | Accent | Meaning | Examples and notes |
+Most animal counters drop right before the counter: 二頭 に＼とう.
+
+| Counter | Accent | Meaning | Examples and notes |
 |---|---|---|---|
-| ～羽 | ＼わ | birds; also rabbits | Sound changes: 3 さ＼んば, 10 じゅ＼っぱ, 何 な＼んば |
-| ～匹 | ＼ひき | small animals, fish and insects | Sound changes: 1 いっぴき＼, 3 さ＼んびき, 6 ろっぴき＼, 8 はっぴき＼, 10 じゅっぴき＼, 何 な＼んびき |
-| ～頭 | ＼とう | large animals (cows, horses, elephants) | Sound changes: 1 い＼っとう, 8 は＼っとう, 10 じゅ＼っとう |
-| ～兎 | ＼と | rabbits | Sound changes: 1 いっと |
-| ～体・たい (counter) | ＼たい | statues, dolls and bodies | **一体・いったい￣ when meaning 'the heck'**<br>Sound changes: 1 い＼ったい, 10 じゅ＼ったい |
+| ～羽 | ＼わ (NHK) | counter for birds or rabbits<br>counts: birds; also rabbits (Tofugu) | Exceptions: 3 さ＼んば / さ＼んわ (also), 6 ろく＼わ / ろ＼っぱ (also), 7 なな＼わ / しち＼わ (also), 8 はち＼わ / は＼っぱ (also), 10 じ＼っぱ / じゅ＼っぱ / じゅ＼うわ, 何 な＼んば / な＼んわ |
+| ～匹 | ＼ひき (NHK) | counter for small animals / counter for rolls of cloth (two han in size)<br>counts: small animals, fish and insects (Tofugu) | Exceptions: 1 いっぴき＼, 3 さ＼んびき, 6 ろっぴき＼ / ろく＼ひき (also), 8 はっぴき＼ / はち＼ひき (also), 10 じっぴき＼ / じゅっぴき＼, 何 な＼んびき<br>Other dictionaries: 一匹 いっぴき＼ (大辞泉, 三省堂, 新明解) / いっぴき￣ (新明解 as an adverb) |
+| ～頭 | ＼とう (NHK) | counter for large animals (e.g. head of cattle); counter for insects in a collection; counter for helmets, masks, etc.<br>counts: large animals (cows, horses, elephants) (Tofugu) | Exceptions: 1 い＼っとう, 8 は＼っとう / はち＼とう (also), 10 じ＼っとう / じゅ＼っとう<br>Other dictionaries: 一頭 い＼っとう (大辞泉, 三省堂) |
+| ～兎 | ＼と (NotOrange) | counts: rabbits (Tofugu) | 一兎 い＼っと (新明解)<br>二兎 に＼と (大辞泉, 三省堂, 新明解) |
+| ～体・たい (counter) | ＼たい (NHK) | counter for humanoid forms (e.g. dolls, statues, corpses, etc.)<br>counts: statues, dolls and bodies (Tofugu) | Exceptions: 1 い＼ったい, 8 はち＼たい / は＼ったい (also), 10 じ＼ったい / じゅ＼ったい<br>Other dictionaries: 一体 い＼ったい (大辞泉 by use, 三省堂 by use, 新明解 by use) / いったい￣ (大辞泉 by use, 三省堂 by use, 新明解 by use)<br>一体 いったい￣ when it means “the heck” (三省堂, 新明解, NotOrange) |
 
 ### 12.2 Everything Else
+
+The main rule: most counters drop right before the counter (二冊 に＼さつ). Counters of two or more kanji, and katakana counters, usually drop after their own first kana (三種類 さんしゅ＼るい, 二セット にセ＼ット).
+
 
 **Jump to:** [あ](#r12-2-あ) · [か](#r12-2-か) · [さ](#r12-2-さ) · [た](#r12-2-た) · [な](#r12-2-な) · [は](#r12-2-は) · [ま](#r12-2-ま) · [や](#r12-2-や) · [ら](#r12-2-ら) · [わ](#r12-2-わ)
 
@@ -127,709 +143,745 @@
 
 #### あ row
 
-| Card | Accent | Meaning | Examples and notes |
+| Counter | Accent | Meaning | Examples and notes |
 |---|---|---|---|
-| ～アイテム | ⚠ あいてむ | items | — |
-| ～握 | ⚠ あく | handfuls | — |
-| ～アクセス | ⚠ あくせす | page views, hits | — |
-| ～案・あん (counter) | ⚠ あん | proposals, plans and ideas | 一案 いちあん￣ |
-| ～色・いろ (counter) | ＼いろ | colors | 一色 ひと＼いろ<br>三色 み＼いろ<br>七色 なな＼いろ<br>十色 と＼いろ |
-| ～院・いん (counter) | ⚠ いん | hospitals, clinics, temples | 両院 りょういん￣ / りょ＼ういん |
-| ～重・え | ＼え | -fold, layers, as of petals or eyelids | 一重 ひと＼え<br>三重 み＼え<br>七重 なな＼え |
-| ～駅・えき (counter) | ⚠ えき | train stations, bus stations | — |
-| ～枝 | ⚠ えだ | branches with flowers, fruit or leaves | 一枝 ひと＼えだ |
-| ～園・えん (counter) | ⚠ えん | kindergartens, zoos, parks and farms | — |
-| ～折り | ⚠ おり | folds; food packed in folded boxes | 一折り ひと＼おり |
-| ～音・おん (counter) | ⚠ おん | sounds, syllables and musical notes | — |
+| ～アイテム | ⚠ あいてむ | item | — |
+| ～握 | 一握 いちあく￣ (新明解) | counts: handfuls (Tofugu) | — |
+| ～アクセス | ⚠ あくせす | counts: page views, hits (Tofugu) | — |
+| ～案・あん (counter) | 一案 いち＼あん (NHK by use) / いちあん￣ (NHK by use, 三省堂, 新明解) | idea; plan; proposal; suggestion; (government) bill | — |
+| ～色・いろ (counter) | ＼いろ (NotOrange) | colour; color; hue; tint; tinge; shade | 一色 ひと＼いろ (NHK, 大辞泉, 三省堂)<br>二色 ふた＼いろ (新明解)<br>三色 み＼いろ (NHK)<br>七色 なな＼いろ (NHK, 大辞泉, 三省堂, 新明解)<br>十色 と＼いろ (NHK) |
+| ～院・いん (counter) | 一院 いちいん￣ (大辞泉, 新明解) / いち＼いん (三省堂, 新明解 2nd) | counts: hospitals, clinics, temples (Tofugu) | 二院 にいん￣ (大辞泉) / に＼いん (新明解)<br>両院 りょういん￣ (NHK, 大辞泉, 三省堂, 新明解) / りょ＼ういん (NHK 2nd) |
+| ～重・え | ＼え (pattern of the words on the right) | -fold; -ply<br>counts: -fold, layers, as of petals or eyelids (Tofugu) | 一重 ひと＼え (NHK, 大辞泉, 三省堂, 新明解)<br>二重 ふた＼え (NHK, 大辞泉, 三省堂, 新明解) / ふたえ＼ (NHK 2nd)<br>三重 み＼え (NHK, 大辞泉)<br>七重 なな＼え (NHK, 大辞泉, 三省堂, 新明解)<br>八重 や＼え (NHK, 大辞泉, 三省堂, 新明解) / やえ＼ (NHK 2nd)<br>千重 ち＼え (新明解)<br>幾重 い＼くえ (NHK, 大辞泉, 三省堂, 新明解) |
+| ～駅・えき (counter) | ⚠ えき | counter for railway stations and bus stations<br>counts: train stations, bus stations (Tofugu) | — |
+| ～枝 | 一枝 ひと＼えだ (NHK) | counts: branches with flowers, fruit or leaves (Tofugu) | — |
+| ～園・えん (counter) | ⚠ えん | counts: kindergartens, zoos, parks and farms (Tofugu) | — |
+| ～折り | 一折り ひと＼おり (NHK) | counter for folded items / counter for items (esp. food) packed in an oribako<br>counts: folds; food packed in folded boxes (Tofugu) | — |
+| ～音・おん (counter) | ⚠ おん | counts: sounds, syllables and musical notes (Tofugu) | — |
 
 <a name="r12-2-か"></a>
 
 #### か row
 
-| Card | Accent | Meaning | Examples and notes |
+| Counter | Accent | Meaning | Examples and notes |
 |---|---|---|---|
-| ～価・か (counter) | ＼か | valence | — |
-| ～課・か (counter) | ＼か | lessons in a textbook; sections of an office | Sound changes: 1 い＼っか, 6 ろ＼っか, 10 じゅ＼っか |
-| ～果 | ⚠ か | fruit | — |
-| ～階 | かい￣ | floors of a building | Sound changes: 1 いっかい￣, 3 さんがい￣, 6 ろっかい￣, 10 じゅっかい￣, 何 なんがい￣ |
-| ～海・かい (counter) | ⚠ かい | seas and oceans | 四海 しか＼い |
-| ～回 | かい￣<br>か＼い | number of times something happens | かい￣ for when it’s an adverb<br>か＼い for when it’s a noun<br>何回・な＼んかい<br>なんか＼い<br>なんかい￣<br>Sound changes: 1 いっか＼い, 6 ろっか＼い, 10 じゅっか＼い |
-| ～回忌 | か＼いき | anniversaries of a death | Sound changes: 1 いっか＼いき |
-| ～階級・かいきゅう (counter) | か＼いきゅう | ranks and classes | Sound changes: 6 ろっか＼いきゅう, 10 じゅっか＼いきゅう |
+| ～価・か (counter) | ＼か (NotOrange) | valence; valency | 一価 い＼っか (大辞泉) |
+| ～課・か (counter) | ＼か (NHK) | counter for lessons and chapters (of a book)<br>counts: lessons in a textbook; sections of an office (Tofugu) | Exceptions: 1 い＼っか, 6 ろ＼っか, 10 じ＼っか / じゅ＼っか |
+| ～果 | ⚠ か | counter for pieces of fruit | — |
+| ～階 | かい￣ (NHK) | counter for storeys and floors of a building | Exceptions: 1 いっかい￣, 3 さんがい￣, 6 ろっかい￣, 8 はちかい￣ / はっかい￣ (also), 10 じっかい￣ / じゅっかい￣, 何 なんがい￣ / なんかい￣ (also)<br>Other dictionaries: 一階 いっかい￣ (大辞泉, 三省堂, 新明解); 二階 にかい￣ (大辞泉, 三省堂, 新明解); 三階 さんがい￣ (大辞泉) |
+| ～海・かい (counter) | 四海 しか＼い (NHK, 三省堂, 新明解) / しかい￣ (大辞泉) / し＼かい (新明解 2nd) | counts: seas and oceans (Tofugu) | — |
+| ～回 | か＼い (NHK) | counter for occurrences<br>counts: number of times something happens (Tofugu) | Exceptions: 1 いっか＼い, 4 よんか＼い / よ＼んかい, 6 ろっか＼い, 7 ななか＼い / なな＼かい, 8 はちか＼い / はっか＼い (also), 9 きゅうか＼い / きゅ＼うかい, 10 じっか＼い / じゅっか＼い, 何 な＼んかい / なんか＼い<br>Other dictionaries: 一回 いっか＼い (三省堂, 新明解) / いっかい￣ (大辞泉, 新明解 2nd); 九回 きゅうか＼い (大辞泉) / きゅ＼うかい (大辞泉 2nd); 何回 な＼んかい (大辞泉 2nd, 新明解) / なんか＼い (大辞泉); 数回 すうかい￣ (大辞泉 3rd) / す＼うかい (大辞泉) / すうか＼い (大辞泉 2nd)<br>Flat when used as an adverb: 一回 いっかい￣ (新明解), 何回 なんかい￣ (NHK, NotOrange) |
+| ～回忌 | か＼いき (NHK) | death anniversary; anniversary of a person's death | Exceptions: 1 いっか＼いき, 7 しちか＼いき / ななか＼いき (also)<br>Also in NHK's table: 一周忌 いっしゅ＼うき<br>Other dictionaries: 一回忌 いっか＼いき (大辞泉, 三省堂, 新明解); 三回忌 さんか＼いき (大辞泉, 三省堂, 新明解); 七回忌 しちか＼いき (大辞泉, 新明解) |
+| ～階級・かいきゅう (counter) | か＼いきゅう (NHK) | counts: ranks and classes (Tofugu) | Exceptions: 1 いちか＼いきゅう / いっか＼いきゅう (also), 6 ろっか＼いきゅう / ろくか＼いきゅう (also), 10 じっか＼いきゅう / じゅっか＼いきゅう |
 | ～回線 | ⚠ かいせん | circuit; line | — |
-| ～画・かく | ⚠ かく | strokes in a kanji; plots of land | Sound changes: 1 いっかく |
-| ～角・かく (counter) | ⚠ かく | horns, antlers; official documents | 一角 いっかく￣ / いっかく＼<br>三角 さ＼んかく<br>四角 しかく＼<br>五角 ご＼かく / ごかく＼<br>Sound changes: 6 ろっかく＼ |
-| ～片・かけ | ⚠ かけ | broken-off bits, such as garlic cloves | — |
-| ～欠片 | か＼けら | fragments and broken pieces | 一欠片 ひとか＼けら / ひと＼かけら |
-| ～箇国 | ⚠ かこく | countries | Sound changes: 1 いっか＼こく, 6 ろっか＼こく, 10 じゅっか＼こく |
-| ～籠 | ⚠ かご | basket (shopping, etc.); hamper | — |
-| ～重ね | か＼さね | stacked layers | 一重ね ひとか＼さね<br>三重ね みか＼さね |
-| ～箇所 | か＼しょ | place; point | Sound changes: 1 いっか＼しょ, 6 ろっか＼しょ, 10 じゅっか＼しょ |
-| ～か条 | か＼じょう | articles, clauses | Sound changes: 1 いっか＼じょう, 6 ろっか＼じょう, 10 じゅっか＼じょう |
+| ～画・かく | 一画 いっかく＼ (大辞泉, 新明解) / いっかく￣ (三省堂, 新明解 2nd) | stroke (of a kanji)<br>counts: strokes in a kanji; plots of land (Tofugu) | — |
+| ～角・かく (counter) | 三角 さ＼んかく (NHK, 大辞泉, 三省堂, 新明解) | counts: horns, antlers; official documents (Tofugu) | 四角 しかく＼ (NHK, 大辞泉, 三省堂, 新明解)<br>五角 ご＼かく (NHK) / ごかく＼ (NHK 2nd) / ごかく￣ (大辞泉)<br>六角 ろっかく＼ (NHK, 新明解)<br>八角 はっかく＼ (NHK by use, 新明解) / はっかく￣ (NHK by use, 大辞泉, 三省堂) |
+| ～片・かけ | ⚠ かけ | counts: broken-off bits, such as garlic cloves (Tofugu) | — |
+| ～欠片 | か＼けら (pattern of the words on the right) | fragment; broken piece; chip; splinter; shard | 一欠片 ひとか＼けら (NHK) / ひと＼かけら (NHK 2nd) |
+| ～箇国 | か＼こく (NHK) | counter for countries | Exceptions: 1 いっか＼こく, 6 ろっか＼こく, 8 はちか＼こく / はっか＼こく (also), 10 じっか＼こく / じゅっか＼こく |
+| ～籠 | ⚠ かご | basket (shopping, etc.); hamper; cage | — |
+| ～重ね | か＼さね (pattern of the words on the right) | counter for things that are stacked, piled up (or layered, etc.) | 一重ね ひとか＼さね (NHK)<br>二重ね ふたか＼さね (NHK)<br>三重ね みか＼さね (NHK) |
+| ～箇所 | か＼しょ (NHK) | counter for places, parts, passages, etc.<br>counts: place; point (Tofugu) | Exceptions: 1 いっか＼しょ, 6 ろっか＼しょ, 8 はちか＼しょ / はっか＼しょ (also), 10 じっか＼しょ / じゅっか＼しょ |
+| ～か条 | か＼じょう (NHK) | item; article; clause; section; point | Exceptions: 1 いっか＼じょう, 6 ろっか＼じょう, 7 ななか＼じょう / しちか＼じょう (also), 8 はちか＼じょう / はっか＼じょう (also), 10 じっか＼じょう / じゅっか＼じょう |
 | ～河川 | ⚠ かせん | rivers | — |
-| ～家族・かぞく (counter) | か＼ぞく | families | Sound changes: 6 ろっか＼ぞく, 10 じゅっか＼ぞく |
-| ～方・かた (counter) | ⚠ かた | people (formal) | 三方 みかた￣<br>一方 ひとかた |
-| ～塊 | か＼たまり | lumps, chunks and masses | 一塊 ひとか＼たまり / ひと＼かたまり |
-| ～カット | ⚠ かっと | cuts of film; pieces of fruit or cake; small illustrations | — |
-| ～カップ | か＼っぷ | cups | Sound changes: 10 じゅっか＼っぷ |
-| ～株・かぶ (counter) | ＼かぶ | rooted plants and stumps; company shares | Sound changes: 6 ろ＼っかぶ, 10 じゅ＼っかぶ |
-| ～瓶・かめ | ⚠ かめ | earthenware pots, jars and vases | — |
-| ～カラー | ⚠ からー | colors | — |
-| ～巻 | ＼かん | volumes in a series; scrolls and reels | Sound changes: 1 い＼っかん, 6 ろ＼っかん, 8 also はっか＼ん, 10 じゅ＼っかん |
-| 〜貫 | ＼かん | pieces of sushi; an old unit of weight | NHK lists か＼ん first for 1–3, 5, 6, 8 and 10<br>Sound changes: 1 いっか＼ん, 3 さんが＼ん, 6 ろっか＼ん, 8 also は＼っかん, 10 じゅっか＼ん, 何 な＼んがん |
-| ～缶 | ＼かん | cans and tins | Sound changes: 6 ろ＼っかん, 10 じゅ＼っかん |
-| ～冠 | ⚠ かん | wins, championships | 三冠 さんかん￣ |
-| ～館・かん (counter) | ⚠ かん | (large) building; public building | — |
-| ～カートン | ⚠ かーとん | cartons | — |
-| ～画素 | ⚠ がそ | pixels | — |
-| ～機・き (counter) | ＼き | counter for aircraft | Sound changes: 1 い＼っき, 6 ろ＼っき, 10 じゅ＼っき |
-| ～基 | ＼き | counter for installed or mounted objects (e.g. stone lanterns, gravestones, satellites) | Sound changes: 1 い＼っき, 6 ろ＼っき, 10 じゅ＼っき |
-| ～騎 | ＼き | warriors on horseback, horses | Sound changes: 1 い＼っき, 6 ろ＼っき, 10 じゅ＼っき |
-| ～掬 | ⚠ きく | handfuls of water or other liquids | 一掬 いっきく￣ |
-| ～機種 | き＼しゅ | device models | Sound changes: 6 ろっき＼しゅ, 10 じゅっき＼しゅ |
-| ～客・きゃく (counter) | ＼きゃく | bowls, cups and cushions brought out for guests | 8客・はちきゃく＼ / はち＼きゃく<br>Sound changes: 1 いっきゃく＼, 6 ろっきゃく＼, 10 じゅっきゃく＼ |
-| ～脚 | ＼きゃく | counter for chairs or seats | 8脚・はちきゃく＼ / はち＼きゃく<br>Sound changes: 1 いっきゃく＼, 6 ろっきゃく＼, 10 じゅっきゃく＼ |
-| ～級・きゅう (counter) | きゅう￣ | grades and levels, as in tests and school | Sound changes: 1 いっきゅう￣, 6 ろっきゅう￣, 10 じゅっきゅう￣ |
-| ～球 | きゅう￣ | pitches in baseball; bulbs | Sound changes: 1 いっきゅう￣, 6 ろっきゅう￣, 10 じゅっきゅう￣ |
-| ～球目 | きゅうめ＼ | — | Sound changes: 1 いっきゅうめ＼, 6 ろっきゅうめ＼, 10 じゅっきゅうめ＼ |
-| ～橋・きょう (counter) | ⚠ きょう | bridges | — |
-| ～曲・きょく (counter) | ＼きょく | songs and pieces of music | Sound changes: 1 いっきょく＼, 6 ろっきょく＼, 8 also は＼っきょく, 10 じゅっきょく＼ |
-| ～局・きょく (counter) | ＼きょく | games of go and shogi | Sound changes: 1 いっきょく＼, 6 ろっきょく＼, 8 also は＼っきょく, 10 じゅっきょく＼ |
-| ～切れ | ＼きれ | slices and cut pieces of food | Sound changes: 6 ろ＼っきれ, 10 じゅ＼っきれ |
-| ～斤 | ＼きん | loaves of bread | Sound changes: 1 い＼っきん, 6 ろ＼っきん, 10 じゅ＼っきん |
-| ～金・きん (counter) | ⚠ きん | karats of gold purity | — |
-| ～行・ぎょう (counter) | ＼ぎょう | lines of text | — |
-| ～句・く (counter) | ＼く | haiku | Sound changes: 1 い＼っく, 6 ろ＼っく, 8 は＼っく, 10 じゅ＼っく |
-| ～区・く (counter) | ＼く | ward; borough | Sound changes: 1 い＼っく, 6 ろ＼っく, 10 じゅ＼っく |
-| ～区画 | く＼かく | plots and blocks of land | Sound changes: 6 ろっく＼かく, 10 じゅっく＼かく |
-| ～区間 | く＼かん | section (of track, etc.); segment | Sound changes: 6 ろっく＼かん, 10 じゅっく＼かん |
-| ～串 | ⚠ くし | skewers of food | — |
-| ～癖・くせ | ⚠ くせ | quirks and peculiarities | 一癖 ひと＼くせ<br>七癖 なな＼くせ |
-| ～口・くち (counter) | ＼くち | bites, sips | Sound changes: 6 ろっくち＼, 8 はっくち＼, 10 じゅ＼っくち |
-| ～組・くみ | ＼くみ | sets, pairs and groups | Sound changes: 6 ろ＼っくみ, 10 じゅ＼っくみ |
-| ～クラス | く＼らす | classes | Sound changes: 6 ろっく＼らす, 10 じゅっく＼らす |
-| ～クール | ⚠ くーる | a TV season of about three months | — |
-| ～グループ | ぐる＼ーぷ | groups | — |
-| ～軍・ぐん (counter) | ⚠ ぐん | armies; team levels in sports | 一軍 いちぐん￣<br>三軍 さんぐん￣<br>両軍 りょうぐん￣ |
-| ～景 | ⚠ けい | views; scenes in a play | 三景 さんけい￣ / さ＼んけい |
-| ～系統 | け＼いとう | systems | Sound changes: 6 ろっけ＼いとう, 10 じゅっけ＼いとう |
-| ～桁 | ＼けた | digits in a number | Sound changes: 6 ろ＼っけた, 10 じゅ＼っけた |
-| ～軒 | ＼けん | houses, shops and restaurants | Sound changes: 1 い＼っけん, 3 さ＼んげん, 6 ろ＼っけん, 10 じゅ＼っけん, 何 な＼んげん |
-| ～件 | ＼けん | cases, matters, incidents, messages and contracts | Sound changes: 1 い＼っけん, 6 ろ＼っけん, 10 じゅ＼っけん |
-| ～鍵 | ⚠ けん | keys on a piano or keyboard | — |
-| ～限 | ⚠ げん | class periods at university | — |
-| ～ゲーム | ⚠ げーむ | games | — |
-| ～個 | ＼こ | things with a distinct shape or boundary | Sound changes: 1 い＼っこ, 6 ろ＼っこ, 10 じゅ＼っこ |
-| 〜戸 | ＼こ | houses and households | Sound changes: 1 い＼っこ, 6 ろ＼っこ, 10 じゅ＼っこ |
-| ～校・こう (counter) | ＼こう | schools | Sound changes: 1 い＼っこう, 6 ろ＼っこう, 10 じゅ＼っこう |
-| ～行・こう | ⚠ こう | banks; groups of people | 一行 いっこう￣ / いっこ＼う |
-| ～項 | ⚠ こう | clause; paragraph | Sound changes: 1 いっこう |
-| ～工程 | こ＼うてい | process; operation | Sound changes: 6 ろっこ＼うてい, 10 じゅっこ＼うてい |
-| ～項目 | こ＼うもく | item; heading | Sound changes: 6 ろっこ＼うもく, 10 じゅっこ＼うもく |
-| ～声・こえ | ⚠ こえ | voice; opinion (as expressed in words) | 一声 ひと＼こえ |
-| ～国・こく (counter) | ⚠ こく | countries | 四国 しこ＼く / し＼こく<br>両国 りょ＼うこく / りょうごく￣ |
-| ～言 | ＼こと | words, short remarks | e.g. 一言、二言<br>一言 ひと＼こと |
-| ～齣 | ⚠ こま | scenes; classes, lectures | 一齣 ひと＼こま |
-| ～語・ご (counter) | ＼ご | counter for words | — |
-| ～号・ごう (counter) | ＼ごう | issue, room, train and size numbers | — |
-| ～ゴール | ⚠ ごーる | goals | — |
+| ～家族・かぞく (counter) | か＼ぞく (NHK) | family | Exceptions: 1 いちか＼ぞく / ひとか＼ぞく / いっか＼ぞく (also), 2 ふたか＼ぞく / にか＼ぞく (also), 6 ろっか＼ぞく / ろくか＼ぞく (also), 10 じっか＼ぞく / じゅっか＼ぞく |
+| ～方・かた (counter) | 一方 ひと＼かた (三省堂, 新明解 by use) / ひとかた￣ (新明解 by use) | counts: people (formal) (Tofugu) | 二方 ふた＼かた (三省堂)<br>三方 さ＼んかた (三省堂) |
+| ～塊 | か＼たまり (pattern of the words on the right) | counts: lumps, chunks and masses (Tofugu) | 一塊 ひとか＼たまり (NHK, 大辞泉, 三省堂, 新明解) / ひと＼かたまり (NHK 2nd, 大辞泉 2nd, 新明解 2nd) |
+| ～カット | ⚠ かっと | counts: cuts of film; pieces of fruit or cake; small illustrations (Tofugu) | — |
+| ～カップ | カ＼ップ (NHK) | cup (drinking vessel, measure, brassiere, prize, etc.) | Exceptions: 1 いちカ＼ップ / ひとカ＼ップ, 2 にカ＼ップ / ふたカ＼ップ, 10 じっカ＼ップ / じゅっカ＼ップ |
+| ～株・かぶ (counter) | ＼かぶ (NHK) | stock; share / (clump of) roots; plant with attached roots or stem / strain (of bacteria, etc.)<br>counts: rooted plants and stumps; company shares (Tofugu) | Exceptions: 3 さ＼んかぶ / み＼かぶ (also), 6 ろ＼っかぶ, 10 じ＼っかぶ / じゅ＼っかぶ |
+| ～瓶・かめ | ⚠ かめ | earthenware pot | — |
+| ～カラー | ⚠ からー | color; colour | — |
+| ～巻 | ＼かん (NHK) | volume (of book); reel (of film) / scroll (of books or paintings); roll (paper, etc.)<br>counts: volumes in a series; scrolls and reels (Tofugu) | Exceptions: 1 い＼っかん / いっか＼ん, 2 に＼かん / にか＼ん, 3 さ＼んかん / さんか＼ん, 5 ご＼かん / ごか＼ん, 6 ろ＼っかん / ろっか＼ん, 8 はち＼かん / はちか＼ん / は＼っかん (also) / はっか＼ん, 10 じ＼っかん / じっか＼ん / じゅ＼っかん / じゅっか＼ん, 何 な＼んかん / なんか＼ん<br>Other dictionaries: 一巻 い＼っかん (大辞泉, 三省堂, 新明解 2nd) / いっか＼ん (新明解) |
+| 〜貫 | ＼かん / か＼ん (NHK) | counter for pieces of sushi<br>counts: pieces of sushi; an old unit of weight (Tofugu) | By number: 1 いっか＼ん / い＼っかん, 3 さんが＼ん / さ＼んがん / さんか＼ん (also) / さ＼んかん, 4 よ＼んかん, 6 ろっか＼ん / ろ＼っかん, 7 なな＼かん, 8 はちか＼ん / はち＼かん / はっか＼ん (also) / は＼っかん, 9 きゅ＼うかん, 10 じっか＼ん / じ＼っかん / じゅっか＼ん / じゅ＼っかん, 何 な＼んがん / なんが＼ん / な＼んかん (also) / なんか＼ん<br>Other dictionaries: 一貫 いっか＼ん (大辞泉 by use, 三省堂 by use, 新明解 by use) / いっかん￣ (大辞泉 by use, 三省堂 by use, 新明解 by use) / い＼っかん (大辞泉 2nd, 新明解 by use); 百貫 ひゃ＼っかん (大辞泉); 千貫 せ＼んがん (大辞泉) |
+| ～缶 | ＼かん (NHK) | can; tin | Exceptions: 1 ひと＼かん / い＼っかん (also), 2 ふた＼かん / に＼かん (also), 6 ろ＼っかん, 10 じ＼っかん / じゅ＼っかん |
+| ～冠 | 二冠 にかん￣ (三省堂) | counter for titles<br>counts: wins, championships (Tofugu) | 三冠 さんかん￣ (NHK, 大辞泉, 三省堂, 新明解) |
+| ～館・かん (counter) | ⚠ かん | (large) building; public building; hall | — |
+| ～カートン | ⚠ かーとん | carton (e.g. of cigarettes) | — |
+| ～画素 | ⚠ がそ | pixel; picture element | — |
+| ～機・き (counter) | ＼き (NHK) | counter for aircraft / counter for (remaining) lives | Exceptions: 1 い＼っき, 6 ろ＼っき, 8 はち＼き / は＼っき (also), 10 じ＼っき / じゅ＼っき |
+| ～基 | ＼き (NHK) | counter for installed or mounted objects (e.g. stone lanterns, gravestones, satellites) | Exceptions: 1 い＼っき, 6 ろ＼っき, 8 はち＼き / は＼っき (also), 10 じ＼っき / じゅ＼っき<br>Other dictionaries: 一基 い＼っき (大辞泉, 新明解) |
+| ～騎 | ＼き (NHK) | counter for horsemen<br>counts: warriors on horseback, horses (Tofugu) | Exceptions: 1 い＼っき, 6 ろ＼っき, 8 はち＼き / は＼っき (also), 10 じ＼っき / じゅ＼っき<br>Other dictionaries: 一騎 い＼っき (大辞泉, 三省堂, 新明解) |
+| ～掬 | 一掬 いっきく￣ (NHK, 大辞泉, 三省堂, 新明解) | counts: handfuls of water or other liquids (Tofugu) | — |
+| ～機種 | き＼しゅ (NHK) | model (of machine, device) / model of aircraft; type of aircraft | Exceptions: 6 ろっき＼しゅ, 10 じっき＼しゅ / じゅっき＼しゅ |
+| ～客・きゃく (counter) | ＼きゃく (NHK) | counter for containers used to entertain guests<br>counts: bowls, cups and cushions brought out for guests (Tofugu) | Exceptions: 1 いっきゃく＼, 6 ろっきゃく＼, 8 はちきゃく＼ / はち＼きゃく, 10 じっきゃく＼ / じゅっきゃく＼ |
+| ～脚 | ＼きゃく (NHK) | counter for chairs or seats | Exceptions: 1 いっきゃく＼, 6 ろっきゃく＼, 8 はちきゃく＼ / はち＼きゃく, 10 じっきゃく＼ / じゅっきゃく＼ |
+| ～級・きゅう (counter) | きゅう￣ (NHK) | (school) grade; year; class / kyu (junior rank in martial arts, go, shogi, etc.)<br>counts: grades and levels, as in tests and school (Tofugu) | Exceptions: 1 いっきゅう￣, 6 ろっきゅう￣, 8 はちきゅう￣ / はっきゅう￣ (also), 10 じっきゅう￣ / じゅっきゅう￣<br>Other dictionaries: 一級 いっきゅう￣ (大辞泉, 三省堂, 新明解) |
+| ～球 | きゅう￣ (NHK) | counter for pitches<br>counts: pitches in baseball; bulbs (Tofugu) | Exceptions: 1 いっきゅう￣, 6 ろっきゅう￣, 10 じっきゅう￣ / じゅっきゅう￣ |
+| ～球目 | きゅうめ＼ (NHK) | — | Exceptions: 1 いっきゅうめ＼, 6 ろっきゅうめ＼, 10 じっきゅうめ＼ / じゅっきゅうめ＼ |
+| ～橋・きょう (counter) | ⚠ きょう | counts: bridges (Tofugu) | — |
+| ～曲・きょく (counter) | ＼きょく (NHK) | composition; piece of music; song; track (on a record) | Exceptions: 1 いっきょく＼, 6 ろっきょく＼ / ろ＼っきょく, 8 はち＼きょく / はっきょく＼ (also) / は＼っきょく, 10 じっきょく＼ / じゅっきょく＼ |
+| ～局・きょく (counter) | ＼きょく (NHK) | game (of go, shogi, etc.) | Exceptions: 1 いっきょく＼, 6 ろっきょく＼ / ろ＼っきょく, 8 はち＼きょく / はっきょく＼ (also) / は＼っきょく, 10 じっきょく＼ / じゅっきょく＼ |
+| ～切れ | ＼きれ (NHK) | counter for scraps, pieces, etc.<br>counts: slices and cut pieces of food (Tofugu) | Exceptions: 3 み＼きれ / さ＼んきれ (also), 4 よ＼んきれ / よ＼きれ (also), 6 ろ＼っきれ, 10 じ＼っきれ / じゅ＼っきれ |
+| ～斤 | ＼きん (NHK) | loaf (of bread)<br>counts: loaves of bread (Tofugu) | Exceptions: 1 い＼っきん, 3 さ＼んきん / さ＼んぎん (also), 6 ろ＼っきん, 10 じ＼っきん / じゅ＼っきん, 何 な＼んきん / な＼んぎん (also) |
+| ～金・きん (counter) | ⚠ きん | karat (measure of purity of gold); carat | — |
+| ～行・ぎょう (counter) | ＼ぎょう (NHK) | line (of text); row; verse | Exceptions: 7 なな＼ぎょう / しち＼ぎょう (also) |
+| ～句・く (counter) | ＼く (NHK) | haiku; first 17 morae of a renga, etc. | Exceptions: 1 い＼っく, 6 ろ＼っく, 8 は＼っく / はち＼く (also), 10 じ＼っく / じゅ＼っく<br>Other dictionaries: 一句 い＼っく (大辞泉, 三省堂) |
+| ～区・く (counter) | ＼く (NHK) | ward; borough; city (in Tokyo) | Exceptions: 1 い＼っく, 6 ろ＼っく, 10 じ＼っく / じゅ＼っく |
+| ～区画 | く＼かく (NHK) | counts: plots and blocks of land (Tofugu) | Exceptions: 1 いちく＼かく / ひとく＼かく / いっく＼かく (also), 2 ふたく＼かく / にく＼かく (also), 6 ろっく＼かく, 10 じっく＼かく / じゅっく＼かく |
+| ～区間 | く＼かん (NHK) | section (of track, etc.); segment; dimension | Exceptions: 1 いちく＼かん / ひとく＼かん / いっく＼かん (also), 2 ふたく＼かん / にく＼かん (also), 6 ろっく＼かん, 10 じっく＼かん / じゅっく＼かん |
+| ～串 | ⚠ くし | counts: skewers of food (Tofugu) | — |
+| ～癖・くせ | 一癖 ひと＼くせ (NHK, 大辞泉, 三省堂, 新明解) | peculiarity; idiosyncrasy; mannerism; quirk | 七癖 なな＼くせ (NHK, 新明解) |
+| ～口・くち (counter) | ＼くち (NHK) | counter for mouthfuls, shares (of money) and stove burners / counter for swords, blades, etc.<br>counts: bites, sips (Tofugu) | Exceptions: 3 み＼くち / さ＼んくち (also), 4 よ＼くち / よ＼んくち, 6 ろっくち＼ / ろ＼っくち, 8 はっくち＼ / は＼っくち, 10 じ＼っくち / じっくち＼ / じゅ＼っくち / じゅっくち＼<br>Other dictionaries: 一口 ひと＼くち (大辞泉, 三省堂, 新明解) |
+| ～組・くみ | pairs of socks: ＼くみ (NHK)<br>school classes: ＼くみ (NHK) | group (of people); party; team; crew / set (of items); assortment; deck (of cards); pack<br>counts: sets, pairs and groups (Tofugu) | pairs of socks: Exceptions: 3 さ＼んくみ / み＼くみ (also), 4 よ＼んくみ / よ＼くみ (also), 6 ろ＼っくみ, 10 じ＼っくみ / じゅ＼っくみ<br>school classes: Exceptions: 1 いち＼くみ / いちく＼み, 6 ろ＼っくみ, 10 じ＼っくみ / じゅ＼っくみ<br>Other dictionaries: 一組 ひと＼くみ (三省堂) |
+| ～クラス | ク＼ラス (NHK) | class (group of students) | Exceptions: 1 いちク＼ラス / ひとク＼ラス / ひと＼クラス, 2 にク＼ラス / ふたク＼ラス / ふた＼クラス, 6 ろっク＼ラス, 8 はちク＼ラス / はっク＼ラス (also), 10 じっク＼ラス / じゅっク＼ラス |
+| ～クール | ⚠ くーる | counts: a TV season of about three months (Tofugu) | — |
+| ～グループ | グル＼ープ (NHK) | group (usu. of people) | Exceptions: 1 いちグル＼ープ / ひとグル＼ープ (also), 2 にグル＼ープ / ふたグル＼ープ (also) |
+| ～軍・ぐん (counter) | 一軍 いちぐん￣ (NHK, 大辞泉, 三省堂, 新明解) | counts: armies; team levels in sports (Tofugu) | 二軍 にぐん￣ (NHK, 大辞泉, 三省堂, 新明解)<br>三軍 さんぐん￣ (NHK, 大辞泉, 三省堂, 新明解)<br>四軍 よんぐん￣ (三省堂)<br>両軍 りょうぐん￣ (NHK, 大辞泉, 三省堂, 新明解) |
+| ～景 | 三景 さんけい￣ (NHK, 大辞泉 2nd, 新明解) / さ＼んけい (NHK 2nd, 大辞泉) | counter for scenes (in a play)<br>counts: views; scenes in a play (Tofugu) | 八景 は＼っけい (大辞泉) / はっけい￣ (新明解) |
+| ～系統 | け＼いとう (NHK) | system | Exceptions: 6 ろっけ＼いとう / ろくけ＼いとう (also), 10 じっけ＼いとう / じゅっけ＼いとう |
+| ～桁 | ＼けた (NHK) | digit; decade; order of magnitude | Exceptions: 3 さ＼んけた / み＼けた, 4 よ＼んけた / よ＼けた (also), 6 ろ＼っけた, 8 はち＼けた / は＼っけた (also), 10 じ＼っけた / じゅ＼っけた<br>Other dictionaries: 一桁 ひと＼けた (三省堂); 二桁 ふた＼けた (三省堂, 新明解); 三桁 み＼けた (三省堂); 四桁 よ＼けた (三省堂) |
+| ～軒 | ＼けん (NHK) | counter for buildings (esp. houses)<br>counts: houses, shops and restaurants (Tofugu) | Exceptions: 1 い＼っけん, 3 さ＼んげん, 6 ろ＼っけん, 8 はち＼けん / は＼っけん (also), 10 じ＼っけん / じゅ＼っけん, 何 な＼んげん<br>Other dictionaries: 一軒 い＼っけん (大辞泉, 三省堂, 新明解) |
+| ～件 | ＼けん (NHK) | matter; affair; case; item; subject / counter for (received) emails, text messages, voicemail messages, etc. / counter for accounts (on a website, email service, etc.)<br>counts: cases, matters, incidents, messages and contracts (Tofugu) | Exceptions: 1 い＼っけん, 6 ろ＼っけん, 8 はち＼けん / は＼っけん (also), 10 じ＼っけん / じゅ＼っけん |
+| ～鍵 | ⚠ けん | counts: keys on a piano or keyboard (Tofugu) | — |
+| ～限 | ⚠ げん | counter for (school) periods; nth period<br>counts: class periods at university (Tofugu) | — |
+| ～ゲーム | ⚠ げーむ | game | — |
+| ～個 | ＼こ (NHK) | counter for (small) things or pieces / counter for military units / counter for years (of age difference); counter for school-years<br>counts: things with a distinct shape or boundary (Tofugu) | Exceptions: 1 い＼っこ, 6 ろ＼っこ, 8 はち＼こ / は＼っこ (also), 10 じ＼っこ / じゅ＼っこ<br>Other dictionaries: 一個 い＼っこ (大辞泉, 三省堂, 新明解) |
+| 〜戸 | ＼こ (NHK) | counter for houses, households, apartments, etc. | Exceptions: 1 い＼っこ, 6 ろ＼っこ, 10 じ＼っこ / じゅ＼っこ<br>Other dictionaries: 一戸 い＼っこ (大辞泉, 三省堂, 新明解); 三戸 さ＼んこ (大辞泉); 万戸 ば＼んこ (大辞泉) |
+| ～校・こう (counter) | ＼こう (NHK) | school / proofreading; proof | Exceptions: 1 い＼っこう, 6 ろ＼っこう, 8 はち＼こう / は＼っこう (also), 10 じ＼っこう / じゅ＼っこう |
+| ～行・こう | 一行 いっこう￣ (NHK, 大辞泉, 三省堂, 新明解) / いっこ＼う (NHK 2nd, 大辞泉 2nd) | counter for banks / counter for groups or parties of people | — |
+| ～項 | 二項 にこう￣ (大辞泉) | clause; paragraph; item | — |
+| ～工程 | こ＼うてい (NHK) | process; operation; stage of a process; progress of work | Exceptions: 6 ろっこ＼うてい / ろくこ＼うてい (also), 10 じっこ＼うてい / じゅっこ＼うてい |
+| ～項目 | こ＼うもく (NHK) | item; heading; category; clause | Exceptions: 1 いちこ＼うもく / いっこ＼うもく (also) / ひとこ＼うもく, 2 にこ＼うもく / ふたこ＼うもく (also), 6 ろっこ＼うもく / ろくこ＼うもく (also), 10 じっこ＼うもく / じゅっこ＼うもく |
+| ～声・こえ | 一声 ひと＼こえ (NHK, 大辞泉, 三省堂, 新明解) | voice; opinion (as expressed in words); view; wish; attitude; will | — |
+| ～国・こく (counter) | 一国 いっこく＼ (NHK, 大辞泉, 三省堂, 新明解) / いっこく￣ (NHK 2nd, 新明解 2nd) | counts: countries (Tofugu) | 三国 さ＼んごく (NHK, 大辞泉, 三省堂, 新明解)<br>両国 りょ＼うこく (NHK, 三省堂, 新明解)<br>第三国 だ＼い さ＼んごく (NHK, 大辞泉 2nd, 三省堂, 新明解) / だいさ＼んごく (大辞泉) |
+| ～言 | ＼こと (NotOrange) | counts: words, short remarks (Tofugu) | 一言 ひと＼こと (NHK, 大辞泉, 三省堂, 新明解)<br>二言 ふた＼こと (三省堂) |
+| ～齣 | 一齣 ひと＼こま (NHK, 大辞泉, 三省堂, 新明解) | counts: scenes; classes, lectures (Tofugu) | — |
+| ～語・ご (counter) | ＼ご (NHK) | word; term<br>counts: counter for words (Tofugu) | Other dictionaries: 一語 いち＼ご (大辞泉, 三省堂, 新明解) |
+| ～号・ごう (counter) | ＼ごう (NHK) | counts: issue, room, train and size numbers (Tofugu) | Exceptions: 7 なな＼ごう / しち＼ごう (also)<br>Other dictionaries: 二号 に＼ごう (大辞泉, 三省堂, 新明解) |
+| ～ゴール | ⚠ ごーる | goal (in soccer, hockey, etc.); basket (in basketball) | — |
 
 <a name="r12-2-さ"></a>
 
 #### さ row
 
-| Card | Accent | Meaning | Examples and notes |
+| Counter | Accent | Meaning | Examples and notes |
 |---|---|---|---|
-| ～歳<br>～才 | ＼さい | years of age | Sound changes: 1 い＼っさい, 8 は＼っさい, 10 じゅ＼っさい |
-| ～作・さく (counter) | ⚠ さく | works such as novels, films and art | — |
-| ～柵 | ⚠ さく | blocks of fish; rows of seats | — |
+| ～歳<br>～才 | ＼さい (NHK) | counts: years of age (Tofugu) | Exceptions: 1 い＼っさい, 8 は＼っさい, 10 じ＼っさい / じゅ＼っさい |
+| ～作・さく (counter) | ⚠ さく | counts: works such as novels, films and art (Tofugu) | — |
+| ～柵 | ⚠ さく | counts: blocks of fish; rows of seats (Tofugu) | — |
 | ～刺し | ⚠ さし | — | — |
-| ～匙 | ⚠ さじ | spoonfuls | — |
-| ～冊 | ＼さつ | counter for books | 6冊・ろくさつ＼ / ろく＼さつ<br>Sound changes: 1 いっさつ＼, 8 はっさつ＼, 10 じゅっさつ＼ |
-| ～莢 | ⚠ さや | pods, such as peas | — |
-| ～皿 | ＼さら | plate; dish | Sound changes: 10 じゅ＼っさら |
-| ～市・し (counter) | ＼し | cities | Sound changes: 1 い＼っし, 8 は＼っし, 10 じゅ＼っし |
-| ～紙・し (counter) | ⚠ し | newspapers | — |
-| ～歯・し | ⚠ し | teeth | — |
-| ～誌・し (counter) | ⚠ し | magazines | — |
-| ～試合・しあい | し＼あい | matches and games | Sound changes: 1 いっし＼あい, 8 はっし＼あい, 10 じゅっし＼あい |
-| ～雫 | し＼ずく | drops of water or tears | 一雫 ひとし＼ずく / ひと＼しずく |
-| ～室・しつ (counter) | ＼しつ | rooms | 6室・ろくしつ＼ / ろく＼しつ<br>Sound changes: 1 いっしつ＼, 8 はっしつ＼, 10 じゅっしつ＼ |
-| ～品・しな | ＼しな | dishes in a meal | also read ひん: ＼ひん (一品 い＼っぴん)<br>Sound changes: 10 じゅ＼っしな<br>Sound changes as ひん: 1 い＼っぴん, 3 さ＼んぴん, 4 よ＼んぴん, 6 ろ＼っぴん, 10 じゅ＼っぴん, 何 な＼んぴん |
-| ～社・しゃ (counter) | ＼しゃ | companies | Sound changes: 1 い＼っしゃ, 8 は＼っしゃ, 10 じゅ＼っしゃ |
-| ～者・しゃ (counter) | ⚠ しゃ | people concerned, people involved | 二者 に＼しゃ<br>三者 さ＼んしゃ<br>両者 りょ＼うしゃ |
-| ～種 | ＼しゅ | types, kinds, varieties | Sound changes: 1 い＼っしゅ, 8 は＼っしゅ, 10 じゅ＼っしゅ |
-| ～週 | しゅう￣ | weeks | Sound changes: 1 いっしゅう￣, 8 はっしゅう￣, 10 じゅっしゅう￣ |
-| ～周 | しゅう￣ | counter for laps or circuits | Sound changes: 1 いっしゅう￣, 8 はっしゅう￣, 10 じゅっしゅう￣ |
-| ～周年 | しゅ＼うねん | anniversaries | Sound changes: 1 いっしゅ＼うねん, 8 はっしゅ＼うねん, 10 じゅっしゅ＼うねん |
-| ～種目 | しゅ＼もく | sports events; categories | Sound changes: 1 いっしゅ＼もく, 8 はっしゅ＼もく, 10 じゅっしゅ＼もく |
-| ～種類 | しゅ＼るい | kinds, types | Sound changes: 1 いっしゅ＼るい, 8 はっしゅ＼るい, 10 じゅっしゅ＼るい |
-| ～勝 | しょう￣ | wins | Sound changes: 1 いっしょう￣, 8 はっしょう￣, 10 じゅっしょう￣ |
-| ～床 | ＼しょう | hospital beds | Sound changes: 1 い＼っしょう, 8 は＼っしょう, 10 じゅ＼っしょう |
-| ～章・しょう (counter) | ＼しょう | chapter; section | Sound changes: 1 い＼っしょう, 8 は＼っしょう, 10 じゅ＼っしょう |
-| ～色・しょく (counter) | ＼しょく | colors | Sound changes: 1 いっしょく＼, 8 はっしょく＼, 10 じゅっしょく＼ |
-| ～親等 | し＼んとう | degrees of relation between relatives | 三親等 さんし＼んとう<br>Sound changes: 1 いっしんとう |
-| ～シーン | ⚠ しーん | scenes | — |
-| ～字・じ (counter) | ＼じ | characters, letters | — |
-| ～次 | ＼じ | order; sequence | — |
-| ～児・じ (counter) | ＼じ | children | — |
-| ～軸・じく (counter) | ⚠ じく | hanging scrolls | — |
-| ～次元 | じ＼げん | dimensions (2D, 3D) | 三次元 さんじ＼げん<br>四次元 よじ＼げん |
-| ～重・じゅう | じゅう￣ | layers, -fold | — |
-| ～巡 | じゅん￣ | rounds, cycles and tours | — |
-| ～女 | ⚠ じょ | daughters | 二女 じ＼じょ |
-| ～条 | ＼じょう | article (in a document); clause | — |
-| ～畳 | ＼じょう | tatami mats, used for room size | — |
-| ～錠 | ＼じょう | tablets and pills | — |
-| ～城・じょう (counter) | ⚠ じょう | castles | 一城 いちじょう￣ / いち＼じょう |
-| ～帖 | ⚠ じょう | folding screens; bundles of paper or nori | 一帖 いちじょ＼う / いち＼じょう |
-| ～掬い | ⚠ すくい | scooping | 一掬い ひと＼すくい |
-| ～筋・すじ (counter) | ＼すじ | lines, streaks and rays; roads | 一筋 ひと＼すじ<br>三筋 み＼すじ |
-| ～ステップ | ⚠ すてっぷ | steps | — |
-| ～刷り | ⚠ すり | printings of a book | — |
-| ～図・ず (counter) | ⚠ ず | figures and diagrams | 一図 いち＼ず |
-| ～世 | ⚠ せい | generations | 一世 いっせい￣<br>二世 に＼せい |
-| ～声・せい | ⚠ せい | sounds, cries and calls | 一声 いっせい￣<br>第一声 だ＼い・いっせい￣ |
-| ～世紀 | せ＼いき | centuries | Sound changes: 1 いっせ＼いき, 8 はっせ＼いき, 10 じゅっせ＼いき |
-| ～隻 | ＼せき | counter for ships | Sound changes: 1 いっせき＼, 8 はっせき＼, 10 じゅっせき＼ |
-| ～席・せき (counter) | ⚠ せき | seats; banquets, rakugo performances; ranking in a contest | 一席 いっせき￣ |
-| ～石・せき | ⚠ せき | stones; jewels in a watch | Sound changes: 1 いっせき |
-| ～世帯 | せ＼たい | households, families | Sound changes: 1 いっせ＼たい, 8 はっせ＼たい, 10 じゅっせ＼たい |
-| ～セット | せ＼っと | sets | Sound changes: 10 じゅっせ＼っと |
-| ～節・せつ | ＼せつ | sections, verses, clauses; periods in sports | 6節・ろくせつ＼<br>Sound changes: 1 いっせつ＼, 8 はっせつ＼, 10 じゅっせつ＼ |
-| ～説・せつ (counter) | ⚠ せつ | theories and opinions | 一説 いっせつ＼ / いっせつ￣ |
-| ～戦・せん (counter) | せん￣ | match; game | Sound changes: 1 いっせん￣, 8 はっせん￣, 10 じゅっせん￣ |
-| ～選・せん (counter) | ⚠ せん | selections, choices | — |
-| ～膳 | ＼ぜん | pairs of chopsticks; bowls of rice | — |
-| ～層・そう (counter) | そう￣ | layers | Sound changes: 1 いっそう￣, 8 はっそう￣, 10 じゅっそう￣ |
-| ～槽 | ＼そう | tanks, tubs | Sound changes: 1 い＼っそう, 8 は＼っそう, 10 じゅ＼っそう |
-| ～艘 | ⚠ そう | small boats | Sound changes: 1 いっそう |
-| ～足 | ＼そく | pairs of shoes or socks | 6足・ろくそく＼ / ろく＼そく<br>Sound changes: 1 いっそく＼, 3 さ＼んぞく, 8 はっそく＼, 10 じゅっそく＼, 何 な＼んぞく |
-| ～則 | ⚠ そく | rules | 四則 し＼そく |
-| ～速 | ⚠ そく | gears of a vehicle | — |
-| ～揃い | そ＼ろい | set; suit | 一揃い ひとそ＼ろい / ひと＼そろい |
-| ～尊 | ⚠ そん | Buddhist statues | — |
+| ～匙 | ⚠ さじ | spoon | — |
+| ～冊 | ＼さつ (NHK) | counter for books | Exceptions: 1 いっさつ＼, 6 ろくさつ＼ / ろく＼さつ, 8 はっさつ＼ / は＼っさつ, 10 じっさつ＼ / じゅっさつ＼ |
+| ～莢 | ⚠ さや | counts: pods, such as peas (Tofugu) | — |
+| ～皿 | ＼さら (NHK) | serving; helping; course<br>counts: plate; dish (Tofugu) | Exceptions: 3 さ＼んさら / み＼さら (also), 10 じ＼っさら / じゅ＼っさら |
+| ～市・し (counter) | ＼し (NHK) | city | Exceptions: 1 い＼っし, 8 は＼っし / はち＼し (also), 10 じ＼っし / じゅ＼っし |
+| ～紙・し (counter) | 一紙 い＼っし (大辞泉) | counter for newspapers | — |
+| ～歯・し | ⚠ し | counts: teeth (Tofugu) | — |
+| ～誌・し (counter) | ⚠ し | magazine; journal | — |
+| ～試合・しあい | し＼あい (NHK) | match; game; bout; contest | Exceptions: 1 いっし＼あい / ひとし＼あい (also), 2 にし＼あい / ふたし＼あい (also), 8 はっし＼あい / はちし＼あい (also), 10 じっし＼あい / じゅっし＼あい |
+| ～雫 | し＼ずく (pattern of the words on the right) | counts: drops of water or tears (Tofugu) | 一雫 ひとし＼ずく (NHK) / ひと＼しずく (NHK 2nd) |
+| ～室・しつ (counter) | ＼しつ (NHK) | room | Exceptions: 1 いっしつ＼ / いっしつ￣, 6 ろくしつ＼ / ろく＼しつ, 8 はっしつ＼, 10 じっしつ＼ / じゅっしつ＼<br>Other dictionaries: 一室 いっしつ＼ (新明解 2nd) / いっしつ￣ (三省堂, 新明解) |
+| ～品・しな | ＼しな (NHK) | counts: dishes in a meal (Tofugu) | Exceptions: 3 み＼しな / さ＼んしな (also), 4 よ＼んしな / よ＼しな (also), 8 はち＼しな / は＼っしな (also), 10 じ＼っしな / じゅ＼っしな<br>also read ひん: 一品 い＼っぴん (NHK) |
+| ～社・しゃ (counter) | ＼しゃ (NHK) | counter for companies, shrines, etc. | Exceptions: 1 い＼っしゃ, 8 は＼っしゃ / はち＼しゃ (also), 10 じ＼っしゃ / じゅ＼っしゃ<br>Other dictionaries: 一社 い＼っしゃ (三省堂) |
+| ～者・しゃ (counter) | 二者 に＼しゃ (NHK, 三省堂, 新明解) | counts: people concerned, people involved (Tofugu) | 三者 さ＼んしゃ (NHK, 大辞泉, 三省堂, 新明解)<br>両者 りょ＼うしゃ (NHK, 大辞泉, 三省堂, 新明解) |
+| ～種 | ＼しゅ (NHK) | counts: types, kinds, varieties (Tofugu) | Exceptions: 1 い＼っしゅ, 8 は＼っしゅ / はち＼しゅ (also), 10 じ＼っしゅ / じゅ＼っしゅ<br>Other dictionaries: 一種 い＼っしゅ (大辞泉, 三省堂, 新明解); 二種 に＼しゅ (三省堂); 三種 さ＼んしゅ (大辞泉, 三省堂, 新明解); 四種 し＼しゅ (大辞泉) / よ＼んしゅ (三省堂); 五種 ご＼しゅ (大辞泉); 第一種 だ＼いいっしゅ (三省堂); 第三種 だ＼い さ＼んしゅ (三省堂); 第二種 だ＼い に＼しゅ (三省堂); 第四種 だ＼い よ＼んしゅ (三省堂) |
+| ～週 | しゅう￣ (NHK) | week | Exceptions: 1 いっしゅう￣, 8 はっしゅう￣, 10 じっしゅう￣ / じゅっしゅう￣<br>Other dictionaries: 一週 いっしゅう￣ (大辞泉, 三省堂, 新明解) |
+| ～周 | しゅう￣ (NHK) | counter for laps or circuits | Exceptions: 1 いっしゅう￣, 8 はっしゅう￣, 10 じっしゅう￣ / じゅっしゅう￣<br>Other dictionaries: 一周 いっしゅう￣ (大辞泉, 三省堂, 新明解); 半周 はんしゅう￣ (大辞泉, 三省堂, 新明解) |
+| ～周年 | しゅ＼うねん (NHK) | n-th year anniversary | Exceptions: 1 いっしゅ＼うねん, 8 はっしゅ＼うねん, 10 じっしゅ＼うねん / じゅっしゅ＼うねん<br>Other dictionaries: 一周年 いっしゅ＼うねん (三省堂, 新明解) |
+| ～種目 | しゅ＼もく (NHK) | counts: sports events; categories (Tofugu) | Exceptions: 1 いっしゅ＼もく, 8 はっしゅ＼もく / はちしゅ＼もく (also), 10 じっしゅ＼もく / じゅっしゅ＼もく |
+| ～種類 | しゅ＼るい (NHK) | counter for kinds, species, etc.<br>counts: kinds, types (Tofugu) | Exceptions: 1 いっしゅ＼るい / ひとしゅ＼るい (also), 2 にしゅ＼るい / ふたしゅ＼るい (also), 8 はっしゅ＼るい / はちしゅ＼るい (also), 10 じっしゅ＼るい / じゅっしゅ＼るい |
+| ～勝 | しょう￣ (NHK) | counter for wins | Exceptions: 1 いっしょう￣, 8 はっしょう￣, 10 じっしょう￣ / じゅっしょう￣, 何 なんしょう￣ / な＼んしょう<br>Other dictionaries: 一勝 いっしょう￣ (三省堂) |
+| ～床 | ＼しょう (NHK) | counter for beds<br>counts: hospital beds (Tofugu) | Exceptions: 1 い＼っしょう, 8 は＼っしょう, 10 じ＼っしょう / じゅ＼っしょう |
+| ～章・しょう (counter) | ＼しょう (NHK) | chapter; section | Exceptions: 1 い＼っしょう, 8 は＼っしょう, 10 じ＼っしょう / じゅ＼っしょう |
+| ～色・しょく (counter) | ＼しょく (NHK) | counter for colours<br>counts: colors (Tofugu) | Exceptions: 1 いっしょく＼, 6 ろく＼しょく / ろくしょく＼, 8 はっしょく＼ / は＼っしょく, 10 じっしょく＼ / じゅっしょく＼<br>Other dictionaries: 一色 いっしょく＼ (大辞泉, 三省堂, 新明解) / いっしょく￣ (新明解 as an adverb); 三色 さ＼んしょく (大辞泉, 新明解); 五色 ご＼しょく (大辞泉); 七色 しち＼しょく (大辞泉, 新明解) |
+| ～親等 | し＼んとう (pattern of the words on the right) | counts: degrees of relation between relatives (Tofugu) | 一親等 いっし＼んとう (NHK, 大辞泉, 三省堂, 新明解)<br>二親等 にし＼んとう (NHK, 大辞泉, 三省堂, 新明解)<br>三親等 さんし＼んとう (NHK, 大辞泉, 三省堂, 新明解)<br>五親等 ごし＼んとう (大辞泉) |
+| ～シーン | ⚠ しーん | scene; sight | — |
+| ～字・じ (counter) | ＼じ (NHK) | character (esp. kanji); letter; written text | Exceptions: 4 よ＼じ / よ＼んじ (also), 7 なな＼じ / しち＼じ (also)<br>Other dictionaries: 一字 いち＼じ (大辞泉, 三省堂, 新明解); 二字 に＼じ (大辞泉); 六字 ろく＼じ (大辞泉); 八字 はち＼じ (三省堂, 新明解) |
+| ～次 | ＼じ (NHK) | order; sequence; time; times | Exceptions: 4 よ＼じ / よ＼んじ (also)<br>Other dictionaries: 一次 いち＼じ (大辞泉, 三省堂, 新明解); 二次 に＼じ (大辞泉, 三省堂, 新明解); 三次 さ＼んじ (大辞泉, 新明解); 数次 す＼うじ (大辞泉, 三省堂, 新明解) |
+| ～児・じ (counter) | ＼じ (NHK) | child; boy | Exceptions: 4 よ＼じ / よ＼んじ (also) |
+| ～軸・じく (counter) | ⚠ じく | hanging scroll | — |
+| ～次元 | じ＼げん (pattern of the words on the right) | dimension | 二次元 にじ＼げん (NHK, 大辞泉, 三省堂, 新明解)<br>三次元 さんじ＼げん (NHK, 大辞泉, 三省堂, 新明解)<br>四次元 よじ＼げん (NHK, 大辞泉, 三省堂, 新明解) / しじ＼げん (新明解) |
+| ～重・じゅう | じゅう￣ (NHK) | -fold; -ply<br>counts: layers, -fold (Tofugu) | Other dictionaries: 三重 さんじゅう￣ (三省堂, 新明解); 五重 ごじゅう￣ (大辞泉, 三省堂, 新明解) |
+| ～巡 | じゅん￣ (NHK) | counter for tours, cycles, rounds, circuits, etc. | Other dictionaries: 一巡 いちじゅん￣ (大辞泉, 三省堂, 新明解) |
+| ～女 | 一女 いち＼じょ (NHK, 大辞泉, 新明解) | woman; girl; daughter | 二女 じ＼じょ (NHK, 大辞泉, 三省堂, 新明解) / に＼じょ (三省堂, 新明解)<br>三女 さ＼んじょ (大辞泉, 新明解) |
+| ～条 | ＼じょう (NHK) | article (in a document); clause; section; provision / counter for lines, stripes, streaks, rays, etc. | Other dictionaries: 一条 いち＼じょう (大辞泉, 三省堂, 新明解) |
+| ～畳 | ＼じょう / じょ＼う (NHK) | tatami mat (esp. as a measure of room size, either 1.82 sqm or 1.54 sqm)<br>counts: tatami mats, used for room size (Tofugu) | Exceptions: 4 よ＼んじょう / よんじょ＼う / よ＼じょう (also) / よじょ＼う, 9 きゅ＼うじょう / きゅうじょ＼う / く＼じょう (also) / くじょ＼う<br>Other dictionaries: 半畳 はんじょ＼う (三省堂, 新明解) / は＼んじょう (大辞泉, 新明解 2nd) |
+| ～錠 | ＼じょう (NHK) | tablet; pill | — |
+| ～城・じょう (counter) | 一城 いちじょう￣ (NHK, 三省堂, 新明解) / いち＼じょう (NHK 2nd, 新明解 2nd) | castle (in place names) | — |
+| ～帖 | 一帖 いちじょ＼う (NHK) / いち＼じょう (NHK 2nd) / いちじょう￣ (NHK 3rd) | counter for units of paper and nori (48 pages of Mino paper; 20 pages of hanshi; 10 sheets of nori) / counter for folding books, folding screens, shields, etc. / counter for pairs (of curtains) / counter for tatami mats<br>counts: folding screens; bundles of paper or nori (Tofugu) | 半帖 は＼んじょう (大辞泉) |
+| ～掬い | 一掬い ひと＼すくい (NHK) | scooping | — |
+| ～筋・すじ (counter) | ＼すじ (pattern of the words on the right) | counter for long thin things; counter for roads or blocks when giving directions<br>counts: lines, streaks and rays; roads (Tofugu) | 一筋 ひと＼すじ (NHK, 大辞泉, 三省堂, 新明解)<br>二筋 ふたすじ＼ (新明解) / ふた＼すじ (新明解 2nd)<br>三筋 ミ＼スジ (NHK) |
+| ～ステップ | ⚠ すてっぷ | step (of a staircase, etc.); running board (of a bus, train) | — |
+| ～刷り | ⚠ すり | counts: printings of a book (Tofugu) | — |
+| ～図・ず (counter) | 一図 いち＼ず (NHK) | drawing; picture; diagram; figure; illustration; chart; graph; map | — |
+| ～世 | 一世 い＼っせい (NHK by use, 大辞泉 by use, 三省堂 by use, 新明解 by use) / いっせい￣ (NHK by use, 大辞泉 by use, 三省堂 by use, 新明解 by use) | counter for generations | 二世 に＼せい (NHK, 大辞泉, 三省堂, 新明解)<br>三世 さ＼んせい (大辞泉)<br>百世 ひゃくせい￣ (大辞泉, 三省堂) |
+| ～声・せい | 一声 いっせい￣ (NHK, 大辞泉 2nd, 三省堂, 新明解) / い＼っせい (大辞泉) | — | 第一声 だ＼い いっせい￣ (NHK) / だ＼いいっせい (大辞泉, 三省堂) / だ＼いいっ せい￣ (新明解) |
+| ～世紀 | せ＼いき (NHK) | century / of the century (e.g. fight of the century) | Exceptions: 1 いっせ＼いき, 8 はっせ＼いき, 10 じっせ＼いき / じゅっせ＼いき<br>Also in NHK's table: 二十一世紀 に＼じゅう いっせ＼いき<br>Other dictionaries: 二十世紀 にじっせ＼いき (大辞泉, 三省堂, 新明解) / にじゅっせ＼いき (新明解) |
+| ～隻 | ＼せき (NHK) | counter for ships / counter for half of a pair (e.g. half of a folding screen) | Exceptions: 1 いっせき＼, 6 ろく＼せき / ろくせき＼, 8 はっせき＼ / は＼っせき, 10 じっせき＼ / じゅっせき＼<br>Other dictionaries: 一隻 いっせき＼ (大辞泉, 新明解) / いっせき￣ (新明解 as an adverb) |
+| ～席・せき (counter) | 一席 いっせき＼ (NHK by use, 新明解) / いっせき￣ (NHK by use, 大辞泉, 三省堂, 新明解 2nd) | counts: seats; banquets, rakugo performances; ranking in a contest (Tofugu) | — |
+| ～石・せき | 一石 いっせき￣ (大辞泉, 新明解 as an adverb) / いっせき＼ (三省堂, 新明解) | counter for jewels in a watch / counter for transistors, diodes, etc. in an electronic product<br>counts: stones; jewels in a watch (Tofugu) | — |
+| ～世帯 | せ＼たい (NHK) | household; family | Exceptions: 1 いっせ＼たい / ひとせ＼たい (also) / いちせ＼たい, 2 にせ＼たい / ふたせ＼たい (also), 8 はっせ＼たい / はちせ＼たい (also), 10 じっせ＼たい / じゅっせ＼たい |
+| ～セット | セ＼ット (NHK) | set (of things); combo | Exceptions: 1 いちセ＼ット / ひとセ＼ット / いっセ＼ット (also), 2 にセ＼ット / ふたセ＼ット (also), 8 はちセ＼ット / はっセ＼ット (also), 10 じっセ＼ット / じゅっセ＼ット |
+| ～節・せつ | ＼せつ (NHK) | counts: sections, verses, clauses; periods in sports (Tofugu) | Exceptions: 1 いっせつ＼, 6 ろくせつ＼, 8 はっせつ＼, 10 じっせつ＼ / じゅっせつ＼<br>Other dictionaries: 一節 いっせつ＼ (大辞泉, 三省堂) |
+| ～説・せつ (counter) | 一説 いっせつ＼ (NHK by use, 大辞泉, 三省堂, 新明解 2nd) / いっせつ￣ (NHK by use, 新明解) | counts: theories and opinions (Tofugu) | — |
+| ～戦・せん (counter) | せん￣ (NHK) | match; game; competition | Exceptions: 1 いっせん￣, 8 はっせん￣, 10 じっせん￣ / じゅっせん￣<br>Other dictionaries: 一戦 いっせん￣ (大辞泉, 三省堂, 新明解); 百戦 ひゃくせん￣ (大辞泉, 三省堂, 新明解) |
+| ～選・せん (counter) | times elected: せん￣ (NHK)<br>things chosen: ＼せん (NHK) | selection; choice; choosing; picking; election | times elected: Exceptions: 8 はっせん￣, 10 じっせん￣ / じゅっせん￣<br>things chosen: Exceptions: 8 は＼っせん, 10 じ＼っせん / じゅ＼っせん<br>Other dictionaries: 二選 にせん￣ (新明解); 三選 さんせん￣ (新明解); 百選 ひゃく＼せん (大辞泉, 新明解 2nd) / ひゃくせん￣ (大辞泉 2nd, 三省堂, 新明解) |
+| ～膳 | ＼ぜん (NHK) | counter for bowlfuls of rice / counter for pairs of chopsticks<br>counts: pairs of chopsticks; bowls of rice (Tofugu) | — |
+| ～層・そう (counter) | そう￣ / ＼そう (NHK) | counter for stories (of a building)<br>counts: layers (Tofugu) | Exceptions: 1 いっそう￣ / い＼っそう, 8 はっそう￣ / は＼っそう, 10 じっそう￣ / じ＼っそう / じゅっそう￣ / じゅ＼っそう<br>Other dictionaries: 一層 いっそう￣ (大辞泉, 三省堂 by use, 新明解) / い＼っそう (三省堂 by use) |
+| ～槽 | ＼そう (NHK) | counts: tanks, tubs (Tofugu) | Exceptions: 1 い＼っそう, 5 ご＼そう / ごそう￣, 8 は＼っそう, 10 じ＼っそう / じゅ＼っそう<br>NHK prints this table under 槽 with the note 〈船の数〉, “number of boats” |
+| ～艘 | ＼そう (NHK) | counter for (small) boats | Exceptions: 1 い＼っそう, 5 ご＼そう / ごそう￣, 8 は＼っそう, 10 じ＼っそう / じゅ＼っそう<br>NHK prints this table under 槽 with the note 〈船の数〉, “number of boats” |
+| ～足 | ＼そく (NHK) | counter for pairs of socks, shoes, etc. | Exceptions: 1 いっそく＼, 3 さ＼んぞく / さ＼んそく (also), 6 ろくそく＼ / ろく＼そく, 8 はっそく＼ / は＼っそく, 10 じっそく＼ / じ＼っそく / じゅっそく＼ / じゅ＼っそく, 何 な＼んぞく / な＼んそく (also)<br>Other dictionaries: 一足 いっそく＼ (大辞泉, 三省堂) |
+| ～則 | 四則 し＼そく (NHK, 大辞泉, 三省堂, 新明解) | counter for rules | — |
+| ～速 | 一速 いっそく￣ (三省堂) | gear; speed (e.g. 4-speed transmission)<br>counts: gears of a vehicle (Tofugu) | 二速 に＼そく (三省堂)<br>三速 さ＼んそく (三省堂) |
+| ～揃い | そ＼ろい (pattern of the words on the right) | set; suit; uniform collection; matching items | 一揃い ひとそ＼ろい (NHK, 大辞泉, 新明解 2nd) / ひと＼そろい (NHK 2nd, 大辞泉 2nd, 新明解) |
+| ～尊 | 三尊 さんそん￣ (大辞泉) / さんぞん￣ (三省堂, 新明解) / さ＼んぞん (新明解 2nd) | counter for buddhas<br>counts: Buddhist statues (Tofugu) | — |
 
 <a name="r12-2-た"></a>
 
 #### た row
 
-| Card | Accent | Meaning | Examples and notes |
+| Counter | Accent | Meaning | Examples and notes |
 |---|---|---|---|
-| ～隊・たい (counter) | ⚠ たい | troops, units and teams | 一隊 いったい￣ |
-| ～タイプ | ⚠ たいぷ | types | — |
-| 〜卓 | ＼たく | counter for tables, desks | — |
-| ～択 | たく￣ | choices, options | Sound changes: 1 いったく |
-| ～束・たば (counter) | ＼たば | bundles and bunches | Sound changes: 10 じゅ＼ったば |
-| ～度・たび | ⚠ たび | number of times (only 1–3) | 一度 ひと＼たび<br>三度 み＼たび |
-| ～玉・たま | ＼たま | round things: cabbages, melons, balls of noodles | Sound changes: 10 じゅ＼ったま |
-| ～樽 | ⚠ たる | barrels and kegs | — |
-| ～単位 | ⚠ たんい | academic credits | — |
-| ～打 | ⚠ だ | strokes in golf, hits | 一打 いち＼だ |
-| ～代・だい (counter) | ＼だい | counter for decades or ages | 5代・ごだい￣ / ご＼だい |
-| 〜台・だい (counter) | ＼だい | counter for machines and vehicles | 5台・ごだい￣ |
-| ～題・だい (counter) | ＼だい | questions, problems; rakugo stories | 5題・ごだい￣ |
-| ～代目 | だいめ＼ | nth generation; nth (person to occupy a position, e.g. president) | — |
-| ～打席 | だ＼せき | at-bats | — |
-| ～段・だん (counter) | ＼だん | steps, shelves and tiers; martial-arts dan ranks | 〈階段など〉<br>5段・ごだん￣<br>〈段位〉<br>1段・しょだん￣<br>3段・さんだん￣<br>4段・よだん￣<br>5段・ごだん￣<br>9段・くだん￣<br>何段・なんだん￣ / な＼んだん |
-| ～弾・だん (counter) | ⚠ だん | installments of a series or campaign; bullets | — |
-| ～団・だん (counter) | ⚠ だん | groups and troupes | 一団 いちだん￣ / いち＼だん |
-| ～段階 | だ＼んかい | stage; step | — |
-| ～段式 | だんしき￣ | — | — |
-| ～段落 | だ＼んらく | paragraphs | 一段落 いちだ＼んらく |
-| ～ダース | だ＼ーす | dozens | — |
-| ～地区 | ち＼く | districts | Sound changes: 10 じゅっち＼く |
-| ～地点 | ち＼てん | spot; point | Sound changes: 10 じゅっち＼てん |
-| ～着・ちゃく (counter) | ＼ちゃく | outfits and suits | as a finishing place: ちゃく＼ / ＼ちゃく<br>Sound changes: 1 いっちゃく＼, 8 はっちゃく＼, 10 じゅっちゃく＼ |
-| ～チャンス | ⚠ ちゃんす | chances | — |
-| ～丁 | ＼ちょう | tofu; restaurant orders; games, matches | Sound changes: 1 い＼っちょう, 8 は＼っちょう, 10 じゅ＼っちょう |
-| ～挺 | ⚠ ちょう | counter for long and narrow things (e.g. guns, spades, hoes, oars, ink sticks, candles, abacuses, kitchen knives, scissors, shamisen, violins); counter for palanquins, rickshaws, and similar vehicles | Sound changes: 1 いっちょう, 8 はっちょう |
-| ～丁目 | ちょうめ＼ | nth district of a town; nth city block | Sound changes: 1 いっちょうめ＼, 8 はっちょうめ＼, 10 じゅっちょうめ＼ |
-| ～チーム | ち＼ーむ | teams | Sound changes: 1 いっち＼ーむ, 8 はっち＼ーむ, 10 じゅっち＼ーむ |
-| ～対・つい | ＼つい | things that come in pairs | 1対・いっつい￣<br>Sound changes: 8 は＼っつい, 10 じゅ＼っつい |
-| ～通・つう (counter) | ＼つう | letters, emails and documents | 1通・いっつ＼う / い＼っつう<br>Sound changes: 8 は＼っつう, 10 じゅ＼っつう |
-| ～掴み | つ＼かみ | handfuls, grabbed | 一掴み ひと＼つかみ / ひとつ＼かみ |
-| ～包み | ⚠ つつみ | wrapped packages | — |
-| ～綴り | ⚠ つづり | sets of coupons, sets of discount tickets, sets of meal vouchers | — |
-| ～粒 | ＼つぶ | counter for small round objects including grains, seeds, pills, drops | Sound changes: 10 じゅ＼っつぶ |
-| ～壺 | ⚠ つぼ | pot; jar | — |
-| ～摘み | つ＼まみ | pinches, as of salt | 一摘み ひと＼つまみ / ひとつ＼まみ |
-| ～手・て | ＼て | counter for moves in board games | 一手 い＼って / いって＼ / ひと＼て<br>二手 ふたて＼ / ふたて￣<br>三手 み＼て |
-| ～艇・てい (counter) | ⚠ てい | racing boats | — |
-| ～滴 | ＼てき | drops of liquid | 6滴・ろくてき＼ / ろく＼てき<br>Sound changes: 1 いってき＼, 8 はってき＼, 10 じゅってき＼ |
-| ～店・てん (counter) | ＼てん | shops and branches | Sound changes: 1 い＼ってん, 8 は＼ってん, 10 じゅ＼ってん |
-| ～点・てん (counter) | て＼ん<br>＼てん<br>＼◯てん | points and marks; works of art and goods | て＼ん for counting test marks or points<br>＼てん for everything else<br>＼◯てん for decimal points<br>Sound changes: 1 い＼ってん, 8 は＼ってん, 10 じゅ＼ってん |
-| ～店舗 | て＼んぽ | shops, stores, restaurants, branches | Sound changes: 10 じゅって＼んぽ |
-| ～棟・とう (counter) | ＼とう | counter for buildings | also read むね: ＼むね (一棟 ひと＼むね)<br>Sound changes: 1 い＼っとう, 8 は＼っとう, 10 じゅ＼っとう |
-| ～等・とう | と＼う | class, grade or prize rank | Sound changes: 1 いっと＼う, 8 はっと＼う, 10 じゅっと＼う |
-| ～灯・とう (counter) | ⚠ とう | lamps and lights | 一灯 いっとう￣ |
-| ～投 | ⚠ とう | throws, pitches, casts | Sound changes: 1 いっとう |
-| ～島・とう (counter) | ⚠ とう | islands | 五島 ごとう￣ |
-| ～盗 | ⚠ とう | stolen bases | — |
-| ～塔・とう (counter) | ⚠ とう | towers and pagodas | — |
-| ～湯 | ⚠ とう | hot springs | — |
-| ～通り・とおり | とおり￣ | counter for methods, ways, kinds | Sound changes: 10 じゅっとおり￣ |
-| ～年・とせ | ⚠ とせ | years, ages | 一年 ひと＼とせ |
-| ～度 | ＼ど | times, occurrences; degrees of temperature or angle | **一度・いちど＼ when meaning 'once'**<br>**二度・にど＼ when meaning 'twice'** |
-| ～堂・どう (counter) | ⚠ どう | halls, temples and chapels | 一堂 いちどう￣ / いち＼どう |
-| ～度数 | ⚠ どすう | phone or TV card credit; degrees | — |
-| ～度目 | どめ＼ | nth time | — |
+| ～隊・たい (counter) | 一隊 いったい￣ (NHK) | counts: troops, units and teams (Tofugu) | — |
+| ～タイプ | ⚠ たいぷ | type; kind; sort; style | — |
+| 〜卓 | ＼たく (NotOrange) | counter for tables, desks, etc. | — |
+| ～択 | たく￣ (pattern of the words on the right) | counter for choices, options, etc. | 一択 いったく￣ (三省堂)<br>二択 にたく￣ (三省堂, 新明解)<br>三択 さんたく￣ (三省堂) |
+| ～束・たば (counter) | ＼たば (NHK) | bundle; bunch; sheaf | Exceptions: 3 さ＼んたば / み＼たば (also), 4 よ＼んたば / よ＼たば (also), 10 じ＼ったば / じゅ＼ったば |
+| ～度・たび | 一度 ひと＼たび (NHK, 大辞泉, 三省堂, 新明解) | time (three times, each time, etc.); times<br>counts: number of times (only 1–3) (Tofugu) | 二度 ふたたび￣ (NHK, 大辞泉)<br>三度 み＼たび (NHK)<br>千度 ち＼たび (新明解)<br>幾度 い＼くたび (NHK, 大辞泉, 三省堂) |
+| ～玉・たま | ＼たま (NHK) | counts: round things: cabbages, melons, balls of noodles (Tofugu) | Exceptions: 3 さ＼んたま / み＼たま (also), 10 じ＼ったま / じゅ＼ったま |
+| ～樽 | ⚠ たる | counts: barrels and kegs (Tofugu) | — |
+| ～単位 | ⚠ たんい | counts: academic credits (Tofugu) | — |
+| ～打 | 一打 いち＼だ (NHK, 三省堂, 新明解) | counts: strokes in golf, hits (Tofugu) | — |
+| ～代・だい (counter) | ＼だい (NHK) | counter for decades of ages, eras, etc. / counter for generations (of inheritors to a throne, etc.) | Exceptions: 5 ごだい￣ / ご＼だい<br>Other dictionaries: 一代 いち＼だい (大辞泉, 三省堂, 新明解); 三代 さ＼んだい (大辞泉, 三省堂, 新明解); 五代 ご＼だい (大辞泉); 十代 じゅ＼うだい (大辞泉, 三省堂, 新明解); 百代 ひゃく＼だい (大辞泉, 新明解) |
+| 〜台・だい (counter) | ＼だい (NHK) | counter for machines and vehicles | Exceptions: 5 ごだい￣<br>Other dictionaries: 一台 いち＼だい (新明解); 半台 はんだい￣ (三省堂) |
+| ～題・だい (counter) | ＼だい (NHK) | counter for questions (on a test)<br>counts: questions, problems; rakugo stories (Tofugu) | Exceptions: 5 ごだい￣ |
+| ～代目 | だいめ＼ (NHK) | nth generation; nth (person to occupy a position, e.g. president) | Exceptions: 4 よんだいめ＼ / よだいめ＼, 7 ななだいめ＼ / しちだいめ＼, 9 きゅうだいめ＼ / くだいめ＼<br>Also in NHK's table: 初代 しょ＼だい |
+| ～打席 | だ＼せき (NHK) | batter's box; one's turn at bat | — |
+| ～段・だん (counter) | stairs, shelves: ＼だん (NHK)<br>ranks: ＼だん / だん￣ (NHK) | step; stair; rung; (flight of) steps / shelf; layer; tier / dan (degree of advanced proficiency in martial arts, go, shogi, etc.); rank / column (of print) / act (in kabuki, joruri, etc.); section; scene / counter for breaks in written language or speech<br>counts: steps, shelves and tiers; martial-arts dan ranks (Tofugu) | stairs, shelves: Exceptions: 3 さ＼んだん / さんだん￣, 4 よ＼んだん / よだん￣ (also), 5 ごだん￣, 7 なな＼だん / しち＼だん (also), 9 きゅ＼うだん / くだん￣ (also)<br>ranks: By number: 1 しょだん￣, 2 に＼だん, 3 さんだん￣, 4 よだん￣, 5 ごだん￣, 6 ろく＼だん, 7 しち＼だん, 8 はち＼だん, 9 くだん￣, 10 じゅ＼うだん<br>Other dictionaries: 二段 に＼だん (新明解); 三段 さ＼んだん (大辞泉, 新明解); 十段 じゅ＼うだん (大辞泉) |
+| ～弾・だん (counter) | ⚠ だん | counter for parts, stages, installments, etc. (of a story, series, project, campaign, etc.) / counter for bullets | — |
+| ～団・だん (counter) | 一団 いちだん￣ (NHK, 大辞泉, 三省堂, 新明解) / いち＼だん (NHK 2nd, 大辞泉 2nd) | group; body; party; company; troupe; gang; corps; ring; guild | — |
+| ～段階 | だ＼んかい (NHK) | stage; step; phase | — |
+| ～段式 | だんしき￣ (NHK) | — | — |
+| ～段落 | だ＼んらく (pattern of the words on the right) | paragraph | 一段落 いちだ＼んらく (NHK, 大辞泉, 三省堂, 新明解) / ひとだ＼んらく (三省堂) |
+| ～ダース | ダ＼ース (NHK) | dozen | — |
+| ～地区 | ち＼く (NHK) | district; area; zone; quarter; section; region | Exceptions: 1 いちち＼く / いっち＼く (also), 8 はちち＼く / はっち＼く (also), 10 じっち＼く / じゅっち＼く |
+| ～地点 | ち＼てん (NHK) | spot; point; place; position | Exceptions: 8 はちち＼てん / はっち＼てん (also), 10 じっち＼てん / じゅっち＼てん |
+| ～着・ちゃく (counter) | clothes: ＼ちゃく (NHK)<br>places in a race: ちゃく＼ / ＼ちゃく (NHK) | counter for items or suits of clothing / nth place (in a race) / counter for moves<br>counts: outfits and suits (Tofugu) | clothes: Exceptions: 1 いっちゃく＼, 2 に＼ちゃく / にちゃく＼, 6 ろくちゃく＼ / ろく＼ちゃく, 8 はっちゃく＼ / は＼っちゃく, 10 じっちゃく＼ / じゅっちゃく＼<br>places in a race: Exceptions: 1 いっちゃく＼, 8 はっちゃく＼ / は＼っちゃく, 10 じっちゃく＼ / じ＼っちゃく / じゅっちゃく＼ / じゅ＼っちゃく<br>Other dictionaries: 一着 いっちゃく＼ (三省堂, 新明解) / いっちゃく￣ (新明解 as an adverb) |
+| ～チャンス | ⚠ ちゃんす | chance; opportunity | — |
+| ～丁 | ＼ちょう (NHK) | counter for long and narrow things (e.g. guns, spades, hoes, oars, ink sticks, candles, abacuses, kitchen knives, scissors, shamisen, violins); counter for palanquins, rickshaws, and similar vehicles / counter for leaves in a book (esp. one with traditional Japanese-style binding) / counter for blocks of tofu; counter for servings in a restaurant<br>counts: tofu; restaurant orders; games, matches (Tofugu) | Exceptions: 1 い＼っちょう, 5 ご＼ちょう / ごちょう￣, 8 は＼っちょう, 10 じ＼っちょう / じゅ＼っちょう<br>Other dictionaries: 一丁 い＼っちょう (大辞泉, 三省堂, 新明解) |
+| ～挺 | ＼ちょう (NHK) | counter for long and narrow things (e.g. guns, spades, hoes, oars, ink sticks, candles, abacuses, kitchen knives, scissors, shamisen, violins); counter for palanquins, rickshaws, and similar vehicles | Exceptions: 1 い＼っちょう, 5 ご＼ちょう / ごちょう￣, 8 は＼っちょう, 10 じ＼っちょう / じゅ＼っちょう<br>Other dictionaries: 一挺 い＼っちょう (新明解) |
+| ～丁目 | ちょうめ＼ (NHK) | nth district of a town; nth city block | Exceptions: 1 いっちょうめ＼, 8 はっちょうめ＼, 10 じっちょうめ＼ / じゅっちょうめ＼<br>Other dictionaries: 一丁目 いっちょうめ＼ (三省堂) |
+| ～チーム | チ＼ーム (NHK) | team | Exceptions: 1 いっチ＼ーム / ひとチ＼ーム / いちチ＼ーム (also), 2 にチ＼ーム / ふたチ＼ーム (also), 8 はっチ＼ーム / はちチ＼ーム (also), 10 じっチ＼ーム / じゅっチ＼ーム |
+| ～対・つい | ＼つい (NHK) | counter for items that come in pairs / counter for sets (of clothes, small furniture, utensils, etc.)<br>counts: things that come in pairs (Tofugu) | Exceptions: 1 いっつい￣, 8 は＼っつい, 10 じ＼っつい / じゅ＼っつい<br>Other dictionaries: 一対 いっつい￣ (大辞泉 2nd, 三省堂, 新明解) / い＼っつい (大辞泉) |
+| ～通・つう (counter) | ＼つう (NHK) | counter for messages, letters, notes, documents, etc.<br>counts: letters, emails and documents (Tofugu) | Exceptions: 1 いっつ＼う / い＼っつう, 8 は＼っつう, 10 じ＼っつう / じゅ＼っつう<br>Other dictionaries: 一通 いっつう￣ (大辞泉 by use, 三省堂 by use) / い＼っつう (大辞泉 by use, 三省堂 by use) |
+| ～掴み | つ＼かみ (pattern of the words on the right) | counts: handfuls, grabbed (Tofugu) | 一掴み ひと＼つかみ (NHK, 大辞泉) / ひとつ＼かみ (NHK 2nd, 大辞泉 2nd) |
+| ～包み | ⚠ つつみ | counter for wrapped objects<br>counts: wrapped packages (Tofugu) | — |
+| ～綴り | ⚠ つづり | counts: sets of coupons, sets of discount tickets, sets of meal vouchers (Tofugu) | — |
+| ～粒 | ＼つぶ (NHK) | counter for small round objects including grains, seeds, pills, drops | Exceptions: 3 さ＼んつぶ / み＼つぶ (also), 4 よ＼んつぶ / よ＼つぶ (also), 5 ご＼つぶ / いつ＼つぶ (also), 8 はち＼つぶ / は＼っつぶ (also), 10 じ＼っつぶ / じゅ＼っつぶ<br>Other dictionaries: 一粒 ひと＼つぶ (三省堂) |
+| ～壺 | ⚠ つぼ | pot; jar; vase | — |
+| ～摘み | つ＼まみ (pattern of the words on the right) | a pinch (e.g. of salt) | 一摘み ひと＼つまみ (NHK, 大辞泉 2nd, 三省堂) / ひとつ＼まみ (NHK 2nd, 大辞泉) |
+| ～手・て | ＼て (NotOrange) | move (in go, shogi, etc.)<br>counts: counter for moves in board games (Tofugu) | 一手 い＼って (NHK, 大辞泉, 三省堂, 新明解) / ひと＼て (NHK, 大辞泉, 三省堂, 新明解) / いって＼ (NHK 2nd)<br>二手 ふたて＼ (NHK, 大辞泉 2nd, 三省堂, 新明解) / ふたて￣ (NHK 2nd) / ふた＼て (NHK 3rd, 大辞泉)<br>三手 み＼て (NHK) |
+| ～艇・てい (counter) | ⚠ てい | counts: racing boats (Tofugu) | — |
+| ～滴 | ＼てき (NHK) | counter for drops of liquid | Exceptions: 1 いってき＼, 6 ろくてき＼ / ろく＼てき, 8 はってき＼ / は＼ってき, 10 じってき＼ / じゅってき＼<br>Other dictionaries: 一滴 いってき＼ (大辞泉) / いってき￣ (新明解) |
+| ～店・てん (counter) | ＼てん (NHK) | counts: shops and branches (Tofugu) | Exceptions: 1 い＼ってん, 8 は＼ってん / はち＼てん (also), 10 じ＼ってん / じゅ＼ってん |
+| ～点・てん (counter) | items: ＼てん (NHK)<br>points scored: て＼ん (NHK) | counter for points, marks, goals, etc. / counter for goods, items, articles of clothing, works of art, etc. | items: Exceptions: 1 い＼ってん, 8 は＼ってん / はち＼てん (also), 10 じ＼ってん / じゅ＼ってん<br>points scored: Exceptions: 1 いって＼ん, 8 はって＼ん / はちて＼ん (also), 10 じって＼ん / じゅって＼ん, 何 なんて＼ん / な＼んてん<br>Other dictionaries: 一点 い＼ってん (大辞泉 2nd, 三省堂 by use) / いって＼ん (大辞泉, 三省堂 by use, 新明解 by use) / いってん￣ (新明解 by use)<br>＼◯てん for decimal points (NotOrange) |
+| ～店舗 | て＼んぽ (NHK) | counts: shops, stores, restaurants, branches (Tofugu) | Exceptions: 1 いちて＼んぽ / いって＼んぽ (also), 8 はちて＼んぽ / はって＼んぽ (also), 10 じって＼んぽ / じゅって＼んぽ |
+| ～棟・とう (counter) | ＼とう (NHK) | counter for buildings, apartments, etc. | Exceptions: 1 い＼っとう, 8 は＼っとう / はち＼とう (also), 10 じ＼っとう / じゅ＼っとう<br>also read むね: 一棟 ひと＼むね (NHK) |
+| ～等・とう | と＼う / とう￣ (NHK) | class; order; rank<br>counts: class, grade or prize rank (Tofugu) | Exceptions: 1 いっと＼う / いっとう￣, 8 はっと＼う / はっとう￣ / はちと＼う (also) / はちとう￣, 10 じっと＼う / じっとう￣ / じゅっと＼う / じゅっとう￣<br>Other dictionaries: 二等 にとう￣ (三省堂); 三等 さんと＼う (三省堂, 新明解) / さんとう￣ (新明解 2nd) |
+| ～灯・とう (counter) | 一灯 いっとう￣ (NHK, 大辞泉) | counter for electric lights<br>counts: lamps and lights (Tofugu) | — |
+| ～投 | 一投 いっとう￣ (大辞泉, 三省堂) | counter for throws (of a javelin, bowling ball, etc.) / counter for casts (of a line)<br>counts: throws, pitches, casts (Tofugu) | — |
+| ～島・とう (counter) | ⚠ とう | Island | — |
+| ～盗 | 二盗 にとう￣ (三省堂) | counts: stolen bases (Tofugu) | 三盗 さんとう￣ (三省堂) |
+| ～塔・とう (counter) | ⚠ とう | counts: towers and pagodas (Tofugu) | — |
+| ～湯 | ⚠ とう | counts: hot springs (Tofugu) | — |
+| ～通り・とおり | とおり￣ (NHK) | counter for sets of things / counter for methods, ways, kinds, etc. | Exceptions: 2 ふたとおり￣ / にとおり￣ (also), 3 さんとおり￣ / みとおり￣ (also), 8 はちとおり￣ / はっとおり￣ (also), 10 じっとおり￣ / じゅっとおり￣<br>Other dictionaries: 一通り ひととおり￣ (大辞泉, 三省堂, 新明解) |
+| ～年・とせ | 一年 ひと＼とせ (NHK, 大辞泉, 新明解) | counter for years<br>counts: years, ages (Tofugu) | 三年 み＼とせ (大辞泉, 新明解)<br>百年 もも＼とせ (NHK, 大辞泉)<br>千年 ちとせ￣ (NHK) / ちと＼せ (NHK 2nd) |
+| ～度 | ＼ど (NHK) | counter for occurrences<br>counts: times, occurrences; degrees of temperature or angle (Tofugu) | Exceptions: 1 いち＼ど (temperature, angles) / いちど＼ (times), 2 に＼ど (temperature, angles) / にど＼ (times), 5 ご＼ど (temperature, angles) / ごど＼ (times) / ご＼ど (times), 6 ろく＼ど (temperature, angles) / ろくど＼ (times) / ろく＼ど (times), 7 なな＼ど / しち＼ど (also), 9 きゅ＼うど / く＼ど (also)<br>Other dictionaries: 一度 いち＼ど (三省堂 by use) / いちど＼ (大辞泉, 三省堂 by use, 新明解 by use) / いちど￣ (大辞泉 as an adverb, 新明解 by use); 二度 にど＼ (三省堂, 新明解) / にど￣ (新明解 as an adverb); 三度 さ＼んど (大辞泉, 三省堂, 新明解); 三三九度 さんさんく＼ど (大辞泉, 三省堂, 新明解); 三百六十度 さ＼んびゃく ろくじゅ＼うど (三省堂); 百八十度 ひゃくはちじゅ＼うど (大辞泉, 三省堂, 新明解); 何度 な＼んど (大辞泉, 新明解); 幾度 い＼くど (大辞泉, 三省堂); 数度 す＼うど (新明解)<br>一度 いちど＼ = “once”, 二度 にど＼ = “twice” (NHK, NotOrange) |
+| ～堂・どう (counter) | 一堂 いちどう￣ (NHK, 大辞泉 2nd, 三省堂, 新明解) / いち＼どう (NHK 2nd, 大辞泉, 新明解 2nd) / いちど＼う (NHK 3rd, 新明解 3rd) | counts: halls, temples and chapels (Tofugu) | — |
+| ～度数 | ⚠ どすう | counts: phone or TV card credit; degrees (Tofugu) | — |
+| ～度目 | どめ＼ (NHK) | nth time | Exceptions: 4 よんどめ＼ / よどめ＼ (also), 7 ななどめ＼ / しちどめ＼ (also), 9 きゅうどめ＼ / くどめ＼ (also) |
 
 <a name="r12-2-な"></a>
 
 #### な row
 
-| Card | Accent | Meaning | Examples and notes |
+| Counter | Accent | Meaning | Examples and notes |
 |---|---|---|---|
-| ～旒 | ⚠ ながれ | flags and banners | 一流れ ひと＼ながれ |
-| ～鍋・なべ (counter) | ⚠ なべ | nabe pots | — |
-| ～男 | ⚠ なん | sons | 二男 じ＼なん<br>三男 さんな＼ん |
-| ～握り | に＼ぎり | handfuls, gripped | 一握り ひとに＼ぎり / ひと＼にぎり |
-| ～第○日 | にち＼ | — | 第3日・だ＼い・さ＼んにち<br>第4日・だ＼い・よ＼んにち<br>第5日・だ＼い・ご＼にち<br>第9日・だ＼い・く＼にち<br>第何日・だ＼い・な＼んにち |
-| ～日目 | にちめ＼ | — | — |
-| ～人前 | にんまえ￣ | portion of food | — |
-| ～ネット | ⚠ ねっと | net bags, as of oranges | — |
-| ～年生 | ね＼んせい | nth-year student; nth-year pupil | — |
+| ～旒 | ⚠ ながれ | counts: flags and banners (Tofugu) | 一流れ ひと＼ながれ (NHK) |
+| ～鍋・なべ (counter) | ⚠ なべ | counts: nabe pots (Tofugu) | — |
+| ～男 | 一男 いち＼なん (大辞泉, 新明解) | son | 二男 じ＼なん (NHK, 大辞泉, 三省堂, 新明解)<br>三男 さんな＼ん (NHK, 新明解) / さ＼んなん (新明解 2nd) |
+| ～握り | に＼ぎり (pattern of the words on the right) | counts: handfuls, gripped (Tofugu) | 一握り ひとに＼ぎり (NHK, 大辞泉, 三省堂, 新明解 2nd) / ひと＼にぎり (NHK 2nd, 大辞泉 2nd, 新明解) |
+| ～第○日 | にち＼ / ＼にち (NHK) | — | By number: 1 だ＼い いちにち＼, 2 だ＼い ににち＼, 3 だ＼い さ＼んにち, 4 だ＼い よ＼んにち, 5 だ＼い ご＼にち, 6 だ＼い ろくにち＼, 7 だ＼い しちにち＼, 8 だ＼い はちにち＼, 9 だ＼い く＼にち / だ＼い きゅ＼うにち (also), 10 だ＼い じゅうにち＼, 何 だ＼い な＼んにち |
+| ～日目 | にちめ＼ (NHK) | — | By number: 2 ふつかめ＼, 3 みっかめ＼, 4 よっかめ＼, 5 いつかめ＼, 6 むいかめ＼, 7 なのかめ＼, 8 ようかめ＼, 9 ここのかめ＼, 10 とおかめ＼ |
+| ～人前 | にんまえ￣ (NHK) | portion of food | Exceptions: 7 しちにんまえ￣ / ななにんまえ￣ (also), 9 きゅうにんまえ￣ / くにんまえ￣ (also)<br>Other dictionaries: 一人前 いちにんまえ￣ (大辞泉, 三省堂, 新明解); 半人前 はんにんまえ￣ (大辞泉, 三省堂) |
+| ～ネット | ⚠ ねっと | counts: net bags, as of oranges (Tofugu) | — |
+| ～年生 | ね＼んせい (NHK) | nth-year student; nth-year pupil | — |
 
 <a name="r12-2-は"></a>
 
 #### は row
 
-| Card | Accent | Meaning | Examples and notes |
+| Counter | Accent | Meaning | Examples and notes |
 |---|---|---|---|
-| ～波・は (counter) | ＼は | waves; air raids, demonstrations | Sound changes: 1 い＼っぱ, 3 さ＼んぱ, 4 よ＼んぱ, 6 ろ＼っぱ, 10 じゅ＼っぱ, 何 な＼んぱ |
-| ～派・は (counter) | ＼は | factions and schools of thought | Sound changes: 1 い＼っぱ, 3 さ＼んぱ, 4 よ＼んぱ, 6 ろ＼っぱ, 10 じゅ＼っぱ, 何 な＼んぱ |
-| ～杯 | ＼はい | counter for cupfuls, bowlfuls, spoonfuls, etc. | **いっぱい￣ when meaning 'lots'**<br>**5杯・ごはい￣**<br>Sound changes: 1 い＼っぱい, 3 さ＼んばい, 6 ろ＼っぱい, 8 は＼っぱい, 10 じゅ＼っぱい, 何 な＼んばい |
-| ～敗 | はい￣ | losses | Sound changes: 1 いっぱい￣, 3 さんぱい￣, 4 よんぱい￣, 6 ろっぱい￣, 8 はっぱい￣, 10 じゅっぱい￣, 何 なんぱい￣ |
-| ～泊 | ＼はく | counter for nights of a stay | Sound changes: 1 いっぱく＼, 3 さ＼んぱく, 4 よ＼んぱく, 6 ろっぱく＼, 8 はっぱく＼, 10 じゅっぱく＼, 何 な＼んぱく |
-| ～拍 | ＼はく | beats in music; morae | Sound changes: 1 いっぱく＼, 3 さ＼んぱく, 4 よ＼んぱく, 6 ろっぱく＼, 8 はっぱく＼, 10 じゅっぱく＼, 何 な＼んぱく |
-| ～刷毛 | ⚠ はけ | brush strokes of paint or sauce | — |
-| ～箱・はこ | ＼はこ | counter for boxes (or boxed objects) | Sound changes: 3 also さ＼んぱこ, 10 じゅ＼っぱこ, 何 な＼んばこ |
-| ～柱 | は＼しら | gods; pillars | — |
-| ～鉢 | ＼はち | bowls, pots | Sound changes: 3 also さ＼んぱち, 6 also ろ＼っぱち, 8 はっぱち＼, 10 じゅ＼っぱち, 何 な＼んぱち |
-| ～発・はつ (counter) | ＼はつ | counter for gunshots, bursts of gas, etc.; counter for bullets, bombs | Sound changes: 1 いっぱつ＼, 3 さ＼んぱつ, 4 よ＼んぱつ, 6 ろっぱつ＼, 8 はっぱつ＼, 10 じゅっぱつ＼, 何 な＼んぱつ |
-| ～腹 | ＼はら | counter for hard roe | 一腹 ひと＼はら |
+| ～波・は (counter) | ＼は (NHK) | counter for waves (of a repeated occurrence)<br>counts: waves; air raids, demonstrations (Tofugu) | Exceptions: 1 い＼っぱ, 3 さ＼んぱ, 4 よ＼んぱ, 6 ろ＼っぱ, 10 じ＼っぱ / じゅ＼っぱ, 何 な＼んぱ<br>Other dictionaries: 一波 い＼っぱ (大辞泉, 三省堂, 新明解) |
+| ～派・は (counter) | ＼は (NHK) | counts: factions and schools of thought (Tofugu) | Exceptions: 1 い＼っぱ, 3 さ＼んぱ, 4 よ＼んぱ, 6 ろ＼っぱ, 10 じ＼っぱ / じゅ＼っぱ, 何 な＼んぱ<br>Other dictionaries: 一派 い＼っぱ (大辞泉, 三省堂, 新明解) |
+| ～杯 | ＼はい (NHK) | counter for cupfuls, bowlfuls, spoonfuls, etc. / counter for boats / counter for octopuses and squid | Exceptions: 1 い＼っぱい, 3 さ＼んばい, 5 ご＼はい / ごはい￣, 6 ろ＼っぱい / ろく＼はい (also), 7 なな＼はい / しち＼はい (also), 8 は＼っぱい / はち＼はい (also), 10 じ＼っぱい / じゅ＼っぱい, 何 な＼んばい<br>Other dictionaries: 一杯 い＼っぱい (大辞泉 by use, 三省堂 by use, 新明解 by use) / いっぱい￣ (大辞泉 by use, 三省堂 by use, 新明解 by use)<br>いっぱい￣ when it means “lots” (大辞泉, 三省堂, 新明解, NotOrange) |
+| ～敗 | はい￣ (NHK) | counter for losses | Exceptions: 1 いっぱい￣, 3 さんぱい￣, 4 よんぱい￣, 6 ろっぱい￣ / ろくはい￣ (also), 7 ななはい￣ / しちはい￣ (also), 8 はっぱい￣ / はちはい￣ (also), 10 じっぱい￣ / じゅっぱい￣, 何 なんぱい￣<br>Other dictionaries: 一敗 いっぱい￣ (大辞泉, 三省堂, 新明解) |
+| ～泊 | ＼はく (NHK) | counter for nights of a stay | Exceptions: 1 いっぱく＼, 2 に＼はく / ふた＼はく (also), 3 さ＼んぱく, 4 よ＼んぱく / よ＼んはく (also), 6 ろっぱく＼ / ろく＼はく (also), 8 はっぱく＼ / はち＼はく (also), 10 じっぱく＼ / じゅっぱく＼, 何 な＼んぱく<br>Other dictionaries: 一泊 いっぱく＼ (大辞泉, 新明解) / いっぱく￣ (新明解 2nd); 半泊 はんぱく￣ (新明解) |
+| ～拍 | ＼はく (NHK) | beat / mora<br>counts: beats in music; morae (Tofugu) | Exceptions: 1 いっぱく＼, 2 に＼はく / ふた＼はく (also), 3 さ＼んぱく, 4 よ＼んぱく / よ＼んはく (also), 6 ろっぱく＼ / ろく＼はく (also), 8 はっぱく＼ / はち＼はく (also), 10 じっぱく＼ / じゅっぱく＼, 何 な＼んぱく<br>Other dictionaries: 一拍 いっぱく＼ (大辞泉, 新明解) / いっぱく￣ (三省堂, 新明解 as an adverb); 半拍 はんぱく￣ (大辞泉, 新明解) |
+| ～刷毛 | ⚠ はけ | counts: brush strokes of paint or sauce (Tofugu) | — |
+| ～箱・はこ | ＼はこ (NHK) | counter for boxes (or boxed objects) | Exceptions: 3 み＼はこ / さ＼んばこ (also) / さ＼んぱこ, 4 よ＼んはこ / よ＼はこ (also), 6 ろく＼はこ / ろ＼っぱこ (also), 8 はち＼はこ / は＼っぱこ (also), 10 じ＼っぱこ / じゅ＼っぱこ, 何 な＼んばこ / な＼んぱこ |
+| ～柱 | は＼しら (NHK) | counter for buddhas, gods, nobles, etc. | Exceptions: 1 ひとは＼しら / ひと＼はしら, 2 ふたは＼しら / ふた＼はしら, 5 いつは＼しら / いつ＼はしら / ごは＼しら (also), 7 ななは＼しら / なな＼はしら |
+| ～鉢 | ＼はち (NHK) | bowl; pot; basin / (plant) pot; flowerpot | Exceptions: 3 み＼はち / さ＼んぱち, 4 よ＼んはち / よ＼はち (also), 6 ろく＼はち / ろっぱち＼ (also) / ろ＼っぱち, 8 はっぱち＼ / は＼っぱち, 10 じ＼っぱち / じゅ＼っぱち, 何 な＼んぱち |
+| ～発・はつ (counter) | ＼はつ (NHK) | counter for engines (on an aircraft) / counter for gunshots, bursts of gas, etc.; counter for bullets, bombs, etc.; counter for blows (punches); counter for jokes, puns, etc.; counter for ideas, thoughts or guesses / counter for ejaculations or sexual intercourse | Exceptions: 1 いっぱつ＼, 3 さ＼んぱつ, 4 よ＼んぱつ / よ＼んはつ (also), 6 ろっぱつ＼ / ろく＼はつ (also), 8 はっぱつ＼, 10 じっぱつ＼ / じゅっぱつ＼, 何 な＼んぱつ<br>Other dictionaries: 一発 いっぱつ＼ (大辞泉, 三省堂, 新明解) / いっぱつ￣ (新明解 as an adverb) |
+| ～腹 | ＼はら (pattern of the words on the right) | counter for hard roe / counter for containers with bulging middles (pots, vases, etc.) | 一腹 ひと＼はら (NHK, 三省堂, 新明解) |
 | ～針・はり | ⚠ はり | counter for stitches | — |
-| ～張り・はり | ⚠ はり | tents, lanterns, bows, mosquito nets | — |
-| ～版・はん | ＼はん | counter for editions of a publication | Sound changes: 1 い＼っぱん, 3 さ＼んぱん, 4 よ＼んぱん, 6 ろ＼っぱん, 10 じゅ＼っぱん, 何 な＼んぱん |
-| ～班・はん (counter) | ＼はん | group; party | Sound changes: 1 い＼っぱん, 3 さ＼んぱん, 4 よ＼んぱん, 6 ろ＼っぱん, 8 は＼っぱん, 10 じゅ＼っぱん, 何 な＼んぱん |
-| ～犯・はん (counter) | ⚠ はん | criminal records | — |
-| ～判・はん | ⚠ はん | paper sizes (A4, B5) | — |
-| ～斑 | ⚠ はん | spots and speckles | Sound changes: 1 いっぱん |
-| ～場所 | ばしょ￣ | sumo tournaments | 1場所・ひと＼ばしょ<br>2場所・ふた＼ばしょ |
-| ～馬身 | ⚠ ばしん | horse lengths in racing | — |
-| ～第○番 | ＼ばん | — | 第3番・だ＼い・さんばん￣<br>第5番・だ＼い・ごばん￣ |
-| ～番地・ばんち (counter) | ば＼んち | address; residence | — |
-| ～番手・ばんて (counter) | ば＼んて | turns; thread count | — |
-| ～番目 | ばんめ＼ | the nth ... | — |
-| ～パターン | ⚠ ぱたーん | patterns, variations | — |
-| ～パック | ぱ＼っく | packs, cartons | Sound changes: 10 じゅっぱ＼っく |
-| ～ヒット | ⚠ ひっと | hits in baseball or search results | — |
-| ～筆・ひつ | ⚠ ひつ | plots of land | 一筆 いっぴつ￣ / いっぴつ＼<br>三筆 さんぴつ￣ / さ＼んぴつ |
-| ～票・ひょう (counter) | ＼ひょう | votes | Sound changes: 1 い＼っぴょう, 3 さ＼んびょう, 6 ろ＼っぴょう, 10 じゅ＼っぴょう, 何 な＼んびょう |
-| ～俵 | ⚠ ひょう | straw bags of rice or charcoal | Sound changes: 1 いっぴょう |
-| ～拍子 | ⚠ ひょうし | time; meter | 三拍子 さんびょ＼うし<br>四拍子 よんびょ＼うし / しびょ＼うし |
-| ～片・ひら | ⚠ ひら | counter for thin, flat things (petals, leaves, etc.) | 一片 ひと＼ひら<br>一枚 ひと＼ひら |
-| ～品目 | ひ＼んもく | item; commodity | Sound changes: 10 じゅっひ＼んもく |
-| ～尾 | ＼び | fish, shrimp | — |
-| ～便・びん (counter) | ＼びん | flight (e.g. airline flight); trip (e.g. train trip) | — |
-| ～瓶・びん | ⚠ びん | bottles and jars | — |
-| ～ピクセル | ⚠ ぴくせる | pixels | — |
-| ～ピース | ⚠ ぴーす | pieces, as of a puzzle | — |
-| ～封 | ⚠ ふう | sealed envelopes and letters | 一封 いっぷう￣ / いっぷ＼う<br>Sound changes: 3 さんぷう |
-| ～服・ふく (counter) | ⚠ ふく | doses, sips of tea, a smoke, a rest | 一服 いっぷく＼ / いっぷく￣ |
-| ～袋 | ふ＼くろ | bag; sack | Sound changes: 10 じゅっぷ＼くろ |
-| ～房 | ⚠ ふさ | bunches of grapes or bananas | 一房 ひとふさ |
-| ～節・ふし | ⚠ ふし | bamboo or wood joints; tunes | 七節 なな＼ふし |
-| ～筆・ふで | ⚠ ふで | brush or pen strokes | 一筆 ひと＼ふで |
-| ～舟 | ⚠ ふね | counter for boat-shaped containers (e.g. of sashimi) | — |
-| 〜振り | ＼ふり | swings of a bat or sword | — |
-| ～口・ふり | ⚠ ふり | swords | — |
-| 〜部・ぶ (counter) | ＼ぶ | counter for copies of a newspaper, magazine, book | — |
-| ～分咲き | ぶざき￣ | — | — |
-| ～分袖 | ぶ＼そで | — | — |
-| ～仏 | ⚠ ぶつ | Buddha | — |
-| ～文・ぶん (counter) | ⚠ ぶん | sentences | 一文 いちぶん￣ |
-| ～文節 | ⚠ ぶんせつ | phrase units in Japanese grammar | — |
-| ～分目 | ぶんめ＼ | — | — |
-| ～プラン | ⚠ ぷらん | plans | — |
-| ～瓶・へい | ⚠ へい | jars and vases of flowers | — |
-| ～部屋・へや | ＼へや | rooms | Sound changes: 10 じゅ＼っへや |
-| ～編・へん (counter) | ＼へん | poems, essays, papers, stories | Sound changes: 1 い＼っぺん, 3 さ＼んぺん, 4 よ＼んぺん, 6 ろ＼っぺん, 10 じゅ＼っぺん, 何 な＼んぺん |
-| ～辺 | ⚠ へん | side; edge | 四辺 し＼へん<br>Sound changes: 1 いっぺん, 3 さんぺん |
-| ～遍 | ⚠ へん | number of times | 一遍 いっぺ＼ん / いっぺん￣<br>何遍 な＼んべん<br>Sound changes: 3 さんべん |
-| ～片・へん | ⚠ へん | petals, scraps and fragments | 一片 いっぺ＼ん / いっぺん￣ |
-| ～別・べつ (counter) | ⚠ べつ | partings, goodbyes | — |
-| ～弁・べん (counter) | ⚠ べん | petals | — |
-| ～ベース | ⚠ べーす | bases in baseball | — |
-| ～ページ (counter) | ぺ＼ーじ | pages | Sound changes: 10 じゅっぺ＼ーじ |
-| ～歩 | ＼ほ | steps when walking, or steps of progress | Sound changes: 1 い＼っぽ, 3 さ＼んぽ, 6 ろ＼っぽ, 10 じゅ＼っぽ, 何 な＼んぽ |
-| ～舗 | ⚠ ほ | folded maps | — |
-| ～包 | ⚠ ほう | bags of powdered or granulated medicine | — |
-| ～峰 | ⚠ ほう | mountain peaks | — |
-| ～報・ほう (counter) | ⚠ ほう | reports and news updates | 一報 いっぽう￣ |
-| ～本・ほん (counter) | ＼ほん | counter for long, thin objects (sticks, tubes, strings, bottles, pillars, rivers, rail lines, etc.) | ５本・ごほん￣<br>ご＼ほん<br>Sound changes: 1 い＼っぽん, 3 さ＼んぼん, 6 ろ＼っぽん, 10 じゅ＼っぽん, 何 な＼んぼん |
-| ～ポイント | ぽ＼いんと | points | Sound changes: 10 じゅっぽ＼いんと |
+| ～張り・はり | ⚠ はり | counts: tents, lanterns, bows, mosquito nets (Tofugu) | — |
+| ～版・はん | ＼はん (NHK) | counter for editions of a publication | Exceptions: 1 い＼っぱん, 3 さ＼んぱん, 4 よ＼んぱん / よ＼んはん (also), 6 ろ＼っぱん / ろく＼はん (also), 7 なな＼はん / しち＼はん (also), 8 はち＼はん / は＼っぱん (also), 10 じ＼っぱん / じゅ＼っぱん, 何 な＼んぱん<br>Also in NHK's table: 初版 しょはん￣ |
+| ～班・はん (counter) | ＼はん (NHK) | group; party; team | Exceptions: 1 い＼っぱん / いっぱ＼ん, 3 さ＼んぱん, 4 よ＼んぱん / よ＼んはん (also), 6 ろ＼っぱん / ろく＼はん (also), 8 は＼っぱん / はち＼はん (also), 10 じ＼っぱん / じゅ＼っぱん, 何 な＼んぱん<br>Other dictionaries: 一班 い＼っぱん (大辞泉) |
+| ～犯・はん (counter) | ⚠ はん | counts: criminal records (Tofugu) | — |
+| ～判・はん | ⚠ はん | size (of paper or books) | — |
+| ～斑 | ⚠ はん | spots; speckles; mottles | — |
+| ～場所 | ばしょ￣ (NHK) | sumo tournament | Exceptions: 1 ひと＼ばしょ, 2 ふた＼ばしょ |
+| ～馬身 | ⚠ ばしん | counts: horse lengths in racing (Tofugu) | — |
+| ～第○番 | ＼ばん (NHK) | — | Exceptions: 4 だ＼い よ＼んばん / だ＼い よばん￣ (also), 7 だ＼い なな＼ばん / だ＼い しち＼ばん (also), 9 だ＼い きゅ＼うばん / だ＼い くばん￣ (also) |
+| ～番地・ばんち (counter) | ば＼んち (NHK) | address; residence | — |
+| ～番手・ばんて (counter) | ば＼んて (NHK) | counts: turns; thread count (Tofugu) | Exceptions: 4 よんば＼んて / よば＼んて (also)<br>Other dictionaries: 一番手 いちば＼んて (三省堂, 新明解); 二番手 にば＼んて (大辞泉) |
+| ～番目 | ばんめ＼ (NHK) | the nth ... | Exceptions: 4 よんばんめ＼ / よばんめ＼ (also), 9 きゅうばんめ＼ / くばんめ＼ (also) |
+| ～パターン | ⚠ ぱたーん | counts: patterns, variations (Tofugu) | — |
+| ～パック | パ＼ック (NHK) | pack; packet; carton | Exceptions: 1 いちパ＼ック / ひとパ＼ック, 2 にパ＼ック / ふたパ＼ック, 10 じっパ＼ック / じゅっパ＼ック |
+| ～ヒット | ⚠ ひっと | counts: hits in baseball or search results (Tofugu) | — |
+| ～筆・ひつ | 一筆 いっぴつ￣ (NHK, 大辞泉, 三省堂, 新明解) / いっぴつ＼ (NHK 2nd, 新明解 2nd) | (land) lot; plot | — |
+| ～票・ひょう (counter) | ＼ひょう (NHK) | vote; ballot | Exceptions: 1 い＼っぴょう, 3 さ＼んびょう, 6 ろ＼っぴょう / ろく＼ひょう (also), 8 はち＼ひょう / は＼っぴょう (also), 10 じ＼っぴょう / じゅ＼っぴょう, 何 な＼んびょう<br>Other dictionaries: 一票 い＼っぴょう (大辞泉, 三省堂, 新明解) |
+| ～俵 | 一俵 い＼っぴょう (NHK) | counter for sacks (of rice, potatoes, coal, etc.)<br>counts: straw bags of rice or charcoal (Tofugu) | — |
+| ～拍子 | 二拍子 にびょ＼うし (三省堂, 新明解) | time; meter; metre; rhythm | 三拍子 さんびょ＼うし (NHK, 大辞泉, 三省堂, 新明解)<br>四拍子 しびょ＼うし (NHK, 大辞泉, 三省堂, 新明解) / よんびょ＼うし (NHK, 三省堂) |
+| ～片・ひら | 一片 ひと＼ひら (NHK, 大辞泉, 三省堂, 新明解) | counter for thin, flat things (petals, leaves, etc.) | — |
+| ～品目 | ひ＼んもく (NHK) | item; commodity; list of articles | Exceptions: 10 じっひ＼んもく / じゅっひ＼んもく |
+| ～尾 | ＼び (NHK) | counter for fish, shrimp, etc. | Exceptions: 7 なな＼び / しち＼び (also) |
+| ～便・びん (counter) | ＼びん / びん￣ (NHK) | flight (e.g. airline flight); trip (e.g. train trip); sailing (e.g. ferry voyage); service | — |
+| ～瓶・びん | ⚠ びん | bottle; jar; decanter; flagon; phial; vial | — |
+| ～ピクセル | ⚠ ぴくせる | pixel; picture element | — |
+| ～ピース | ⚠ ぴーす | counts: pieces, as of a puzzle (Tofugu) | — |
+| ～封 | 一封 いっぷう￣ (NHK, 大辞泉, 三省堂) / いっぷ＼う (NHK 2nd) | counts: sealed envelopes and letters (Tofugu) | — |
+| ～服・ふく (counter) | 一服 いっぷく＼ (NHK by use, 新明解 by use) / いっぷく￣ (NHK by use, 大辞泉, 三省堂, 新明解 by use) | counter for doses of medicine, gulps of tea, puffs of a cigarette, etc.<br>counts: doses, sips of tea, a smoke, a rest (Tofugu) | — |
+| ～袋 | ふ＼くろ (NHK) | bag; sack; pouch | Exceptions: 1 ひとふ＼くろ / ひと＼ふくろ, 2 ふたふ＼くろ / ふた＼ふくろ, 3 みふ＼くろ / さんふ＼くろ (also), 4 よんふ＼くろ / よふ＼くろ, 6 ろくふ＼くろ / ろく＼ふくろ, 7 ななふ＼くろ / なな＼ふくろ, 8 はちふ＼くろ / はち＼ふくろ, 10 じっぷ＼くろ / じゅっぷ＼くろ |
+| ～房 | ⚠ ふさ | bunch (of grapes, bananas, etc.); cluster (of flowers) / segment (of a tangerine, etc.); section | 一房 ⚠ ひとふさ |
+| ～節・ふし | 一節 ひと＼ふし (NHK, 三省堂) | counts: bamboo or wood joints; tunes (Tofugu) | — |
+| ～筆・ふで | 一筆 ひと＼ふで (NHK, 大辞泉, 三省堂, 新明解) | counts: brush or pen strokes (Tofugu) | — |
+| ～舟 | 一舟 ひと＼ふね (新明解) | counter for boat-shaped containers (e.g. of sashimi) | — |
+| 〜振り | ＼ふり (NotOrange) | swing; shake; sweep; wave; wag / counter for swords, blades, etc.<br>counts: swings of a bat or sword (Tofugu) | — |
+| ～口・ふり | ⚠ ふり | counts: swords (Tofugu) | — |
+| 〜部・ぶ (counter) | ＼ぶ (NHK) | counter for copies of a newspaper, magazine, book, etc. | Other dictionaries: 一部 いち＼ぶ (大辞泉, 三省堂, 新明解); 二部 に＼ぶ (大辞泉, 三省堂, 新明解); 三部 さ＼んぶ (三省堂, 新明解) |
+| ～分咲き | ぶざき￣ (NHK) | — | — |
+| ～分袖 | ぶ＼そで (NHK) | — | — |
+| ～仏 | 四仏 し＼ぶつ (大辞泉) | Buddha | — |
+| ～文・ぶん (counter) | 一文 いちぶん￣ (NHK, 三省堂, 新明解) | sentence | — |
+| ～文節 | ⚠ ぶんせつ | phrase; clause; basic linguistic unit in Japanese grammar | — |
+| ～分目 | ぶんめ＼ (NHK) | — | Other dictionaries: 八分目 はちぶんめ＼ (大辞泉, 三省堂, 新明解) / はちぶんめ￣ (大辞泉 2nd, 新明解 2nd) |
+| ～プラン | ⚠ ぷらん | plan; scheme | — |
+| ～瓶・へい | ⚠ へい | counts: jars and vases of flowers (Tofugu) | — |
+| ～部屋・へや | ＼へや (NHK) | room; chamber | Exceptions: 3 み＼へや / さ＼んへや (also), 4 よ＼んへや / よ＼へや (also), 10 じ＼っへや / じゅ＼っへや |
+| ～編・へん (counter) | ＼へん (NHK) | volume (of a text) / completed literary work<br>counts: poems, essays, papers, stories (Tofugu) | Exceptions: 1 い＼っぺん, 3 さ＼んぺん, 4 よ＼んぺん / よ＼んへん (also), 6 ろ＼っぺん / ろく＼へん (also), 8 はち＼へん / は＼っぺん (also), 10 じ＼っぺん / じゅ＼っぺん, 何 な＼んぺん<br>Other dictionaries: 一編 いっぺ＼ん (大辞泉 2nd) / い＼っぺん (大辞泉) / いっぺん￣ (大辞泉 3rd) |
+| ～辺 | 一辺 いっぺ＼ん (NHK, 大辞泉 2nd, 三省堂, 新明解) / い＼っぺん (大辞泉, 新明解 2nd) | side; edge | 四辺 し＼へん (NHK, 大辞泉, 三省堂, 新明解)<br>両辺 りょ＼うへん (新明解) / りょうへん￣ (新明解 2nd) |
+| ～遍 | 一遍 いっぺ＼ん (NHK by use, 大辞泉 by use, 三省堂, 新明解) / いっぺん￣ (NHK by use, 大辞泉 by use, 新明解 as an adverb) / い＼っぺん (大辞泉 by use) | counter for occurrences<br>counts: number of times (Tofugu) | 二遍 にへ＼ん (NHK by use) / にへん￣ (NHK by use)<br>三遍 さんべ＼ん (NHK by use) / さんべん￣ (NHK by use, 三省堂)<br>百万遍 ひゃくまんべん￣ (NHK, 大辞泉, 三省堂, 新明解)<br>何遍 な＼んべん (NHK, 大辞泉, 新明解) / なんべん￣ (大辞泉 2nd) |
+| ～片・へん | 一片 いっぺ＼ん (NHK, 三省堂, 新明解) / いっぺん￣ (NHK 2nd, 大辞泉 2nd, 新明解 2nd) / い＼っぺん (大辞泉) | counter for scraps, fragments, petals, etc. | — |
+| ～別・べつ (counter) | ⚠ べつ | counts: partings, goodbyes (Tofugu) | — |
+| ～弁・べん (counter) | ⚠ べん | petal | — |
+| ～ベース | ⚠ べーす | counts: bases in baseball (Tofugu) | — |
+| ～ページ (counter) | ペ＼ージ (NHK) | page | Exceptions: 1 いちペ＼ージ / いっペ＼ージ (also), 8 はちペ＼ージ / はっペ＼ージ (also), 10 じっペ＼ージ / じゅっペ＼ージ<br>Other dictionaries: 一ページ いちペ＼ージ (三省堂) |
+| ～歩 | ＼ほ (NHK) | counter for steps<br>counts: steps when walking, or steps of progress (Tofugu) | Exceptions: 1 い＼っぽ, 3 さ＼んぽ / さ＼んぼ (also), 4 よ＼んほ / よ＼んぽ (also), 6 ろ＼っぽ, 8 はち＼ほ / は＼っぽ (also), 10 じ＼っぽ / じゅ＼っぽ, 何 な＼んぽ / な＼んぼ (also)<br>Other dictionaries: 一歩 い＼っぽ (大辞泉, 三省堂, 新明解); 百歩 ひゃ＼っぽ (三省堂, 新明解); 半歩 は＼んぽ (三省堂, 新明解); 第一歩 だ＼い い＼っぽ (大辞泉) / だ＼いいっぽ (三省堂) / だ＼いいっ ぽ＼ (新明解) |
+| ～舗 | ⚠ ほ | counter for foldable things such as maps, etc.<br>counts: folded maps (Tofugu) | — |
+| ～包 | ⚠ ほう | counter for packaged goods (esp. powdered medicine)<br>counts: bags of powdered or granulated medicine (Tofugu) | — |
+| ～峰 | ⚠ ほう | counts: mountain peaks (Tofugu) | — |
+| ～報・ほう (counter) | 一報 いっぽう￣ (NHK, 大辞泉, 三省堂, 新明解) | counts: reports and news updates (Tofugu) | 三報 さんぽう￣ (大辞泉)<br>第一報 だ＼い いっぽう￣ (NHK) / だ＼いいっ ぽう￣ (新明解) |
+| ～本・ほん (counter) | ＼ほん (NHK) | counter for long, thin objects (sticks, tubes, strings, bottles, pillars, rivers, rail lines, etc.) / counter for films, TV shows, etc. / counter for telephone calls, letters, and emails / counter for goals, home runs, etc. / counter for rounds or points (in judo, kendo, etc.) | Exceptions: 1 い＼っぽん, 3 さ＼んぼん, 5 ごほん￣, 6 ろ＼っぽん / ろく＼ほん (also), 8 はち＼ほん / は＼っぽん (also), 10 じ＼っぽん / じゅ＼っぽん, 何 な＼んぼん<br>Other dictionaries: 一本 い＼っぽん (大辞泉, 三省堂 by use, 新明解 by use) / いっぽん￣ (大辞泉 2nd, 三省堂 by use, 新明解 by use); 二本 に＼ほん (大辞泉, 新明解); 三本 さ＼んぼん (大辞泉)<br>五本 also ご＼ほん (NotOrange) |
+| ～ポイント | ポ＼イント (NHK) | point (of a story, argument, etc.); key point; important part | Exceptions: 1 いちポ＼イント / いっポ＼イント (also), 10 じっポ＼イント / じゅっポ＼イント |
 
 <a name="r12-2-ま"></a>
 
 #### ま row
 
-| Card | Accent | Meaning | Examples and notes |
+| Counter | Accent | Meaning | Examples and notes |
 |---|---|---|---|
-| ～間・ま (counter) | ＼ま | rooms | 一間 ひと＼ま |
-| ～枚 | ＼まい | thin, flat things (paper, plates, shirts) | ５枚・ごまい￣<br>ご＼まい |
-| ～巻き | ⚠ まき | roll (e.g. of cloth) | 一巻 ひとまき |
-| ～幕 | ＼まく | acts of a play | — |
-| ～第○幕 | ＼まく | — | — |
-| ～幕目 | まくめ＼ | — | — |
-| ～升・ます | ＼ます | square on a grid; cell of a grid | — |
-| ～回り・まわり (counter) | ま＼わり | times around something; rounds, laps | 一回り ひとま＼わり / ひと＼まわり |
-| ～峰・みね | ⚠ みね | mountain peaks | — |
-| ～目・め (counter) | ⚠ め | stitches and squares; a look, a glance | 一目 ひと＼め<br>二目 ふため＼ / ふため￣<br>両目 りょうめ￣ |
-| ～名・めい (counter) | ＼めい | people | — |
-| ～面・めん (counter) | ⚠ めん | counter for broad, flat objects, levels or stages, e.g. in a video game | 一面 いちめん￣ / いち＼めん<br>四面 し＼めん / しめん￣<br>両面 りょうめん￣ / りょうめ＼ん |
-| ～目・もく | ＼もく | points and stones in go | — |
-| ～文字 | ＼もじ | letters and characters | — |
-| ～盛り・もり | ⚠ もり | bowls of oranges, offering bowls and plates, full baskets of fruit | — |
-| ～問 | ＼もん | questions on a test | 5問・ごもん￣ |
-| ～門・もん (counter) | ⚠ もん | cannons; gates | 一門 いち＼もん / いちもん￣<br>三門 さんもん￣ |
+| ～間・ま (counter) | ＼ま (pattern of the words on the right) | room | 一間 ひと＼ま (NHK, 三省堂)<br>半間 はんま￣ (大辞泉, 新明解) / はんま＼ (新明解 2nd) |
+| ～枚 | ＼まい (NHK) | counter for thin, flat objects (e.g. sheets of paper, plates, coins) / counter for portions of gyōza or soba / counter for ranks / counter for wrestlers of a particular rank / counter for fields or rice paddies / counter for palanquin bearers<br>counts: thin, flat things (paper, plates, shirts) (Tofugu) | Exceptions: 4 よ＼んまい / よまい￣ (also), 5 ごまい￣, 7 なな＼まい / しち＼まい (also)<br>Other dictionaries: 一枚 いち＼まい (大辞泉, 三省堂, 新明解); 二枚 に＼まい (新明解); 千枚 せ＼んまい (大辞泉, 三省堂 by use, 新明解) / せんまい￣ (三省堂 by use)<br>五枚 also ご＼まい (NotOrange) |
+| ～巻き | ⚠ まき | roll (e.g. of cloth) | 一巻 ⚠ ひとまき |
+| ～幕 | ＼まく (NHK) | act (in a play) | Exceptions: 2 ふた＼まく / ふたまく＼, 3 さ＼んまく / み＼まく (also), 4 よ＼んまく / よ＼まく (also), 7 なな＼まく / しち＼まく (also)<br>Other dictionaries: 一幕 ひと＼まく (大辞泉, 三省堂, 新明解); 第二幕 だ＼い に＼まく (三省堂) |
+| ～第○幕 | ＼まく (NHK) | — | Also in NHK's table: 序幕 じょまく￣ |
+| ～幕目 | まくめ＼ (NHK) | — | Also in NHK's table: 序幕 じょまく￣ |
+| ～升・ます | ＼ます (NotOrange) | square on a grid; cell of a grid | — |
+| ～回り・まわり (counter) | ま＼わり (pattern of the words on the right) | round; turn / size / 12-year period; 12-year age difference<br>counts: times around something; rounds, laps (Tofugu) | 一回り ひとま＼わり (NHK, 大辞泉, 三省堂, 新明解) / ひと＼まわり (NHK 2nd, 大辞泉 2nd, 新明解 2nd) |
+| ～峰・みね | ⚠ みね | counts: mountain peaks (Tofugu) | — |
+| ～目・め (counter) | 一目 ひと＼め (NHK, 大辞泉, 三省堂, 新明解) | counts: stitches and squares; a look, a glance (Tofugu) | 二目 ふため＼ (NHK, 大辞泉 2nd, 三省堂) / ふため￣ (NHK 2nd) / ふた＼め (NHK 3rd, 大辞泉, 新明解) |
+| ～名・めい (counter) | ＼めい (NHK) | counter for people (usu. seating, reservations and such) | Exceptions: 4 よ＼んめい / よ＼めい (also), 7 なな＼めい / しち＼めい (also)<br>Other dictionaries: 一名 いち＼めい (大辞泉, 三省堂 by use, 新明解 by use) / いちめい￣ (三省堂 by use, 新明解 by use) |
+| ～面・めん (counter) | 一面 いちめん￣ (NHK, 大辞泉, 三省堂, 新明解) / いち＼めん (NHK 2nd, 新明解 2nd) | counter for broad, flat objects, levels or stages, e.g. in a video game | 三面 さんめん￣ (NHK, 大辞泉, 三省堂, 新明解)<br>四面 し＼めん (NHK, 大辞泉, 三省堂, 新明解) / しめん￣ (NHK 2nd)<br>八面 はち＼めん (三省堂, 新明解) / はちめん￣ (新明解 2nd)<br>両面 りょうめん￣ (NHK, 大辞泉 2nd, 三省堂, 新明解) / りょうめ＼ん (NHK 2nd, 大辞泉, 新明解 2nd)<br>半面 はんめ＼ん (NHK, 大辞泉, 三省堂, 新明解 2nd) / はんめん￣ (NHK 2nd, 大辞泉 2nd, 新明解) |
+| ～目・もく | ＼もく (NHK) | counter for played stones; counter for surrounded points | Exceptions: 7 なな＼もく / しち＼もく (also) |
+| ～文字 | ＼もじ (NotOrange) | letter (of an alphabet); character | 一文字 ひと＼もじ (NHK, 大辞泉, 新明解) |
+| ～盛り・もり | 一盛り ひと＼もり (新明解) | serving (of food); helping<br>counts: bowls of oranges, offering bowls and plates, full baskets of fruit (Tofugu) | — |
+| ～問 | ＼もん (NHK) | counter for questions<br>counts: questions on a test (Tofugu) | Exceptions: 5 ごもん￣ / ご＼もん (also), 7 なな＼もん / しち＼もん (also)<br>Other dictionaries: 一問 いち＼もん (新明解) |
+| ～門・もん (counter) | ⚠ もん | counter for cannons<br>counts: cannons; gates (Tofugu) | — |
 
 <a name="r12-2-や"></a>
 
 #### や row
 
-| Card | Accent | Meaning | Examples and notes |
+| Counter | Accent | Meaning | Examples and notes |
 |---|---|---|---|
-| ～夜 | ＼や | nights | — |
-| ～役・やく (counter) | ＼やく | scoring hands | — |
-| ～山・やま (counter) | ⚠ やま | mountains; piles | 一山 ひと＼やま |
-| ～湯・ゆ | ⚠ ゆ | hot springs (とう is more common) | — |
+| ～夜 | ＼や (NHK) | counter for nights | Other dictionaries: 一夜 いち＼や (大辞泉, 三省堂, 新明解); 八十八夜 はちじゅうはち＼や (大辞泉, 三省堂, 新明解); 十三夜 じゅうさ＼んや (大辞泉, 三省堂, 新明解) / じゅうさんや￣ (新明解 2nd); 十五夜 じゅうごや￣ (大辞泉, 三省堂, 新明解); 十六夜 じゅうろく＼や (新明解) / じゅうろくや￣ (新明解 2nd) |
+| ～役・やく (counter) | ＼やく (NHK) | scoring combination; hand; yaku; meld | — |
+| ～山・やま (counter) | 一山 ひと＼やま (NHK, 大辞泉, 三省堂, 新明解) | mountain; hill / heap; pile; stack; mountain<br>counts: mountains; piles (Tofugu) | — |
+| ～湯・ゆ | ⚠ ゆ | counts: hot springs (とう is more common) (Tofugu) | — |
 | ～ユニット | ⚠ ゆにっと | unit | — |
-| ～夜・よ | ⚠ よ | nights | 一夜 ひと＼よ |
-| ～葉 | ⚠ よう | counter for leaves, pieces of paper, etc. | 五葉 ごよう￣ |
-| ～翼 | ⚠ よく | wings; a role one takes on | 一翼 いちよく￣<br>両翼 りょうよく￣ |
-| ～装い | ⚠ よそい | ladles or scoops of food | — |
+| ～夜・よ | 一夜 ひと＼よ (NHK, 大辞泉, 三省堂, 新明解) | night; evening | 百夜 もも＼よ (三省堂)<br>幾夜 い＼くよ (大辞泉) |
+| ～葉 | 一葉 いちよう￣ (NHK, 大辞泉 2nd, 三省堂, 新明解 2nd) / いち＼よう (大辞泉, 新明解) | counter for leaves, pieces of paper, etc. | — |
+| ～翼 | 一翼 いちよく￣ (NHK, 大辞泉, 三省堂, 新明解) | counts: wings; a role one takes on (Tofugu) | 両翼 りょうよく￣ (NHK, 大辞泉, 三省堂, 新明解) |
+| ～装い | ⚠ よそい | counts: ladles or scoops of food (Tofugu) | — |
 
 <a name="r12-2-ら"></a>
 
 #### ら row
 
-| Card | Accent | Meaning | Examples and notes |
+| Counter | Accent | Meaning | Examples and notes |
 |---|---|---|---|
-| ～ラウンド | ⚠ らうんど | rounds | — |
-| ～流・りゅう (counter) | りゅう￣ | flags, banners | 一流 いちりゅう￣<br>三流 さんりゅう￣ |
-| ～両 | ＼りょう | train cars | as old money: りょ＼う / ＼りょう |
-| ～嶺・りょう | ⚠ りょう | mountain ranges and ridges | — |
-| ～輪 | ＼りん | flowers; wheels | — |
-| ～鱗 | ⚠ りん | fish scales; fish | — |
-| ～塁 | ⚠ るい | bases in baseball | 一塁 いち＼るい / いちるい￣<br>三塁 さ＼んるい / さんるい￣ |
-| ～ルーム | ⚠ るーむ | rooms | — |
-| ～礼 | ⚠ れい | bow (i.e. bending of the body); bowing | 一礼 いちれい￣ |
-| ～嶺 | ⚠ れい | mountain ranges and ridges | — |
-| ～列 | ＼れつ | rows, lines, queues | — |
-| ～連 | れん￣ | things strung or linked together; gacha rolls | NHK lists ＼れん first, れん￣ second |
-| ～レース | ⚠ れーす | races | — |
-| ～浪 | ⚠ ろう | years spent preparing for entrance exams after failing | 一浪 いちろう￣ |
-| ～路線 | ⚠ ろせん | train and bus lines | — |
-| ～ロール | ⚠ ろーる | rolls | — |
+| ～ラウンド | ⚠ らうんど | round (table, collar, etc.) | — |
+| ～流・りゅう (counter) | りゅう￣ (NotOrange) | counter for flags, banners, etc. | 一流 いちりゅう￣ (NHK, 大辞泉, 三省堂, 新明解)<br>二流 にりゅう￣ (NHK, 大辞泉, 三省堂, 新明解)<br>三流 さんりゅう￣ (NHK, 大辞泉, 三省堂, 新明解)<br>第一流 だ＼い いちりゅう￣ (NHK, 新明解) / だ＼いいちりゅう (三省堂) |
+| ～両 | vehicles: ＼りょう (NHK)<br>old money: りょ＼う / ＼りょう (NHK) | counter for carriages (e.g. in a train); counter for vehicles<br>counts: train cars (Tofugu) | Other dictionaries: 一両 いち＼りょう (大辞泉, 三省堂 by use) / いちりょ＼う (三省堂 by use); 十両 じゅうりょ＼う (大辞泉, 三省堂, 新明解); 千両 せ＼んりょう (大辞泉, 三省堂, 新明解); 万両 ま＼んりょう (大辞泉, 三省堂, 新明解) |
+| ～嶺・りょう | ⚠ りょう | counts: mountain ranges and ridges (Tofugu) | — |
+| ～輪 | ＼りん (NHK) | counter for wheels and flowers | Exceptions: 4 よ＼んりん / よ＼りん (also), 7 なな＼りん / しち＼りん (also)<br>Other dictionaries: 一輪 いち＼りん (大辞泉, 三省堂, 新明解) |
+| ～鱗 | ⚠ りん | counts: fish scales; fish (Tofugu) | — |
+| ～塁 | 一塁 いち＼るい (NHK, 大辞泉 2nd, 三省堂, 新明解) / いちるい￣ (NHK 2nd, 大辞泉, 新明解 2nd) | counts: bases in baseball (Tofugu) | 二塁 に＼るい (NHK, 大辞泉, 三省堂, 新明解) / にるい￣ (NHK 2nd, 大辞泉 2nd)<br>三塁 さ＼んるい (NHK, 大辞泉, 三省堂, 新明解) / さんるい￣ (NHK 2nd) |
+| ～ルーム | ⚠ るーむ | room | — |
+| ～礼 | 一礼 いちれい￣ (NHK, 大辞泉, 三省堂, 新明解) | bow (i.e. bending of the body); bowing | — |
+| ～嶺 | ⚠ れい | counts: mountain ranges and ridges (Tofugu) | — |
+| ～列 | ＼れつ (NHK) | counter for rows<br>counts: rows, lines, queues (Tofugu) | Exceptions: 1 いち＼れつ / いちれつ＼<br>Other dictionaries: 一列 いち＼れつ (大辞泉, 新明解) |
+| ～連 | ＼れん / れん￣ (NHK) | things strung in a line, e.g. pearls, dried fish, spans of a bridge, etc.<br>counts: things strung or linked together; gacha rolls (Tofugu) | Other dictionaries: 一連 いち＼れん (新明解 by use) / いちれん￣ (大辞泉, 三省堂, 新明解 by use); 三連 さんれん￣ (新明解) |
+| ～レース | ⚠ れーす | race | — |
+| ～浪 | 一浪 いちろう￣ (NHK, 三省堂, 新明解) | person who has spent X years after graduating high school attempting to get admitted to (a specific) university<br>counts: years spent preparing for entrance exams after failing (Tofugu) | — |
+| ～路線 | ⚠ ろせん | route (bus, train, air, etc.); line | — |
+| ～ロール | ⚠ ろーる | roll; rolling up | — |
 
 <a name="r12-2-わ"></a>
 
 #### わ row
 
-| Card | Accent | Meaning | Examples and notes |
+| Counter | Accent | Meaning | Examples and notes |
 |---|---|---|---|
-| ～話 | ＼わ | episodes, chapters and stories | — |
-| ～把 | ＼わ | bunches of greens or noodles | Sound changes: 10 じゅ＼っぱ |
-| ～枠・わく (counter) | ＼わく | slots, frames; gates in horse racing | — |
-| ～椀 | ⚠ わん | bowls of soup or rice | — |
-| ～ワード | ⚠ わーど | words | — |
+| ～話 | ＼わ (NHK) | counter for stories, episodes of TV series, etc.<br>counts: episodes, chapters and stories (Tofugu) | — |
+| ～把 | ＼わ (NHK) | counter for bundles<br>counts: bunches of greens or noodles (Tofugu) | Exceptions: 10 じ＼っぱ / じゅ＼っぱ |
+| ～枠・わく (counter) | ＼わく (NHK) | counts: slots, frames; gates in horse racing (Tofugu) | — |
+| ～椀 | ⚠ わん | counter for bowls of food or drink<br>counts: bowls of soup or rice (Tofugu) | — |
+| ～ワード | ⚠ わーど | word | — |
 
 ### 12.3 ～つ
 
-| Card | Accent | Meaning | Examples and notes |
+These are Japanese number words, so each one has its own accent. The ones that drop at the end go flat when used as an adverb: みっつ￣ ください￣ (みっつ＼ on its own).
+
+| Number | Accent | Meaning | Notes |
 |---|---|---|---|
-| 一つ | ひと＼つ | 1 thing | — |
-| 二つ | ふたつ＼ | 2 things | NHK also lists ふたつ￣ |
-| 三つ | みっつ＼ | 3 things | NHK also lists みっつ￣ |
-| 四つ | よっつ＼ | 4 things | NHK also lists よ＼つ / よっつ￣ |
-| 五つ | いつ＼つ | 5 things | — |
-| 六つ | むっつ＼ | 6 things | NHK also lists むっつ￣ |
-| 七つ | なな＼つ | 7 things | — |
-| 八つ | やっつ＼ | 8 things | NHK also lists やつ＼ / やっつ￣ |
-| 九つ | ここ＼のつ | 9 things | — |
-| 十 (as in 一つ, 二つ…) | と＼お | ten things | — |
+| 一つ | ひと＼つ (NHK, 大辞泉, 三省堂, 新明解) | 1 thing | — |
+| 二つ | ふたつ＼ (NHK, 大辞泉, 三省堂, 新明解) | 2 things | As an adverb: ふたつ￣ (NHK, 新明解) |
+| 三つ | みっつ＼ (NHK, 大辞泉, 三省堂, 新明解) | 3 things | As an adverb: みっつ￣ (NHK, 新明解) |
+| 四つ | よっつ＼ (NHK, 大辞泉, 三省堂, 新明解) | 4 things | As an adverb: よっつ￣ (NHK, 新明解)<br>Also read よつ: よ＼つ (NHK, 大辞泉 2nd, 三省堂, 新明解) / よつ＼ (大辞泉, 三省堂, 新明解) |
+| 五つ | いつ＼つ (NHK, 大辞泉, 三省堂, 新明解) | 5 things | — |
+| 六つ | むっつ＼ (NHK, 大辞泉, 三省堂, 新明解) | 6 things | As an adverb: むっつ￣ (NHK, 新明解) |
+| 七つ | なな＼つ (NHK, 大辞泉, 三省堂, 新明解) | 7 things | — |
+| 八つ | やっつ＼ (NHK, 大辞泉, 三省堂, 新明解) | 8 things | As an adverb: やっつ￣ (NHK, 新明解)<br>Also read やつ: やつ＼ (NHK, 大辞泉, 新明解) / や＼つ (三省堂) |
+| 九つ | ここ＼のつ (NHK, 大辞泉, 三省堂) | 9 things | — |
+| 十 (as in 一つ, 二つ…) | と＼お (NHK, 大辞泉, 三省堂, 新明解) | ten things | As an adverb: とお￣ (NHK, 新明解) / と＼お (NHK) |
 
 ### 12.4 ～人
 
-| Card | Accent | Meaning | Examples and notes |
+Learn 1–5 one by one. From 6 on, the drop comes right before 人, except in numbers that end in 4, 5 or 9 (に＼ん).
+
+| Number | Accent | Meaning | Notes |
 |---|---|---|---|
-| 一人 | ひと＼り | 1 person | — |
-| 二人 | ふたり＼ | 2 people | — |
-| 三人 | さんに＼ん | 3 people | さんにん￣ when it's an adverb<br>e.g. さんにん￣ いる￣ |
-| 4人 | よに＼ん | 4 people | よにん￣ when it's an adverb<br>e.g. よにん￣ いる￣ |
-| 5人 | ごに＼ん | 5 people | ごにん￣ when it's an adverb<br>e.g. ごにん￣ いる￣ |
-| 6人 | ろく＼にん | 6 people | — |
-| 7人 | しち＼にん<br>なな＼にん | 7 people | — |
-| 8人 | はち＼にん | 8 people | — |
-| 9人 | くに＼ん | 9 people | くにん￣ when it's an adverb<br>e.g. くにん￣ いる￣ |
-| 10人 | じゅ＼うにん | 10 people | — |
-| 11人 | じゅういち＼にん | 11 people | — |
-| 12人 | じゅうに＼にん | 12 people | — |
-| 13人 | じゅうさ＼んにん | 13 people | — |
-| 14人 | じゅうよに＼ん | 14 people | — |
-| 15人 | じゅうごに＼ん | 15 people | — |
-| 16人 | じゅうろく＼にん | 16 people | — |
-| 17人 | じゅうしち＼にん<br>じゅうなな＼にん | 17 people | — |
-| 18人 | じゅうはち＼にん | 18 people | — |
-| 19人 | じゅうくに＼ん<br>じゅうきゅ＼うにん | 19 people | — |
-| 20人 | にじゅ＼うにん | 20 people | — |
+| 一人 | ひと＼り (NHK, 大辞泉, 三省堂, 新明解) | 1 person | — |
+| 二人 | ふたり＼ (NHK, 大辞泉, 三省堂, 新明解) | 2 people | As an adverb: ふたり￣ (NHK, 新明解) |
+| 三人 | さんに＼ん (NHK, 三省堂, 新明解) | 3 people | As an adverb: さんにん￣ (新明解, NotOrange), e.g. さんにん￣ いる￣ |
+| 4人 | よに＼ん (NHK) | 4 people | As an adverb: よにん￣ (NotOrange), e.g. よにん￣ いる￣ |
+| 5人 | ごに＼ん (NHK) | 5 people | As an adverb: ごにん￣ (NotOrange), e.g. ごにん￣ いる￣ |
+| 6人 | ろく＼にん (NHK) | 6 people | — |
+| 7人 | しち＼にん (NHK)<br>なな＼にん (NHK also) | 7 people | — |
+| 8人 | はち＼にん (NHK) | 8 people | — |
+| 9人 | くに＼ん (NHK)<br>きゅ＼うにん (NHK also) | 9 people | As an adverb: くにん￣ (NotOrange), e.g. くにん￣ いる￣ |
+| 10人 | じゅ＼うにん (NHK, 大辞泉) | 10 people | — |
+| 11人 | じゅういち＼にん (NHK) | 11 people | — |
+| 12人 | じゅうに＼にん (NHK) | 12 people | — |
+| 13人 | じゅうさ＼んにん (NHK) | 13 people | — |
+| 14人 | じゅ＼う よに＼ん (NHK)<br>じゅ＼うよにん (NHK 2nd)<br>じゅうよに＼ん (NotOrange) | 14 people | — |
+| 15人 | じゅ＼う ごに＼ん (NHK)<br>じゅ＼うごにん (NHK 2nd)<br>じゅうごに＼ん (NotOrange) | 15 people | — |
+| 16人 | じゅうろく＼にん (NHK) | 16 people | — |
+| 17人 | じゅうしち＼にん (NHK)<br>じゅうなな＼にん (NHK also) | 17 people | — |
+| 18人 | じゅうはち＼にん (NHK) | 18 people | — |
+| 19人 | じゅ＼う くに＼ん (NHK)<br>じゅ＼うくにん (NHK 2nd)<br>じゅうきゅ＼うにん (NHK also)<br>じゅうくに＼ん (NotOrange) | 19 people | — |
+| 20人 | にじゅ＼うにん (NHK)<br>に＼じゅうにん (NHK 2nd) | 20 people | — |
 
 ### 12.5 General Patterns
 
-| Card | Accent | Meaning | Examples and notes |
+These patterns work with many counters. When a dictionary prints the word, its accent is given.
+
+| Pattern | Accent | What it covers | Examples and notes |
 |---|---|---|---|
-| ◯千◯<br>◯万◯<br>◯億◯<br>◯兆◯<br>etc. | ◯せん◯￣<br>◯まん◯￣<br>◯おく◯￣<br>◯ちょう◯￣<br>etc. | Rule for one digit + 千, 万, 億 or 兆 + a counter: flat up to the counter | the first ◯ stands for a single kanji number and the second ◯ stands for<br>any counter, like 人 or 円<br>e.g.<br>一千人・いっせんにん￣<br>8000冊・はっせんさつ￣<br>1億10万円・いち＼おく じゅうまんえん￣<br>2兆363万3千円・に＼ちょう さ＼んびゃく ろくじゅう￣ さんま＼ん さんぜんえん￣ |
-| ◯っ◯◯ | ◯っ◯◯＼ | Rule for a counter word of 4 kana with っ in second place: drop at the end | e.g.<br>一発・いっぱつ＼<br>一曲・いっきょく＼<br>六百・ろっぴゃく＼<br>百匹・ひゃっぴき＼<br>the pattern does not apply if the fourth mora does not have a consonant or otherwise cannot take an accent<br>e.g. ～本・ほん, ～体・たい, and ～杯・はい would not follow this pattern |
-| ～3 mora + counter | ◯＼◯◯～ | Rule for counters of 3 or more kana: drop after the first kana | **◯◯パーセ＼ント**<br>e.g.<br>一休み・ひとや＼すみ<br>一単語・ひとた＼んご |
-| 数～ | すう◯◯￣ | several | 数年 すうねん￣<br>数枚 すうまい￣ |
-| 毎～ | まい◯◯￣ | every | 毎日・ま＼いにち<br>まいにち￣<br>**毎晩・ま＼いばん** |
-| ～か | no change | some, makes an indefinite number (何回か = several times) | **何回か・なんか＼いか**<br>**な＼んかいか** |
+| ◯千◯<br>◯万◯<br>◯億◯<br>◯兆◯<br>etc. | ◯せん◯￣<br>◯まん◯￣<br>◯おく◯￣<br>◯ちょう◯￣<br>etc. | one digit + 千, 万, 億 or 兆 + a counter such as 人 or 円: flat up to the counter | 一千人 いっせんにん￣<br>8000冊 はっせんさつ￣<br>1億10万円 いち＼おく じゅうまんえん￣<br>2兆363万3千円 に＼ちょう さ＼んびゃく ろくじゅう￣ さんま＼ん さんぜんえん￣<br>(all NotOrange) |
+| ◯っ◯◯ | ◯っ◯◯＼ | a counter word of 4 kana with っ in second place: drop at the end | 一発 いっぱつ＼ (NHK, 大辞泉, 三省堂, 新明解) / いっぱつ￣ (NHK as an adverb, 新明解 as an adverb)<br>一曲 いっきょく＼ (NHK)<br>百匹 ひゃっぴき＼ (NHK)<br>六百 ろっぴゃく＼ (NotOrange)<br>Not when the fourth kana is ん or a vowel: 一本 い＼っぽん, 一体 い＼ったい, 一杯 い＼っぱい |
+| counter of 3 or more kana | ◯＼◯◯～ | drop after the first kana | 三時間 さんじ＼かん (NHK)<br>三ダース さんダ＼ース (NHK)<br>一休み ひと＼やすみ (NHK, 大辞泉 2nd, 三省堂, 新明解) / ひとや＼すみ (大辞泉)<br>一単語 ひとた＼んご (NotOrange)<br>Exception: パーセント: ひゃくパーセ＼ント (NHK, 三省堂, 新明解) for 百パーセント |
+| 数～ | mostly すう◯◯￣ | several | 数年 すうねん￣ (NHK, 大辞泉)<br>数日 すうじつ￣ (NHK, 大辞泉)<br>数人 すうにん￣ (NHK, 大辞泉)<br>数枚 すうまい￣ (NHK)<br>数回 すうかい￣ (NHK, 大辞泉 3rd) / す＼うかい (NHK 2nd, 大辞泉) / すうか＼い (大辞泉 2nd)<br>With a short or long counter it can drop:<br>数個 す＼うこ (NHK)<br>数か月 すうか＼げつ (NHK)<br>数時間 すうじ＼かん (NHK) |
+| 毎～ | mostly まい◯◯￣ | every | 毎週 まいしゅう￣ (NHK, 大辞泉, 三省堂)<br>毎月 まいげつ￣ (NHK, 大辞泉, 三省堂) / まいつき￣ (NHK, 大辞泉, 三省堂)<br>毎年 まいとし￣ (NHK, 大辞泉, 三省堂) / まいねん￣ (NHK, 大辞泉, 三省堂)<br>毎回 まいかい￣ (NHK, 大辞泉, 三省堂)<br>Exceptions:<br>毎日 ま＼いにち (NHK, 大辞泉, 三省堂, 新明解) / まいにち￣ (NHK as an adverb, 大辞泉 2nd, 新明解 2nd)<br>毎朝 ま＼いあさ (NHK, 大辞泉, 三省堂) / まいあさ￣ (NHK 2nd, 大辞泉 2nd)<br>毎晩 ま＼いばん (NHK, 大辞泉, 三省堂) / まいばん￣ (NHK 2nd, 大辞泉 2nd) |
+| ～か | no change | some; makes an indefinite number (何回か = several times) | 何回か なんか＼いか / な＼んかいか (NotOrange) |
+
+<sub>Source: NotOrange, checked against the dictionaries</sub>
 
 ### 12.6 Numbers and Measurement
 
-| Card | Accent | Meaning | Examples and notes |
+Short units drop right before the unit (三キロ さ＼んキロ); longer ones keep a drop of their own (二メートル にメ＼ートル).
+
+| Counter | Accent | Meaning | Examples and notes |
 |---|---|---|---|
-| ～円 | ＼えん | yen | **一円・いちえん￣**<br>**百円・ひゃくえん￣**<br>2円・にえん￣ / に＼えん<br>3円・さんえん￣ / さ＼んえん<br>6円・ろくえん￣ / ろく＼えん<br>8円・はちえん￣ / はち＼えん<br>10円・じゅうえん￣ |
-| ～厘 | ＼りん | one-hundredth; 0.1 percent | 七厘 しち＼りん |
-| ～分 fractions | ＼ぶ | one-tenth; one percent (one-tenth of a wari) | — |
-| ～割 | ＼わり | one tenth; ten percent | — |
-| ～千 | せ＼ん | thousands | 一千 いっせ＼ん<br>何千 なんぜ＼ん<br>Sound changes: 3 さんぜん, 8 はっせん |
-| ～万 | ま＼ん | ten thousands (10,000) | 一万 いちま＼ん<br>何万 なんま＼ん / な＼んまん |
-| ～億 | ＼おく | hundred million; 100,000,000 | — |
-| ～兆 | ＼ちょう | trillion | Sound changes: 1 い＼っちょう, 8 は＼っちょう, 10 じゅ＼っちょう |
-| ～京 | ＼けい | 10^16; 10,000,000,000,000,000 | — |
-| ～垓 | ＼がい | 10^20; 100,000,000,000,000,000,000 | — |
-| ～. | ＼◯てん | decimal point | ◯ is the sound right before てん |
-| ～番 | ＼ばん | numbers in an order, turns; bouts | ３番・さんばん￣<br>さ＼んばん<br>**５番・ごばん￣**<br>**一番・いちばん￣ when adverb** |
-| ～ドル | ＼どる | dollars | — |
-| ～センチ | せ＼んち | centimeter; centimetre | Sound changes: 1 いっせ＼んち, 8 はっせ＼んち, 10 じゅっせ＼んち |
-| ～キロ | ＼きろ | kilogram; kilogramme | Sound changes: 6 ろ＼っきろ, 10 じゅ＼っきろ |
-| ～パーセント | ぱーせ＼んと | percent | Sound changes: 10 じゅっぱーせ＼んと |
-| ～パー | ぱ＼ー | percent | — |
-| ～時間・じかん (counter) | じ＼かん | hours | — |
-| ～合 | ＼ごう<br>ご＼う | traditional unit of volume, approx. 180 ml | — |
-| ～升・しょう | ＼しょう | traditional unit of volume, approx. 1.8 litres | Sound changes: 1 い＼っしょう, 8 は＼っしょう, 10 じゅ＼っしょう |
-| ～坪 | ＼つぼ | tsubo, about 3.3 m² of land | Sound changes: 10 じゅ＼っつぼ |
-| ～イニング | い＼にんぐ | innings | — |
-| ～インチ | い＼んち | inches | — |
-| ～カラット | か＼らっと | carats of a gemstone | Sound changes: 10 じゅっか＼らっと |
-| ～キログラム | きろぐ＼らむ | kilograms | Sound changes: 6 ろっきろぐ＼らむ, 10 じゅっきろぐ＼らむ |
-| ～キロメートル | きろめ＼ーとる | kilometers | Sound changes: 6 ろっきろめ＼ーとる, 10 じゅっきろめ＼ーとる |
-| ～グラム | ぐ＼らむ | grams | — |
-| ～センチメートル | せんちめ＼ーとる | centimeter; centimetre | Sound changes: 1 いっせんちめ＼ーとる, 8 はっせんちめ＼ーとる, 10 じゅっせんちめ＼ーとる |
-| ～トン | ＼とん | tons | Sound changes: 1 い＼っとん, 10 じゅ＼っとん |
-| ～フィート | ふぃ＼ーと | feet | Sound changes: 10 じゅっふぃ＼ーと |
-| ～ヘクタール | へくた＼ーる | hectares | — |
-| ～ポンド | ぽ＼んど | pounds | Sound changes: 10 じゅっぽ＼んど |
-| ～マイル | ま＼いる | miles | — |
-| ～メートル | め＼ーとる | meters | — |
-| ～ヤード | や＼ーど | yards | — |
-| ～リットル | り＼っとる | liters | — |
-| ～アール | あ＼ーる | are; measure of area (100 sq.m.) | — |
-| ～アンダー | あ＼んだー | under par | — |
-| ～アンペア | あ＼んぺあ | amperes | — |
-| ～ウォン | うぉ＼ん | won (currency of North Korea and South Korea) | — |
-| ～ミリ | ＼みり | millimetre; millimeter | — |
-| ～ミリメートル | みりめ＼ーとる | millimeter; millimetre | — |
-| ～ミリリットル | みりり＼っとる | millilitre; milliliter | — |
-| ～ユーロ | ゆ＼ーろ | euros | — |
-| ～里 | ＼り | Japanese league; ri | — |
-| ～ルクス | る＼くす | lux | — |
-| ～レーン | れ＼ーん | lanes | — |
-| ～ワット | わ＼っと | watts | — |
-| ～キロカロリー | きろか＼ろりー | kilocalorie | Sound changes: 6 ろっきろか＼ろりー, 10 じゅっきろか＼ろりー |
-| ～cc | しーし＼ー | cubic centimeter; cubic centimetre | Sound changes: 10 じゅっしーし＼ー |
-| ～DK | でぃーけ＼ー | eat-in-kitchen; combination kitchen-dining room | — |
-| ～ppm | ぴーぴーえ＼む | — | Sound changes: 10 じゅっぴーぴーえ＼む |
-| ～マイクロメートル | まいくろめ＼ーとる | micrometre (unit of length); micrometer | — |
-| ～立方センチメートル | りっぽうせんちめ＼ーとる | cubic centimeter; cubic centimetre | — |
-| ～立方メートル | りっぽうめ＼ーとる | cubic meter | — |
-| ～オクターブ | おくた＼ーぶ | octaves | — |
-| ～海里 | か＼いり | nautical miles | Sound changes: 6 ろっか＼いり, 10 じゅっか＼いり |
-| ～カロリー | か＼ろりー | calorie | Sound changes: 10 じゅっか＼ろりー |
-| ～気圧 | き＼あつ | atmospheres of pressure | Sound changes: 6 ろっき＼あつ, 10 じゅっき＼あつ |
-| ～ギガ | ぎ＼が | gigabytes | — |
-| ～キロリットル | きろり＼っとる | kilolitre; kiloliter | Sound changes: 6 ろっきろり＼っとる, 10 じゅっきろり＼っとる |
-| ～キロワット | きろわ＼っと | kilowatts | Sound changes: 6 ろっきろわ＼っと, 10 じゅっきろわ＼っと |
-| ～元 | ＼げん | yuan | — |
-| ～シーズン | し＼ーずん | seasons | Sound changes: 10 じゅっし＼ーずん |
-| ～シート | し＼ーと | sheets | Sound changes: 10 じゅっし＼ーと |
-| ～シーベルト | し＼ーべると | sieverts | Sound changes: 10 じゅっし＼ーべると |
-| ～尺 | しゃく＼ | shaku (unit of distance approximately equal to 30.3 cm) | 3尺・さ＼んじゃく<br>4尺・よ＼んしゃく<br>7尺・なな＼しゃく<br>9尺・きゅ＼うしゃく<br>何尺・な＼んじゃく<br>Sound changes: 1 いっしゃく＼, 8 はっしゃく＼, 10 じゅっしゃく＼ |
-| ～乗 | じょう￣ | (nth) power | — |
-| ～寸 | す＼ん | sun (approx. 3 cm) | 3寸・さ＼んずん<br>4寸・よ＼んすん<br>7寸・なな＼すん<br>9寸・きゅ＼うすん<br>何寸・な＼んずん<br>Sound changes: 1 いっす＼ん, 8 はっす＼ん, 10 じゅっす＼ん |
-| ～セント | せ＼んと | cents | Sound changes: 1 いっせ＼んと, 8 はっせ＼んと, 10 じゅっせ＼んと |
-| ～デシベル | で＼しべる | decibels | — |
-| ～ノット | の＼っと | knots | — |
-| ～バレル | ば＼れる | barrels | — |
-| ～ブロック | ぶろ＼っく | blocks | — |
-| ～平方センチメートル | へいほうせんちめ＼ーとる | square centimeter; square centimetre | — |
-| ～平方メートル | へいほうめ＼ーとる | square metre; square meter | — |
-| ～ヘクトパスカル | へくとぱ＼すかる | hectopascals | — |
-| ～ベクレル | べ＼くれる | becquerels | — |
-| ～ヘルツ | へ＼るつ | hertz | Sound changes: 10 じゅっへ＼るつ |
-| ～ボルト | ぼ＼ると | volts | — |
-| ～銭 | ＼せん | sen, 1/100 yen | Sound changes: 1 い＼っせん, 8 は＼っせん, 10 じゅ＼っせん |
-| ～文・もん | ＼もん | mon, a unit of currency | — |
-| ～石・こく | ＼こく | koku; traditional unit of volume, approx. 180.4 litres | 8石・はちこく＼<br>Sound changes: 1 いっこく＼, 3 さ＼んごく, 6 ろっこく＼, 10 じゅっこく＼, 何 な＼んごく |
-| ～貫目 | かんめ＼ | unit of weight, approx. 3.75 kg | Sound changes: 1 いっかんめ＼, 3 さんがんめ＼, 6 ろっかんめ＼, 10 じゅっかんめ＼, 何 なんがんめ＼ |
-| ～エーカー | ⚠ えーかー | acres | — |
-| ～オンス | ⚠ おんす | ounces | — |
-| ～ガロン | ⚠ がろん | gallons | — |
-| ～バイト | ⚠ ばいと | bytes | — |
-| ～ハロン | ⚠ はろん | furlongs, 200 m in Japanese racing | — |
-| ～ビット | ⚠ びっと | bits | — |
-| ～斗 | ⚠ と | to, about 18 L | Sound changes: 1 いっと |
+| ～円 | ＼えん / えん￣ (NHK) | yen (currency of Japan) | Exceptions: 4 よ＼えん, 5 ご＼えん, 7 なな＼えん, 9 きゅ＼うえん, 10 じゅうえん￣, 何 な＼んえん<br>Other dictionaries: 一円 いちえん￣ (大辞泉, 三省堂, 新明解)<br>100 ひゃくえん￣ (NHK, NotOrange) |
+| ～厘 | ＼りん (NotOrange) | one-hundredth; 0.3 mm (one-hundredth of a sun); 0.1 percent (one-hundredth of a wari); 0.0375 grams (one-hundredth of a monme) | 七厘 しち＼りん (NHK, 大辞泉, 三省堂, 新明解) |
+| ～分 fractions | ＼ぶ (NHK) | one-tenth; one percent (one-tenth of a wari); 3 mm (one-tenth of a sun); 2.4 mm (one-tenth of a mon, a traditional unit used to measure shoe sizes); 0.1 degree (one-tenth of a do, used to measure body temperature on any temperature scale) | Exceptions: 4 よ＼んぶ / し＼ぶ (also), 7 なな＼ぶ / しち＼ぶ (also), 9 きゅ＼うぶ / く＼ぶ (also) |
+| ～割 | ＼わり (NHK) | one tenth; ten percent | Other dictionaries: 十割 じゅ＼うわり (三省堂, 新明解) |
+| ～千 | せ＼ん (NotOrange) | thousand; 1,000 | 一千 いっせ＼ん (NHK)<br>三千 さんぜ＼ん (大辞泉)<br>百千 ひゃくせ＼ん (大辞泉, 三省堂, 新明解)<br>何千 なんぜ＼ん (NHK) |
+| ～万 | ま＼ん (NotOrange) | 10,000; ten thousand | 一万 いちま＼ん (NHK)<br>百万 ひゃくま＼ん (NHK, 三省堂, 新明解)<br>千万 せんま＼ん (三省堂, 新明解)<br>何万 なんま＼ん (NHK) / な＼んまん (NHK 2nd)<br>億万 おくま＼ん (NHK, 三省堂, 新明解) |
+| ～億 | ＼おく (NHK) | hundred million; 100,000,000; 10^8 | Other dictionaries: 一億 いち＼おく (三省堂); 千億 せ＼んおく (大辞泉) |
+| ～兆 | ＼ちょう (NHK) | 10^12; 1,000,000,000,000; trillion | Exceptions: 1 い＼っちょう, 8 は＼っちょう, 10 じ＼っちょう / じゅ＼っちょう |
+| ～京 | ＼けい (NotOrange) | 10^16; 10,000,000,000,000,000; ten quadrillion | — |
+| ～垓 | ＼がい (NotOrange) | 10^20; 100,000,000,000,000,000,000; hundred quintillion | — |
+| ～. | ＼◯てん (NotOrange) | decimal point | ◯ is the sound right before てん (NotOrange) |
+| ～番 | ＼ばん (NHK) | counts: numbers in an order, turns; bouts (Tofugu) | Exceptions: 3 さんばん￣, 4 よ＼んばん / よばん￣ (also), 5 ごばん￣, 7 なな＼ばん / しち＼ばん (also), 9 きゅ＼うばん / くばん￣ (also)<br>Other dictionaries: 一番 いち＼ばん (大辞泉 by use, 三省堂 by use, 新明解 by use) / いちばん￣ (大辞泉 by use, 三省堂 by use, 新明解 by use); 一一八番 ひゃくじゅうはち＼ばん (三省堂); 二番 に＼ばん (新明解); 十八番 じゅうはち＼ばん (大辞泉, 三省堂, 新明解); 千番 せ＼んばん (大辞泉)<br>三番 also さ＼んばん (NotOrange)<br>一番 いち＼ばん = “number one”, いちばん￣ = “the most” ([all four dictionaries](https://github.com/salmon-enjoyer/japanese-pronunciation-b-word-accent/blob/main/ACCENT-BY-USE.md)) |
+| ～ドル | ＼ドル (NHK) | dollar | — |
+| ～センチ | セ＼ンチ (NHK) | centimeter; centimetre | Exceptions: 1 いっセ＼ンチ, 8 はっセ＼ンチ, 10 じっセ＼ンチ / じゅっセ＼ンチ |
+| ～キロ | ＼キロ (NHK) | kilogram; kilogramme | Exceptions: 6 ろ＼っキロ, 10 じ＼っキロ / じゅ＼っキロ |
+| ～パーセント | パーセ＼ント (NHK) | percent; per cent; percentage | Exceptions: 1 いちパーセ＼ント / いっパーセ＼ント (also), 10 じっパーセ＼ント / じゅっパーセ＼ント<br>Other dictionaries: 百パーセント ひゃくパーセ＼ント (三省堂, 新明解) |
+| ～パー | ぱ＼ー (NotOrange) | percent | — |
+| ～時間・じかん (counter) | じ＼かん (NHK) | hour | Exceptions: 7 しちじ＼かん / ななじ＼かん (also)<br>Other dictionaries: 二十四時間 に＼じゅう よじ＼かん (三省堂) / に＼じゅうよ じか＼ん (新明解) |
+| ～合 | ＼ごう (NHK) | counts: traditional unit of volume, approx. 180 ml (Tofugu) | Exceptions: 1 いちご＼う / いち＼ごう, 2 にご＼う / に＼ごう, 5 ごご＼う / ご＼ごう, 6 ろくご＼う / ろく＼ごう, 8 はちご＼う / はち＼ごう<br>Other dictionaries: 一合 いち＼ごう (大辞泉); 二合 に＼ごう (大辞泉) |
+| ～升・しょう | ＼しょう (NHK) | shō; traditional unit of volume, approx. 1.8 litres | Exceptions: 1 い＼っしょう, 8 は＼っしょう, 10 じ＼っしょう / じゅ＼っしょう<br>Other dictionaries: 一升 い＼っしょう (大辞泉) |
+| ～坪 | ＼つぼ (NHK) | counts: tsubo, about 3.3 m² of land (Tofugu) | Exceptions: 3 さ＼んつぼ / み＼つぼ (also), 4 よ＼んつぼ / よ＼つぼ (also), 8 はち＼つぼ / は＼っつぼ (also), 10 じ＼っつぼ / じゅ＼っつぼ / と＼つぼ (also) |
+| ～イニング | イ＼ニング (NHK) | inning | — |
+| ～インチ | イ＼ンチ (NHK) | counts: inches (Tofugu) | — |
+| ～カラット | カ＼ラット / カラ＼ット (NHK) | carat (unit of weight for gemstones and pearls) | Exceptions: 10 じっカ＼ラット / じっカラ＼ット / じゅっカ＼ラット / じゅっカラ＼ット |
+| ～キログラム | キログ＼ラム (NHK) | kilogram; kilogramme | Exceptions: 6 ろっキログ＼ラム, 10 じっキログ＼ラム / じゅっキログ＼ラム |
+| ～キロメートル | キロメ＼ートル (NHK) | kilometer; kilometre | Exceptions: 6 ろっキロメ＼ートル, 10 じっキロメ＼ートル / じゅっキロメ＼ートル |
+| ～グラム | グ＼ラム (NHK) | gram; gramme | — |
+| ～センチメートル | センチメ＼ートル (NHK) | centimeter; centimetre | Exceptions: 1 いっセンチメ＼ートル, 8 はっセンチメ＼ートル, 10 じっセンチメ＼ートル / じゅっセンチメ＼ートル |
+| ～トン | ＼トン (NHK) | ton (esp. a metric ton, i.e. 1000 kg); tonne | Exceptions: 1 い＼っトン, 8 はち＼トン / は＼っトン (also), 10 じ＼っトン / じゅ＼っトン |
+| ～フィート | フィ＼ート (NHK) | feet; foot | Exceptions: 10 じっフィ＼ート / じゅっフィ＼ート |
+| ～ヘクタール | ヘクタ＼ール (NHK) | hectare | — |
+| ～ポンド | ポ＼ンド (NHK) | pound (unit of weight) | Exceptions: 10 じっポ＼ンド / じゅっポ＼ンド |
+| ～マイル | マ＼イル (NHK) | mile | — |
+| ～メートル | メ＼ートル (NHK) | metre (unit of length); meter | — |
+| ～ヤード | ヤ＼ード (NHK) | yard (unit of distance) | — |
+| ～リットル | リ＼ットル (NHK) | litre; liter | — |
+| ～アール | ア＼ール (NHK) | are; measure of area (100 sq.m.) | — |
+| ～アンダー | ア＼ンダー (NHK) | under par | — |
+| ～アンペア | ア＼ンペア / アンペ＼ア (NHK) | ampere | — |
+| ～ウォン | ウォ＼ン (NHK) | won (currency of North Korea and South Korea) | — |
+| ～ミリ | ＼ミリ (NHK) | millimetre; millimeter | Other dictionaries: 一ミリ いち＼ミリ (三省堂); 八ミリ はち＼ミリ (三省堂, 新明解); 十六ミリ じゅうろく＼ミリ (新明解) |
+| ～ミリメートル | ミリメ＼ートル (NHK) | millimeter; millimetre | — |
+| ～ミリリットル | ミリリ＼ットル (NHK) | millilitre; milliliter; mL | — |
+| ～ユーロ | ユ＼ーロ (NHK) | euro (currency) | — |
+| ～里 | ＼り (NHK) | Japanese league; ri; old Japanese unit of distance, approx. 3.927 km or 2.44 miles | Exceptions: 4 よ＼り / よ＼んり (also), 9 く＼り / きゅ＼うり (also)<br>Other dictionaries: 一里 いち＼り (大辞泉); 三里 さ＼んり (大辞泉, 三省堂, 新明解); 千里 せ＼んり (大辞泉, 三省堂, 新明解); 万里 ば＼んり (大辞泉, 三省堂, 新明解) |
+| ～ルクス | ル＼クス (NHK) | lux (unit of illuminance) | — |
+| ～レーン | レ＼ーン (NHK) | lane (of a road) / lane (of a swimming pool, running track, etc.) / lane (in bowling) | — |
+| ～ワット | ワ＼ット (NHK) | watt | — |
+| ～キロカロリー | キロカ＼ロリー (NHK) | kilocalorie | Exceptions: 6 ろっキロカ＼ロリー, 10 じっキロカ＼ロリー / じゅっキロカ＼ロリー |
+| ～cc | しーし＼ー (NHK) | cubic centimeter; cubic centimetre; milliliter; millilitre | Exceptions: 10 じっシーシ＼ー / じゅっシーシ＼ー |
+| ～DK | でぃーけ＼ー (NHK) | eat-in-kitchen; combination kitchen-dining room | Exceptions: 2 にディーケ＼ー / にいディーケ＼ー (also) |
+| ～ppm | ぴーぴーえ＼む (NHK) | — | Exceptions: 10 じっピーピーエ＼ム / じゅっピーピーエ＼ム |
+| ～マイクロメートル | マイクロメ＼ートル (NHK) | micrometre (unit of length); micrometer; micron | — |
+| ～立方センチメートル | りっぽうせんちめ＼ーとる (NHK) | cubic centimeter; cubic centimetre | — |
+| ～立方メートル | りっぽうめ＼ーとる (NHK) | cubic meter | — |
+| ～オクターブ | オクタ＼ーブ (NHK) | octave | — |
+| ～海里 | か＼いり (NHK) | nautical mile | Exceptions: 6 ろっか＼いり, 10 じっか＼いり / じゅっか＼いり |
+| ～カロリー | カ＼ロリー (NHK) | calorie | Exceptions: 6 ろくカ＼ロリー / ろっカ＼ロリー (also), 10 じっカ＼ロリー / じゅっカ＼ロリー |
+| ～気圧 | き＼あつ (NHK) | atmosphere (unit of pressure) | Exceptions: 6 ろっき＼あつ, 10 じっき＼あつ / じゅっき＼あつ |
+| ～ギガ | ギ＼ガ (NHK) | gigabyte; GB | — |
+| ～キロリットル | キロリ＼ットル (NHK) | kilolitre; kiloliter | Exceptions: 6 ろっキロリ＼ットル, 10 じっキロリ＼ットル / じゅっキロリ＼ットル |
+| ～キロワット | キロワ＼ット (NHK) | kilowatt; kW | Exceptions: 6 ろっキロワ＼ット, 10 じっキロワ＼ット / じゅっキロワ＼ット |
+| ～元 | ＼げん (NHK) | yuan (monetary unit of China) | — |
+| ～シーズン | シ＼ーズン (NHK) | season (period in which regulated games are played) | Exceptions: 1 いちシ＼ーズン / ひとシ＼ーズン / いっシ＼ーズン (also), 2 にシ＼ーズン / ふたシ＼ーズン (also), 8 はちシ＼ーズン / はっシ＼ーズン (also), 10 じっシ＼ーズン / じゅっシ＼ーズン |
+| ～シート | シ＼ート (NHK) | sheet | Exceptions: 10 じっシ＼ート / じゅっシ＼ート |
+| ～シーベルト | シ＼ーベルト (NHK) | sievert; Sv | Exceptions: 10 じっシ＼ーベルト / じゅっシ＼ーベルト |
+| ～尺 | しゃく＼ / ＼しゃく (NHK) | shaku (unit of distance approximately equal to 30.3 cm) | By number: 1 いっしゃく＼, 2 にしゃく＼, 3 さ＼んじゃく, 4 よ＼んしゃく, 5 ごしゃく＼, 6 ろくしゃく＼, 7 なな＼しゃく, 8 はっしゃく＼, 9 きゅ＼うしゃく, 10 じっしゃく＼ / じゅっしゃく＼, 何 な＼んじゃく<br>Other dictionaries: 五尺 ご＼しゃく (大辞泉) |
+| ～乗 | じょう￣ (NHK) | (nth) power | Also in NHK's table: 自乗 じじょう￣<br>Other dictionaries: 二乗 じじょう￣ (大辞泉, 三省堂, 新明解) / にじょう￣ (大辞泉, 三省堂, 新明解); 三乗 さんじょう￣ (大辞泉, 三省堂, 新明解) |
+| ～寸 | ＼すん / す＼ん (NHK) | sun (approx. 3 cm) | Exceptions: 1 いっす＼ん / い＼っすん, 3 さ＼んずん, 4 よ＼んすん, 7 なな＼すん, 8 はっす＼ん / は＼っすん, 9 きゅ＼うすん, 10 じっす＼ん / じ＼っすん / じゅっす＼ん / じゅ＼っすん, 何 な＼んずん<br>Other dictionaries: 一寸 いっす＼ん (大辞泉 2nd, 三省堂, 新明解) / い＼っすん (大辞泉) / いっすん￣ (新明解 as an adverb); 三寸 さ＼んずん (大辞泉, 新明解); 八寸 はっす＼ん (三省堂, 新明解) |
+| ～セント | セ＼ント (NHK) | cent (monetary unit) / cent | Exceptions: 1 いっセ＼ント, 8 はっセ＼ント, 10 じっセ＼ント / じゅっセ＼ント |
+| ～デシベル | デ＼シベル (NHK) | decibel; dB | — |
+| ～ノット | ノ＼ット (NHK) | knot (nautical mile per hour) | — |
+| ～バレル | バ＼レル (NHK) | barrel (unit of volume) | — |
+| ～ブロック | ブロ＼ック (NHK) | block (solid piece of material); chunk (e.g. of meat) | Exceptions: 1 いちブロ＼ック / ひとブロ＼ック (also), 2 にブロ＼ック / ふたブロ＼ック (also) |
+| ～平方センチメートル | へいほうせんちめ＼ーとる (NHK) | square centimeter; square centimetre | — |
+| ～平方メートル | へいほうめ＼ーとる (NHK) | square metre; square meter | — |
+| ～ヘクトパスカル | ヘクトパ＼スカル (NHK) | hectopascal | — |
+| ～ベクレル | ベ＼クレル (NHK) | becquerel; Bq | — |
+| ～ヘルツ | ヘ＼ルツ (NHK) | hertz (unit of frequency); Hz | Exceptions: 10 じっヘ＼ルツ / じゅっヘ＼ルツ |
+| ～ボルト | ボ＼ルト (NHK) | volt | — |
+| ～銭 | ＼せん (NHK) | sen (hundredth of a yen) | Exceptions: 1 い＼っせん / いっせ＼ん, 2 に＼せん / にせ＼ん, 3 さ＼んせん / さんせ＼ん, 5 ご＼せん / ごせ＼ん, 6 ろく＼せん / ろくせ＼ん, 8 は＼っせん / はっせ＼ん, 10 じ＼っせん / じっせ＼ん / じゅ＼っせん / じゅっせ＼ん, 何 な＼んせん / なんせ＼ん<br>Other dictionaries: 一銭 い＼っせん (大辞泉) |
+| ～文・もん | ＼もん (NHK) | counts: mon, a unit of currency (Tofugu) | Exceptions: 7 なな＼もん / しち＼もん (also)<br>Other dictionaries: 一文 いち＼もん (大辞泉, 三省堂, 新明解); 三文 さ＼んもん (大辞泉, 三省堂, 新明解); 四文 し＼もん (大辞泉); 半文 は＼んもん (大辞泉) |
+| ～石・こく | ＼こく (NHK) | koku; traditional unit of volume, approx. 180.4 litres | Exceptions: 1 いっこく＼, 3 さ＼んごく / さ＼んこく (also), 6 ろっこく＼, 8 はちこく＼, 10 じっこく＼ / じゅっこく＼, 何 な＼んごく / な＼んこく (also)<br>Other dictionaries: 千石 せ＼んごく (大辞泉) |
+| ～貫目 | かんめ＼ (NHK) | unit of weight, approx. 3.75 kg | Exceptions: 1 いっかんめ＼, 3 さんがんめ＼ / さんかんめ＼ (also), 6 ろっかんめ＼, 8 はちかんめ＼ / はっかんめ＼ (also), 10 じっかんめ＼ / じゅっかんめ＼, 何 なんがんめ＼ / なんかんめ＼ (also) |
+| ～エーカー | ⚠ えーかー | acre | — |
+| ～オンス | ⚠ おんす | ounce | — |
+| ～ガロン | ⚠ がろん | gallon | — |
+| ～バイト | ⚠ ばいと | byte; octet | — |
+| ～ハロン | ⚠ はろん | counts: furlongs, 200 m in Japanese racing (Tofugu) | — |
+| ～ビット | ⚠ びっと | bit | — |
+| ～斗 | 一斗 い＼っと (大辞泉, 三省堂) | counts: to, about 18 L (Tofugu) | 五斗 ご＼と (大辞泉) |
 | ～デニール | ⚠ でにーる | denier | — |
 
 ### 12.7 ～十
 
-| Card | Accent | Meaning | Examples and notes |
+10 to 90 on their own, with nothing after them.
+
+| Number | Accent | Meaning | Notes |
 |---|---|---|---|
-| 10 | じゅ＼う | the number 10 | — |
-| 11 | じゅういち＼ | the number 11 | — |
-| 12 | じゅうに＼ | the number 12 | — |
-| 13 | じゅうさん￣<br>じゅ＼うさん | the number 13 | — |
-| 14 | じゅうよ＼ん<br>じゅうし＼ | the number 14 | — |
-| 15 | じゅうご＼<br>じゅ＼うご | the number 15 | — |
-| 16 | じゅうろく＼ | the number 16 | — |
-| 17 | じゅうな＼な<br>じゅうしち＼ | the number 17 | — |
-| 18 | じゅうはち＼ | the number 18 | — |
-| 19 | じゅうきゅ＼う | the number 19 | — |
-| 20 | に＼じゅう | the number 20 | — |
-| 30 | さ＼んじゅう | the number 30 | — |
-| 40 | よ＼んじゅう | the number 40 | — |
-| 50 | ごじゅ＼う | the number 50 | ごじゅう￣ when followed by another number |
-| 60 | ろくじゅ＼う | the number 60 | ろくじゅう￣ when followed by another number |
-| 70 | なな＼じゅう | the number 70 | — |
-| 80 | はちじゅ＼う | the number 80 | はちじゅう￣ when followed by another number |
-| 90 | きゅ＼うじゅう | the number 90 | — |
+| 0 | れ＼い (NHK, 大辞泉, 三省堂, 新明解) | the number 0 | — |
+| 1 | いち＼ (NHK, 大辞泉, 三省堂, 新明解) | the number 1 | — |
+| 2 | に＼ (NHK, 大辞泉, 三省堂, 新明解) | the number 2 | — |
+| 3 | さん￣ (NHK, 大辞泉, 三省堂, 新明解) | the number 3 | — |
+| 4 | よ＼ん (NHK, 大辞泉, 三省堂)<br>し＼ (NHK also, 大辞泉, 三省堂, 新明解) | the number 4 | — |
+| 5 | ご＼ (NHK, 大辞泉, 三省堂, 新明解) | the number 5 | — |
+| 6 | ろく＼ (NHK, 大辞泉, 三省堂, 新明解) | the number 6 | — |
+| 7 | な＼な (NHK, 大辞泉, 三省堂, 新明解)<br>しち＼ (NHK also, 大辞泉, 三省堂, 新明解) | the number 7 | — |
+| 8 | はち＼ (NHK, 大辞泉, 三省堂, 新明解) | the number 8 | — |
+| 9 | きゅ＼う (NHK, 大辞泉, 三省堂, 新明解)<br>く＼ (NHK also, 大辞泉, 三省堂, 新明解) | the number 9 | — |
+| 10 | じゅ＼う (NHK, 大辞泉, 三省堂, 新明解)<br>と＼お (NHK 2nd, 大辞泉, 三省堂, 新明解) | the number 10 | As an adverb: とお￣ (NHK, 新明解) / と＼お (NHK) |
+| 11 | じゅういち＼ (NHK, 新明解) | the number 11 | — |
+| 12 | じゅうに＼ (NHK, 新明解) | the number 12 | — |
+| 13 | じゅ＼うさん (NHK)<br>じゅ＼う さん￣ (NHK 2nd)<br>じゅうさん￣ (NotOrange) | the number 13 | — |
+| 14 | じゅうよ＼ん (NHK)<br>じゅうし＼ (NHK also) | the number 14 | — |
+| 15 | じゅ＼うご (NHK)<br>じゅ＼う ご＼ (NHK 2nd)<br>じゅうご＼ (NotOrange) | the number 15 | — |
+| 16 | じゅうろく＼ (NHK) | the number 16 | — |
+| 17 | じゅうな＼な (NHK)<br>じゅうしち＼ (NHK also) | the number 17 | — |
+| 18 | じゅうはち＼ (NHK, 三省堂) | the number 18 | — |
+| 19 | じゅうきゅ＼う (NHK)<br>じゅ＼うく (NHK also)<br>じゅ＼う く＼ (NHK 3rd) | the number 19 | — |
+| 20 | に＼じゅう (NHK, 大辞泉, 三省堂) | the number 20 | — |
+| 30 | さ＼んじゅう (NHK, 三省堂) | the number 30 | — |
+| 40 | よ＼んじゅう (NHK) | the number 40 | — |
+| 50 | ごじゅ＼う (NHK, 大辞泉, 三省堂, 新明解) | the number 50 | ごじゅう￣ when another number follows: 51 ごじゅう￣ いち＼ (NHK, NotOrange)<br>As an adverb: ごじゅう￣ (新明解) |
+| 60 | ろくじゅ＼う (NHK, 三省堂, 新明解) | the number 60 | ろくじゅう￣ when another number follows: 61 ろくじゅう￣ いち＼ (NHK, NotOrange) |
+| 70 | なな＼じゅう (NHK, 三省堂) | the number 70 | — |
+| 80 | はちじゅ＼う (NHK)<br>はちじゅう￣ (三省堂) | the number 80 | はちじゅう￣ when another number follows: 81 はちじゅう￣ いち＼ (NHK, NotOrange) |
+| 90 | きゅ＼うじゅう (NHK, 三省堂) | the number 90 | — |
+| 100 | ひゃく＼ (NHK, 大辞泉, 三省堂, 新明解) | the number 100 | — |
+| 1,000 | せ＼ん (NHK, 大辞泉, 三省堂, 新明解) | the number 1,000 | — |
+| 10,000 | いちま＼ん (NHK) | the number 10,000 | — |
 
 ### 12.8 ～百
 
-| Card | Accent | Meaning | Examples and notes |
+The hundreds drop at the end, except 300, 400, 700 and 900, which drop early.
+
+| Number | Accent | Meaning | Notes |
 |---|---|---|---|
-| 百 | ひゃく＼ | 100 | — |
-| 二百 | にひゃく＼ | 200 | — |
-| 三百 | さ＼んびゃく | 300 | — |
-| 四百 | よ＼んひゃく | 400 | — |
-| 五百 | ごひゃく＼ | 500 | — |
-| 六百 | ろっぴゃく＼ | 600 | — |
-| 七百 | なな＼ひゃく | 700 | — |
-| 八百 | はっぴゃく＼ | 800 | — |
-| 九百 | きゅ＼うひゃく | 900 | — |
+| 百 | ひゃく＼ (NHK, 大辞泉, 三省堂, 新明解) | 100 | — |
+| 二百 | にひゃく＼ (NotOrange) | 200 | — |
+| 三百 | さ＼んびゃく (NotOrange) | 300 | — |
+| 四百 | よ＼んひゃく (NotOrange) | 400 | — |
+| 五百 | ごひゃく＼ (NotOrange) | 500 | — |
+| 六百 | ろっぴゃく＼ (NotOrange) | 600 | — |
+| 七百 | なな＼ひゃく (NotOrange) | 700 | — |
+| 八百 | はっぴゃく＼ (NotOrange) | 800 | — |
+| 九百 | きゅ＼うひゃく (NotOrange) | 900 | — |
 
 ### 12.9 Time and Date
 
-| Card | Accent | Meaning | Examples and notes |
+Minutes, seconds, months and terms. Days, months of the year and years have their own tables below.
+
+| Counter | Accent | Meaning | Examples and notes |
 |---|---|---|---|
-| ～ヶ月 | か＼げつ | number of months | Sound changes: 1 いっか＼げつ, 6 ろっか＼げつ, 10 じゅっか＼げつ |
-| ～分 minutes | ＼ふん | minute (unit of time) | Sound changes: 1 い＼っぷん, 3 さ＼んぷん, 4 よ＼んぷん, 6 ろ＼っぷん, 10 じゅ＼っぷん, 何 な＼んぷん |
-| ～秒 | ＼びょう | seconds | the adverb 秒で is びょうで￣ |
-| ～期・き (counter) | ＼き | terms, periods and stages | Sound changes: 1 い＼っき, 6 ろ＼っき, 10 じゅ＼っき |
-| ～晩 | ＼ばん | nights | 一晩 ひと＼ばん |
-| ～月・つき (counter) | ⚠ つき | number of months (一月, "one month") | 三月・み＼つき |
+| ～ヶ月 | か＼げつ (NHK) | counter for months | Exceptions: 1 いっか＼げつ, 6 ろっか＼げつ, 8 はちか＼げつ / はっか＼げつ (also), 10 じっか＼げつ / じゅっか＼げつ |
+| ～分 minutes | ＼ふん (NHK) | minute (unit of time) | Exceptions: 1 い＼っぷん, 3 さ＼んぷん, 4 よ＼んぷん, 6 ろ＼っぷん, 8 はち＼ふん / は＼っぷん (also), 10 じ＼っぷん / じゅ＼っぷん, 何 な＼んぷん |
+| ～秒 | ＼びょう (NHK) | second (unit of time) | the adverb 秒で is びょうで￣ (NotOrange) |
+| ～期・き (counter) | ＼き (NHK) | counts: terms, periods and stages (Tofugu) | Exceptions: 1 い＼っき, 6 ろ＼っき, 8 はち＼き / は＼っき (also), 10 じ＼っき / じゅ＼っき<br>Other dictionaries: 一期 い＼っき (大辞泉, 三省堂, 新明解); 二期 に＼き (大辞泉, 新明解); 三期 さ＼んき (大辞泉) |
+| ～晩 | ＼ばん (NotOrange) | counter for nights | 一晩 ひと＼ばん (NHK, 大辞泉, 三省堂, 新明解)<br>二晩 ふた＼ばん (NHK) / ふたばん￣ (NHK 2nd) |
+| ～月・つき (counter) | 一月 ひと＼つき (NHK, 三省堂) | counts: number of months (一月, "one month") (Tofugu) | 二月 ふた＼つき (NHK) / ふたつき＼ (NHK 2nd) / ふたつき￣ (NHK 2nd)<br>三月 み＼つき (NHK)<br>四月 よ＼つき (三省堂)<br>半月 はんつき＼ (NHK by use, 大辞泉, 三省堂, 新明解) / はんつき￣ (NHK by use) |
 
 ### 12.10 ～年
 
-| Card | Accent | Meaning | Examples and notes |
+Most years drop right before 年. 3, 4, 5 and 9 (くねん) are flat.
+
+| Number | Accent | Meaning | Notes |
 |---|---|---|---|
-| 1年 | いち＼ねん | 1 year; year 1 | — |
-| 2年 | に＼ねん | 2 years; year 2 | — |
-| 3年 | さんねん￣ | 3 years; year 3 | 3年 is free to change to さ＼んねん or remain flat if it follows another number<br>e.g.<br>13年・じゅうさ＼んねん<br>23年・に＼じゅう・さ＼んねん<br>53年・ごじゅう￣・さ＼んねん<br>2023年・にせ＼ん・に＼じゅう・さ＼んねん |
-| 4年 | よねん￣ | 4 years; year 4 | — |
-| 5年 | ごねん￣ | 5 years; year 5 | — |
-| 6年 | ろく＼ねん | 6 years; year 6 | — |
-| 7年 | なな＼ねん<br>しち＼ねん | 7 years; year 7 | — |
-| 8年 | はち＼ねん | 8 years; year 8 | — |
-| 9年 | きゅ＼うねん<br>くねん￣ | 9 years; year 9 | — |
-| 10年 | じゅ＼うねん | 10 years; year 10 | — |
-| 11年 | じゅういち＼ねん | 11 years; year 11 | — |
-| 12年 | じゅうに＼ねん | 12 years; year 12 | — |
-| 13年 | じゅうさ＼んねん<br>じゅうさんねん￣ | 13 years; year 13 | — |
-| 14年 | じゅうよねん￣<br>じゅ＼う・よねん￣ | 14 years; year 14 | NHK also lists じゅ＼うよねん |
-| 15年 | じゅうごねん￣<br>じゅ＼う・ごねん￣ | 15 years; year 15 | NHK also lists じゅ＼うごねん |
-| 16年 | じゅうろく＼ねん | 16 years; year 16 | — |
-| 17年 | じゅうなな＼ねん<br>じゅうしち＼ねん | 17 years; year 17 | — |
-| 18年 | じゅうはち＼ねん | 18 years; year 18 | — |
-| 19年 | じゅうきゅ＼うねん<br>じゅ＼う・くねん￣<br>じゅうくねん￣ | 19 years; year 19 | NHK also lists じゅ＼うくねん |
-| 20年 | にじゅ＼うねん | 20 years; year 20 | NHK also lists に＼じゅうねん |
+| 1年 | いち＼ねん (NHK, 大辞泉, 三省堂, 新明解) | 1 year; year 1 | — |
+| 2年 | に＼ねん (NHK) | 2 years; year 2 | — |
+| 3年 | さんねん￣ (NHK) | 3 years; year 3 | After another number it can be either (NotOrange): 23年 に＼じゅう さんねん￣ / に＼じゅう さ＼んねん (NHK), 53年 ごじゅう￣ さんねん￣ / ごじゅう￣ さ＼んねん (NHK), 2023年 にせ＼ん に＼じゅう さ＼んねん (NotOrange) |
+| 4年 | よねん￣ (NHK) | 4 years; year 4 | — |
+| 5年 | ごねん￣ (NHK) | 5 years; year 5 | — |
+| 6年 | ろく＼ねん (NHK) | 6 years; year 6 | — |
+| 7年 | しち＼ねん (NHK)<br>なな＼ねん (NHK also) | 7 years; year 7 | — |
+| 8年 | はち＼ねん (NHK) | 8 years; year 8 | — |
+| 9年 | くねん￣ (NHK)<br>きゅ＼うねん (NHK also) | 9 years; year 9 | — |
+| 10年 | じゅ＼うねん (NHK, 大辞泉, 新明解) | 10 years; year 10 | — |
+| 11年 | じゅういち＼ねん (NHK) | 11 years; year 11 | — |
+| 12年 | じゅうに＼ねん (NHK) | 12 years; year 12 | — |
+| 13年 | じゅうさ＼んねん (NHK)<br>じゅうさんねん￣ (NotOrange) | 13 years; year 13 | — |
+| 14年 | じゅ＼う よねん￣ (NHK)<br>じゅ＼うよねん (NHK 2nd)<br>じゅうよねん￣ (NotOrange) | 14 years; year 14 | — |
+| 15年 | じゅ＼う ごねん￣ (NHK)<br>じゅ＼うごねん (NHK 2nd)<br>じゅうごねん￣ (NotOrange) | 15 years; year 15 | — |
+| 16年 | じゅうろく＼ねん (NHK) | 16 years; year 16 | — |
+| 17年 | じゅうしち＼ねん (NHK)<br>じゅうなな＼ねん (NHK also) | 17 years; year 17 | — |
+| 18年 | じゅうはち＼ねん (NHK) | 18 years; year 18 | — |
+| 19年 | じゅ＼う くねん￣ (NHK)<br>じゅ＼うくねん (NHK 2nd)<br>じゅうきゅ＼うねん (NHK also)<br>じゅうくねん￣ (NotOrange) | 19 years; year 19 | — |
+| 20年 | にじゅ＼うねん (NHK)<br>に＼じゅうねん (NHK 2nd) | 20 years; year 20 | — |
 
 ### 12.11 ～日
 
-| Card | Accent | Meaning | Examples and notes |
+The old Japanese day words (2–10, 20) are mostly flat. From 11 on, the drop is at the end of にち, or right before it after 3, 4, 5 and 9.
+
+| Number | Accent | Meaning | Notes |
 |---|---|---|---|
-| 何日 | な＼んにち | what day; how many days | — |
-| 1日 | ついたち＼<br>いちにち＼ | the 1st (ついたち); one day (いちにち) | — |
-| 2日 | ふつか￣ | the 2nd; 2 days | — |
-| 3日 | みっか￣ | the 3rd; 3 days | — |
-| 4日 | よっか￣ | the 4th; 4 days | — |
-| 5日 | いつか￣ | the 5th; 5 days | — |
-| 6日 | むいか￣ | the 6th; 6 days | — |
-| 7日 | なのか￣ | the 7th; 7 days | — |
-| 8日 | ようか￣ | the 8th; 8 days | — |
-| 9日 | ここのか＼ | the 9th; 9 days | — |
-| 10日 | とおか￣ | the 10th; 10 days | — |
-| 11日 | じゅういちにち＼ | the 11th; 11 days | — |
-| 12日 | じゅうににち＼<br>じゅうに＼にち | the 12th; 12 days | — |
-| 13日 | じゅうさ＼んにち | the 13th; 13 days | NHK also lists じゅ＼うさんにち |
-| 14日 | じゅ＼う・よっか￣<br>じゅうよっか￣<br>じゅうよ＼んにち | the 14th; 14 days | NHK also lists じゅ＼うよっか |
-| 15日 | じゅうご＼にち<br>じゅうごにち＼<br>じゅ＼う・ご＼にち<br>じゅ＼う・ごにち＼ | the 15th; 15 days | NHK also lists じゅ＼うごにち |
-| 16日 | じゅうろくにち＼ | the 16th; 16 days | — |
-| 17日 | じゅうしちにち＼ | the 17th; 17 days | NHK also lists じゅうななにち＼ |
-| 18日 | じゅうはちにち＼ | the 18th; 18 days | — |
-| 19日 | じゅうく＼にち<br>じゅ＼う・く＼にち | the 19th; 19 days | NHK also lists じゅ＼うくにち |
-| 20日 | はつか￣ | the 20th; 20 days | NHK also lists に＼じゅうにち |
-| 21日 | に＼じゅう・いちにち＼ | the 21st; 21 days | — |
-| 22日 | に＼じゅう・ににち＼<br>に＼じゅう・に＼にち | the 22nd; 22 days | — |
-| 23日 | に＼じゅう・さ＼んにち<br>に＼じゅう・さんにち＼ | the 23rd; 23 days | — |
-| 24日 | に＼じゅう・よっか￣ | the 24th; 24 days | NHK also lists に＼じゅう・よ＼んにち |
-| 25日 | に＼じゅう・ご＼にち | the 25th; 25 days | — |
-| 26日 | に＼じゅう・ろくにち＼ | the 26th; 26 days | — |
-| 27日 | に＼じゅう・しちにち＼ | the 27th; 27 days | NHK also lists に＼じゅう・ななにち＼ |
-| 28日 | に＼じゅう・はちにち＼ | the 28th; 28 days | — |
-| 29日 | に＼じゅう・く＼にち | the 29th; 29 days | — |
-| 30日 | さんじゅ＼うにち | the 30th; 30 days | NHK also lists さ＼んじゅうにち |
-| 40日 | よんじゅ＼うにち | 40 days | NHK also lists よ＼んじゅうにち |
-| 100日 | ひゃくにち＼ | 100 days | NHK also lists ひゃく＼にち |
-| 1000日 | せ＼んにち | 1000 days | NHK also lists せんにち＼ |
+| 何日 | な＼んにち (NHK) | what day; how many days | — |
+| 1日 (the 1st) | ついたち＼ (NHK, 大辞泉, 三省堂, 新明解) | the 1st (ついたち) | As an adverb: ついたち￣ (NHK, 新明解) |
+| 1日 (one day) | いちにち＼ (NHK, 大辞泉, 三省堂, 新明解) | one day (いちにち) | As an adverb: いちにち￣ (NHK, 大辞泉, 新明解) |
+| 2日 | ふつか￣ (NHK, 大辞泉, 三省堂, 新明解) | the 2nd; 2 days | — |
+| 3日 | みっか￣ (NHK, 大辞泉, 三省堂, 新明解) | the 3rd; 3 days | — |
+| 4日 | よっか￣ (NHK, 大辞泉, 三省堂, 新明解) | the 4th; 4 days | — |
+| 5日 | いつか￣ (NHK, 大辞泉, 三省堂, 新明解) | the 5th; 5 days | — |
+| 6日 | むいか￣ (NHK, 大辞泉, 三省堂, 新明解) | the 6th; 6 days | — |
+| 7日 | なのか￣ (NHK, 大辞泉, 三省堂, 新明解) | the 7th; 7 days | Also なぬか￣ for the date (NHK also) |
+| 8日 | ようか￣ (NHK, 大辞泉, 三省堂, 新明解) | the 8th; 8 days | — |
+| 9日 | ここのか＼ (NHK, 三省堂, 新明解 2nd)<br>ここのか￣ (新明解) | the 9th; 9 days | As an adverb: ここのか￣ (NHK, 新明解) |
+| 10日 | とおか￣ (NHK, 大辞泉, 三省堂, 新明解) | the 10th; 10 days | — |
+| 11日 | じゅういちにち＼ (NHK) | the 11th; 11 days | — |
+| 12日 | じゅうににち＼ (NHK)<br>じゅうに＼にち (NotOrange) | the 12th; 12 days | — |
+| 13日 | じゅうさ＼んにち (NHK)<br>じゅ＼うさんにち (NHK 2nd) | the 13th; 13 days | — |
+| 14日 | じゅ＼う よっか￣ (NHK)<br>じゅ＼うよっか (NHK 2nd)<br>じゅうよ＼んにち (NHK also)<br>じゅうよっか￣ (NotOrange) | the 14th; 14 days | — |
+| 15日 | じゅ＼う ご＼にち (NHK)<br>じゅ＼うごにち (NHK 2nd)<br>じゅうご＼にち (NotOrange)<br>じゅうごにち＼ (NotOrange)<br>じゅ＼う ごにち＼ (NotOrange) | the 15th; 15 days | — |
+| 16日 | じゅうろくにち＼ (NHK) | the 16th; 16 days | — |
+| 17日 | じゅうしちにち＼ (NHK)<br>じゅうなな＼にち (NHK also)<br>じゅうななにち＼ (NHK 3rd) | the 17th; 17 days | — |
+| 18日 | じゅうはちにち＼ (NHK) | the 18th; 18 days | — |
+| 19日 | じゅ＼う く＼にち (NHK)<br>じゅ＼うくにち (NHK 2nd)<br>じゅうきゅ＼うにち (NHK also)<br>じゅうく＼にち (NotOrange) | the 19th; 19 days | — |
+| 20日 | はつか￣ (NHK, 大辞泉, 三省堂, 新明解)<br>にじゅ＼うにち (NHK also)<br>に＼じゅうにち (NHK 3rd) | the 20th; 20 days | — |
+| 21日 | に＼じゅう いちにち＼ (NHK) | the 21st; 21 days | — |
+| 22日 | に＼じゅう ににち＼ (NHK)<br>に＼じゅう に＼にち (NotOrange) | the 22nd; 22 days | — |
+| 23日 | に＼じゅう さ＼んにち (NHK)<br>に＼じゅう さんにち＼ (NHK 2nd) | the 23rd; 23 days | — |
+| 24日 | に＼じゅう よっか￣ (NHK)<br>に＼じゅう よ＼んにち (NHK 2nd) | the 24th; 24 days | — |
+| 25日 | に＼じゅう ご＼にち (NHK) | the 25th; 25 days | — |
+| 26日 | に＼じゅう ろくにち＼ (NHK) | the 26th; 26 days | — |
+| 27日 | に＼じゅう しちにち＼ (NHK)<br>に＼じゅう なな＼にち (NHK also)<br>に＼じゅう ななにち＼ (NHK 3rd) | the 27th; 27 days | — |
+| 28日 | に＼じゅう はちにち＼ (NHK) | the 28th; 28 days | — |
+| 29日 | に＼じゅう く＼にち (NHK)<br>に＼じゅう きゅ＼うにち (NHK also) | the 29th; 29 days | — |
+| 30日 | さんじゅ＼うにち (NHK)<br>さ＼んじゅうにち (NHK 2nd) | the 30th; 30 days | — |
+| 40日 | よんじゅ＼うにち (NHK)<br>よ＼んじゅうにち (NHK 2nd) | 40 days | — |
+| 100日 | ひゃくにち＼ (NHK, 大辞泉 3rd, 三省堂, 新明解)<br>ひゃく＼にち (NHK 2nd, 大辞泉)<br>ひゃくにち￣ (大辞泉 2nd) | 100 days | As an adverb: ひゃくにち￣ (NHK) / ひゃく＼にち (NHK) |
+| 1000日 | せ＼んにち (NHK, 三省堂, 新明解)<br>せんにち＼ (NHK 2nd, 新明解 2nd) | 1000 days | As an adverb: せ＼んにち (新明解) / せんにち￣ (新明解) |
 
 ### 12.12 ～月
 
-| Card | Accent | Meaning | Examples and notes |
+Seven of the twelve drop at the end (がつ＼). 3, 5 and 9 drop right before 月. The ones that drop at the end go flat when used as an adverb: いちがつ￣ (NHK, 新明解).
+
+| Number | Accent | Meaning | Notes |
 |---|---|---|---|
-| 1月 | いちがつ＼ | January | — |
-| 2月 | に＼がつ<br>にがつ＼ | February | — |
-| 3月 | さ＼んがつ | March | — |
-| 4月 | し＼がつ<br>しがつ＼ | April | — |
-| 5月 | ご＼がつ | May | — |
-| 6月 | ろくがつ＼ | June | — |
-| 7月 | しちがつ＼ | July | — |
-| 8月 | はちがつ＼ | August | — |
-| 9月 | く＼がつ | September | — |
-| 10月 | じゅうがつ＼ | October | — |
-| 11月 | じゅういちがつ＼ | November | — |
-| 12月 | じゅうにがつ＼<br>じゅうに＼がつ | December | — |
-| 何月 | な＼んがつ | which month | — |
+| 1月 | いちがつ＼ (NHK, 大辞泉, 三省堂, 新明解)<br>いちがつ￣ (大辞泉 2nd) | January | As an adverb: いちがつ￣ (NHK, 新明解) |
+| 2月 | にがつ＼ (NHK, 大辞泉, 三省堂, 新明解)<br>に＼がつ (大辞泉 2nd) | February | As an adverb: にがつ￣ (NHK, 新明解) |
+| 3月 | さ＼んがつ (NHK, 大辞泉, 三省堂, 新明解) | March | — |
+| 4月 | しがつ＼ (NHK, 大辞泉, 三省堂, 新明解)<br>し＼がつ (大辞泉 2nd) | April | As an adverb: しがつ￣ (NHK, 新明解) |
+| 5月 | ご＼がつ (NHK, 大辞泉, 三省堂, 新明解) | May | — |
+| 6月 | ろくがつ＼ (NHK, 大辞泉, 三省堂, 新明解) | June | As an adverb: ろくがつ￣ (NHK, 新明解) |
+| 7月 | しちがつ＼ (NHK, 大辞泉, 三省堂, 新明解)<br>しち＼がつ (大辞泉 2nd) | July | As an adverb: しちがつ￣ (NHK, 新明解) |
+| 8月 | はちがつ＼ (NHK, 大辞泉, 三省堂, 新明解) | August | As an adverb: はちがつ￣ (NHK, 新明解) |
+| 9月 | く＼がつ (NHK, 大辞泉, 三省堂, 新明解) | September | — |
+| 10月 | じゅうがつ＼ (NHK, 大辞泉, 三省堂, 新明解) | October | As an adverb: じゅうがつ￣ (NHK, 新明解) |
+| 11月 | じゅういちがつ＼ (NHK, 大辞泉, 三省堂, 新明解) | November | As an adverb: じゅういちがつ￣ (NHK, 新明解) |
+| 12月 | じゅうにがつ＼ (NHK, 大辞泉, 三省堂, 新明解)<br>じゅうに＼がつ (大辞泉 2nd) | December | As an adverb: じゅうにがつ￣ (NHK, 新明解) |
+| 何月 | な＼んがつ (NHK) | which month | — |
 
 ### 12.13 More counter rules
 
 | Type | Rule | Examples |
 |---|---|---|
-| Japanese-origin counter, 1–2 moras | Drop right before the counter | 一月 ひと＼つき, 三月 み＼つき |
-| The same, with 二 | Drop at the end. Younger speakers treat it like the others. | 二月 ふたつき＼, ふた＼つき<br>二組 ふたくみ＼, ふた＼くみ |
+| Japanese-origin counter, 1–2 moras | Drop right before the counter | 一月 ひと＼つき (NHK, 三省堂), 三月 み＼つき (NHK) |
+| The same, with 二 | Drop at the end. Younger speakers treat it like the others. | 二月 ふた＼つき (NHK) / ふたつき＼ (NHK 2nd)<br>二組 ふた＼くみ (NHK); the book (rule 33) also has ふたくみ＼ |
 | Counter with two or more kanji | Drop after the counter’s first mora | 一時間 いちじ＼かん, 三次元 さんじ＼げん |
 | Loanword counter, 1–2 moras | Drop right before the counter. One earlier if that mora is ー, ん or っ. | 一キロ いち＼きろ, 三キロ さ＼んきろ |
 | Loanword counter, 3–4 moras | Drop after the counter’s first mora | 二センチ にせ＼んち, 三ダース さんだ＼ーす |
