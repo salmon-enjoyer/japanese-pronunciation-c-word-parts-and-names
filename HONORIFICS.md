@@ -29,7 +29,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 家 | いえ＼ | お家 | おいえ￣ | noble family; lord's family / large organization; large company / head family (of a school of traditional performing arts) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お家芸 | おいえ＼げい | one's specialty; one's forte / specialty of a kabuki school | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お家様 | おいえさま￣ (NHK, 新明解)<br>おいえさ＼ま (新明解) | — | NHK · 大辞泉 · 新明解 |
-| — | — | お家騒動 | おいえそ＼うどう (NHK, 三省堂, 新明解) | family trouble (quarrel); domestic squabble / internal squabble (over headship rights) in a daimyo family in the Edo period | NHK · 大辞泉 · 三省堂 · 新明解 |
+| — | — | お家騒動 | おいえそ＼うどう (NHK, 三省堂, 新明解) | family trouble (quarrel); domestic squabble | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お家流 | おいえりゅう￣ (NHK, 三省堂, 新明解) | Oie school of calligraphy (based on the gyōsho style; popular in the Edo period); Sonen school | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 幾つ | い＼くつ | お幾つ | おいくつ￣ (NHK, 大辞泉) | how many / how old (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 幾ら | い＼くら | お幾ら | おいくら￣ (NHK, 大辞泉) | how much / something over; and something (base) | NHK · 大辞泉 · 三省堂 |
@@ -78,7 +78,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 返し | かえし＼ | お返し | おかえし￣ | ➕ reversal; return / return gift; return favour → return gift; return favour / revenge / change (in a cash transaction) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 帰り | かえり＼ | お帰り | おかえり￣ (NHK, 三省堂, 新明解) | ➕ return; coming back → return / welcome home | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お帰りなさい | おかえりなさい￣ | welcome home | 三省堂 |
-| 母 | か＼か | お母 | おか＼か (大辞泉) | mommy; mummy (base) | 大辞泉 · 新明解 |
+| 母 | か＼か | お母 | おか＼か (大辞泉) | — | 大辞泉 · 新明解 |
 | 抱え | かかえ￣ | お抱え | おかかえ￣ (NHK, 三省堂, 新明解) | personal (employee); employed | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 鏡 | かがみ＼ (NHK, 大辞泉, 三省堂, 新明解)<br>かが＼み (NHK, 新明解) | お鏡 | おかがみ￣ (NHK, 新明解)<br>おか＼がみ (大辞泉) | mirror; looking-glass / barrel head (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 欠き | か＼き | お欠き | おか＼き | mochi cut thin, dried, and baked or fried | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -98,22 +98,22 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 方 | かた＼ | お方 | おかた￣ | lady; gentleman | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 堅い | かたい￣ (NHK, 大辞泉, 三省堂, 新明解)<br>かた＼い (大辞泉) | お堅い | おかたい￣ (NHK, 三省堂) | strict; formal | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 方さま | ⚠ | お方さま | ⚠ おかたさま | — | 大辞泉 |
-| 徒 | か＼ち | お徒 | ⚠ おかち | foot soldier (Edo period); samurai on foot / going on foot; walking (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 徒 | か＼ち | お徒 | ⚠ おかち | foot soldier (Edo period); samurai on foot | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 勝手 | かって￣ | お勝手 | おかって￣ (三省堂, 新明解) | one's own convenience; one's way / surroundings; environment (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 河童 | かっぱ￣ | お河童 | おかっぱ￣ | 🔄 kappa; mythical water-dwelling creature / excellent swimmer → bobbed hair | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 門違い | かどち＼がい | お門違い | おかどち＼がい | barking up the wrong tree; calling at the wrong house | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 金 | かね￣ | お金 | おかね￣ (NHK, 新明解) | money | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 金持ち | かねも＼ち (NHK, 大辞泉, 三省堂, 新明解)<br>かねもち＼ (NHK, 新明解)<br>かね＼もち (大辞泉) | お金持ち | おかねもち￣ / おかね＼もち (大辞泉) | rich person; wealthy person | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 株 | かぶ￣ | お株 | おかぶ￣ (NHK, 三省堂, 新明解) | 🔄 stock; share / stump → one's forte; strong point | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 壁 | かべ￣ | お壁 | ⚠ おかべ | tofu | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 壁 | かべ￣ | お壁 | ⚠ おかべ | — | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 釜 | かま￣ (NHK, 大辞泉, 三省堂, 新明解)<br>か＼ま (大辞泉, 新明解) | お釜 | おかま￣ (三省堂, 新明解) | ➕ iron pot; kettle → pot / (volcanic) crater / buttocks / gay man; queer | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 構い | ⚠ | お構い | おかまい￣ | entertainment; hospitality / banishment (Edo-period punishment) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| — | — | お構いなし | おかまいな＼し | having no thought for; having no consideration for / disregarding; overlooking / being found not guilty (in an Edo-period court); acquittal | NHK · 大辞泉 · 三省堂 |
+| 構い | ⚠ | お構い | おかまい￣ | entertainment; hospitality | NHK · 大辞泉 · 三省堂 · 新明解 |
+| — | — | お構いなし | おかまいな＼し | having no thought for; having no consideration for / disregarding; overlooking | NHK · 大辞泉 · 三省堂 |
 | 上 | か＼み | お上 | おか＼み | the Emperor; His Majesty / the government; the authorities / proprietress; hostess | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 上さん | かみさん￣ | お上さん | おかみさん￣ (NHK, 大辞泉) | missus; missis / proprietress (of a shop, restaurant, etc.); landlady | NHK · 大辞泉 · 新明解 |
 | — | — | お髪剃 | ⚠ おかみそり | — | 大辞泉 |
 | 亀 | か＼め | お亀 | おか＼め (NHK, 大辞泉, 三省堂) | homely woman (esp. one with a small low nose, high flat forehead, and bulging cheeks); plain woman / okame; okame soba | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 母文字 | かも＼じ | お母文字 | ⚠ おかもじ | mother; wife (base) | 大辞泉 |
+| 母文字 | かも＼じ | お母文字 | ⚠ おかもじ | — | 大辞泉 |
 | 粥 | かゆ￣ | お粥 | おかゆ￣ (NHK, 新明解) | thin rice porridge; watery cooked rice | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 殻 | から＼ | お殻 | おから￣ (NHK, 大辞泉) | okara; soy pulp | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 殻粉 | からこ￣ | お殻粉 | ⚠ おからこ | — | 大辞泉 |
@@ -159,7 +159,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 口汚し | くちよごし￣ (NHK, 大辞泉, 三省堂, 新明解)<br>くちよ＼ごし (NHK, 新明解) | お口汚し | おくちよ＼ごし (NHK, 三省堂, 新明解) | tantalizing sample (of food); tantalising sample (of food) (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 靴 | くつ＼ | お靴 | おく＼つ (大辞泉) | shoe; shoes (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 国 | くに￣ (NHK, 大辞泉, 三省堂, 新明解)<br>くに＼ (大辞泉, 三省堂) | お国 | おくに￣ | your native country; your hometown / my home country (i.e. Japan) / countryside; country | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 国入り | くにいり￣ | お国入り | おくにいり￣ (NHK, 三省堂, 新明解) | visiting one's constituency / feudal lord's return to his estate (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 国入り | くにいり￣ | お国入り | おくにいり￣ (NHK, 三省堂, 新明解) | visiting one's constituency | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 国言葉 | くにこ＼とば | お国言葉 | おくにこ＼とば | local dialect; vernacular | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 国自慢 | くにじ＼まん | お国自慢 | おくにじ＼まん | boasting of one's hometown | NHK · 大辞泉 · 新明解 |
 | — | — | お九日 | ⚠ おくにち | — | 大辞泉 |
@@ -169,7 +169,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | — | — | お供米 | ⚠ おくま | — | 大辞泉 |
 | 供物 | く＼もつ (NHK, 大辞泉, 三省堂, 新明解)<br>くもつ￣ (大辞泉) | お供物 | おく＼もつ (NHK, 大辞泉)<br>おくもつ￣ (大辞泉) | offering (e.g. to the gods); votive offering (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 悔やみ | くやみ＼ | お悔やみ | おくやみ￣ (NHK, 三省堂, 新明解) | condolences | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 蔵 | くら＼ | お蔵 | おくら￣ | 🔄 warehouse; storehouse → shelving (a play, movie, etc.); closing down / rice storehouse (of the Edo shogunate) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 蔵 | くら＼ | お蔵 | おくら￣ | 🔄 warehouse; storehouse → shelving (a play, movie, etc.); closing down | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 倉入り | くらいり￣ / くらいり＼ | お倉入り | おくらいり￣ | being shelved (of a movie, project, etc.); being postponed / putting in storage | NHK · 三省堂 |
 | 庫裏 | く＼り | お庫裏 | ⚠ おくり | temple kitchen; monastery kitchen / quarters of a head priest (and his family) (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 車 | くるま￣ | お車 | おく＼るま (NHK, 大辞泉) | car | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -199,11 +199,11 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 越し | こし￣ (NHK, 大辞泉, 三省堂, 新明解)<br>こ＼し (新明解) | お越し | おこし￣ (NHK, 大辞泉, 三省堂, 新明解)<br>おこ＼し (NHK, 三省堂, 新明解)<br>お＼こし (新明解) | buttocks; lower back / kimono underskirt | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 輿 | こしいれ￣ (NHK, 大辞泉, 三省堂, 新明解)<br>こしいれ＼ (NHK) | お輿 | おこしいれ￣ (NHK, 三省堂) | wedding; bridal procession (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お小遣い | おこ＼づかい / おこづ＼かい | — | NHK |
-| — | — | お高祖頭巾 | おこそず＼きん | okoso-zukin; kerchief covering the whole head (except eyes), worn by women in winter from the Edo period until Meiji | NHK · 大辞泉 · 三省堂 · 新明解 |
+| — | — | お高祖頭巾 | おこそず＼きん | — | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 子達 | こた＼ち | お子達 | おこ＼たち (三省堂) | children (base) | 三省堂 · 新明解 |
 | 骨 | こつ＼ (NHK, 三省堂, 新明解)<br>こつ￣ (NHK, 大辞泉, 新明解) | お骨 | おこつ￣ (NHK, 三省堂) | cremated remains (esp. the bones); ashes | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 小使い | こ＼ずかい (NHK, 大辞泉, 三省堂, 新明解)<br>こづ＼かい (大辞泉) | お小使い | おこ＼づかい / おこづ＼かい (NHK, 大辞泉) | pocket money; spending money | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 事 | こと＼ | お事 | おこ＼と (新明解) | you | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 事 | こと＼ | お事 | おこ＼と (新明解) | — | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 託け | ことずけ￣ (NHK, 大辞泉, 三省堂)<br>ことずけ＼ (NHK) | お託け | おことづけ￣ (大辞泉) | (verbal) message; sending word / excuse; pretext (base) | NHK · 大辞泉 · 三省堂 |
 | 言葉 | ことば＼ | お言葉 | おことば￣ (NHK, 大辞泉, 三省堂) | (your) words; what you say / a few words (of welcome, advice, etc.) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 断り | ことわり￣ (NHK, 三省堂, 新明解)<br>ことわり＼ (NHK)<br>ことわ＼り (NHK, 新明解) | お断り | おことわり￣ (大辞泉) | declining; refusal / announcement; notice | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -218,9 +218,9 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 米屋 | こめ＼や | お米屋 | おこめや￣ | rice shop; rice dealer (base) | NHK |
 | 薦 | こも￣ (NHK, 大辞泉)<br>こ＼も (三省堂, 新明解) | お薦 | おこも￣ | beggar | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 籠もり | こもり＼ | お籠もり | おこもり￣ | — | NHK · 大辞泉 · 三省堂 · 新明解 |
-| — | — | お強 | おこわ￣ (NHK, 大辞泉, 三省堂)<br>おこ＼わ (NHK) | glutinous rice steamed with red beans or some other ingredient / trickery; deception | NHK · 大辞泉 · 三省堂 |
-| 御 | ⚠ | お御 | ⚠ おご | another's wife or daughter | 大辞泉 |
-| — | — | お御 | ⚠ おごう | another's wife or daughter | 大辞泉 |
+| — | — | お強 | おこわ￣ (NHK, 大辞泉, 三省堂)<br>おこ＼わ (NHK) | glutinous rice steamed with red beans or some other ingredient | NHK · 大辞泉 · 三省堂 |
+| 御 | ⚠ | お御 | ⚠ おご | — | 大辞泉 |
+| — | — | お御 | ⚠ おごう | — | 大辞泉 |
 | 菜 | さ＼い (大辞泉)<br>さい￣ (大辞泉, 三省堂) | お菜 | おさい￣ | side dish | NHK · 大辞泉 · 三省堂 · 新明解 |
 | さい銭 | さいせん￣ (NHK, 大辞泉, 三省堂, 新明解)<br>さいせ＼ん (NHK) | おさい銭 | おさいせん￣ (NHK) | monetary offering; offertory (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 魚 | さかな￣ | お魚 | おさかな￣ (kezi) | fish | kezi |
@@ -251,7 +251,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 産 | さん￣ / さ＼ん | お産 | おさん￣ (NHK, 三省堂, 新明解) | (giving) birth; childbirth / native (of) (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 三方 | さ＼んかた | お三方 | ⚠ おさんかた | three people | 大辞泉 · 三省堂 |
 | 三時 | さ＼んじ | お三時 | おさ＼んじ (NHK, 三省堂, 新明解) | afternoon snack (eaten around 3 o'clock); afternoon tea | NHK · 大辞泉 · 三省堂 · 新明解 |
-| — | — | お三どん | おさ＼んどん / おさんどん￣ | kitchen maid / kitchen duties; cooking | 大辞泉 |
+| — | — | お三どん | おさ＼んどん / おさんどん￣ | — | 大辞泉 |
 | 座 | ざ￣ (NHK, 大辞泉, 三省堂, 新明解)<br>ざ＼ (NHK) | お座 | おざ￣ (大辞泉, 三省堂) | seat; place / position; status (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 座敷 | ざしき＼ | お座敷 | おざしき￣ (NHK, 三省堂, 新明解) | tatami room / dinner party in a tatami room with a geisha or maiko | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お座敷が掛かる | ⚠ おざしきがかかる | to be invited (often to perform for an audience); to be called | 新明解 |
@@ -261,7 +261,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | — | — | お座布 | おざ＼ぶ | — | 三省堂 |
 | 師 | し＼ | お師 | お＼し (大辞泉) | low-ranking priest | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 塩 | しお＼ | お塩 | おし＼お (大辞泉) | salt; common salt / hardship; toil (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 仕置き | しおき￣ (NHK, 大辞泉, 三省堂, 新明解)<br>しおき＼ (大辞泉) | お仕置き | おしおき￣ (大辞泉, 三省堂) | punishment (of children); spanking / criminal punishment (esp. execution; Edo period) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 仕置き | しおき￣ (NHK, 大辞泉, 三省堂, 新明解)<br>しおき＼ (大辞泉) | お仕置き | おしおき￣ (大辞泉, 三省堂) | punishment (of children); spanking | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 仕着せ | しきせ￣ | お仕着せ | おしきせ￣ (NHK, 三省堂, 新明解) | uniforms provided for workers (by the employer) / something forced upon one; something imposed on one | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 仕事 | しごと￣ | お仕事 | おし＼ごと (NHK) | work; job | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お寝 | ⚠ おしずまり | — | 大辞泉 |
@@ -272,19 +272,19 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 七夜 | しち＼や (大辞泉)<br>しちや＼ (三省堂) | お七夜 | おしちや￣ (NHK, 三省堂, 新明解)<br>おしち＼や (NHK, 大辞泉, 新明解) | name-giving ceremony | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 品書き | しながき￣ | お品書き | おしながき￣ (大辞泉) | catalog; catalogue (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 凌ぎ | しのぎ＼ (NHK, 大辞泉, 新明解)<br>しのぎ￣ (NHK, 大辞泉, 新明解)<br>し＼のぎ (NHK) | お凌ぎ | おしのぎ￣ (三省堂) | (means of) enduring; tiding over / food offered to attendants of a funeral (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 忍び | しのび￣ | お忍び | おしのび￣ | travelling incognito (of a person of high rank) / special palanquin for carrying a daimyo or his wife incognito | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 忍び | しのび￣ | お忍び | おしのび￣ | travelling incognito (of a person of high rank) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 芝居 | しばい￣ | お芝居 | おし＼ばい (NHK, 大辞泉) | play; drama / acting; performance (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 絞り | しぼり＼ | お絞り | おし＼ぼり | 🔄 shibori; tie-dye / aperture; aperture stop → wet towel (supplied at table); hot, moistened hand towel | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 仕舞 | し＼まい / しまい￣ | お仕舞 | おし＼まい (NHK)<br>おしまい￣ (NHK, 大辞泉, 三省堂, 新明解) | the end; closing / that's it; that's enough | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 湿 | し＼め (大辞泉)<br>しめ＼ (新明解) | お湿 | おし＼め (NHK, 大辞泉) | diaper; nappy / swaddling clothes / loincloth | NHK · 大辞泉 · 新明解 |
+| 湿 | し＼め (大辞泉)<br>しめ＼ (新明解) | お湿 | おし＼め (NHK, 大辞泉) | diaper; nappy | NHK · 大辞泉 · 新明解 |
 | 湿り | しめり￣ (NHK, 大辞泉, 三省堂, 新明解)<br>しめり＼ (大辞泉) | お湿り | おし＼めり (NHK, 大辞泉, 三省堂, 新明解)<br>おしめり￣ (NHK, 新明解) | 🔄 dampness; humidity → welcome rain (esp. after a dry spell); gentle rain | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 下 | しも＼ | お下 | おしも￣ (大辞泉) | lower reaches (of a river) / bottom; lower part (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 霜月 | しも＼つき | お霜月 | ⚠ おしもつき | eleventh month of the lunar calendar (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 霜月 | しも＼つき | お霜月 | ⚠ おしもつき | — | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 釈迦 | しゃか￣ (NHK, 大辞泉, 三省堂, 新明解)<br>しゃ＼か (NHK, 新明解) | お釈迦 | おしゃか￣ (NHK, 大辞泉, 三省堂, 新明解)<br>おしゃ＼か (大辞泉) | ➕ Gautama Buddha; Shakyamuni → poorly made article; defective article / Gautama Buddha | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お釈迦様 | おしゃかさ＼ま (NHK, 三省堂)<br>おしゃかさま￣ (NHK)<br>おしゃかさま＼ (NHK) | Buddha; Shakyamuni | NHK · 大辞泉 · 三省堂 |
 | 酌 | しゃく￣ | お酌 | おしゃく￣ | pouring alcohol / person pouring alcohol for guests or customers (typically a woman) / (apprentice) geisha; dancing girl | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 蝦蛄 | しゃ＼こ | お蝦蛄 | ⚠ おしゃこ | mantis shrimp (any marine crustacean of order Stomatopoda, esp. the species Oratosquilla oratoria); mantis crab (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 写真 | しゃしん￣ | お写真 | おしゃ＼しん (大辞泉) | photograph; photo / moving picture; movie (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 写真 | しゃしん￣ | お写真 | おしゃ＼しん (大辞泉) | photograph; photo | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 喋り | しゃべり＼ | お喋り | おしゃ＼べり | ➕ talk; chat → chattering; talk / chatty; talkative | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 洒落 | しゃらく￣ | お洒落 | ⚠ おしゃらく | free and easy; open-hearted (base) | 大辞泉 · 新明解 |
 | 舎利 | しゃ＼り (NHK, 大辞泉, 三省堂, 新明解)<br>しゃり￣ (NHK, 大辞泉, 新明解)<br>しゃり＼ (大辞泉) | お舎利 | ⚠ おしゃり | bones left after cremation (esp. those of a Buddha or Boddhisatva) / grain of rice; cooked rice (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -295,8 +295,8 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 正月 | しょうがつ＼ (NHK, 大辞泉, 三省堂, 新明解)<br>しょうがつ￣ (NHK, 新明解) | お正月 | おしょうがつ＼ / おしょうがつ￣ (NHK) | New Year (esp. first three days) / first month of the year; January | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 相伴 | しょうばん￣ | お相伴 | おしょうばん￣ (NHK) | sharing a meal | NHK · 大辞泉 · 三省堂 · 新明解 |
 | しょうゆ | しょうゆ￣ | おしょうゆ | おしょうゆ￣ (kezi) | soy sauce; soya sauce | kezi |
-| 職 | しょく￣ | お職 | おしょく￣ (NHK, 大辞泉, 新明解) | head prostitute (of a brothel) / leader of a group of friends / best of its kind; something without rival | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 白洲 | しらす￣ (NHK, 大辞泉, 三省堂, 新明解)<br>し＼らす (NHK, 新明解) | お白洲 | ⚠ おしらす | court of law in the Edo period, in which the parties sat on white sand | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 職 | しょく￣ | お職 | おしょく￣ (NHK, 大辞泉, 新明解) | leader of a group of friends / best of its kind; something without rival | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 白洲 | しらす￣ (NHK, 大辞泉, 三省堂, 新明解)<br>し＼らす (NHK, 新明解) | お白洲 | ⚠ おしらす | — | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 知らせ | しらせ￣ | お知らせ | おしらせ￣ (NHK, 三省堂) | notice; notification | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 尻 | しり＼ | お尻 | おしり￣ (NHK, 三省堂) | bottom; buttocks / bidet function (for anal cleansing) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お尻拭き | おしり＼ふき | baby wipes; wet wipes | NHK |
@@ -340,10 +340,10 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 住まい | す＼まい | お住まい | おす＼まい (大辞泉) | dwelling; house / living; life (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 澄まし | すまし＼ (NHK, 大辞泉, 三省堂, 新明解)<br>すまし￣ (大辞泉) | お澄まし | おす＼まし | primness; putting on airs / clear soup | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 済み | すみ＼ | お済み | おすみ￣ (大辞泉) | arranged; taken care of (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 墨付き | すみつき￣ (大辞泉, 新明解)<br>すみ＼つき (三省堂, 新明解)<br>すみつき＼ (新明解) | お墨付き | おすみつき￣ | certificate; certified document / (the) thumbs up; seal of approval / paper with signature of the shogun or lord | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 墨付き | すみつき￣ (大辞泉, 新明解)<br>すみ＼つき (三省堂, 新明解)<br>すみつき＼ (新明解) | お墨付き | おすみつき￣ | certificate; certified document / (the) thumbs up; seal of approval | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 相撲 | すもう￣ | お相撲 | おすもう￣ (三省堂) | sumo (wrestling) / sumo wrestler; rikishi (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お相撲さん | おすもうさん￣ | sumo wrestler | NHK · 大辞泉 |
-| す文字 | す＼もじ | おす文字 | おす＼もじ (新明解) | sushi | NHK · 大辞泉 · 新明解 |
+| す文字 | す＼もじ | おす文字 | おす＼もじ (新明解) | — | NHK · 大辞泉 · 新明解 |
 | 座り | すわり￣ | お座り | おす＼わり (NHK, 三省堂, 新明解)<br>おすわり￣ (NHK, 三省堂) | ➕ sitting / stability → sitting down; sitting up / sit! | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 歳暮 | せいぼ￣ | お歳暮 | おせいぼ￣ (NHK, 新明解) | year-end gift / end of the year; year end | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 赤飯 | せきは＼ん (NHK, 大辞泉, 三省堂, 新明解)<br>せきはん￣ (NHK, 大辞泉, 新明解)<br>せき＼はん (NHK, 新明解) | お赤飯 | おせ＼きはん (NHK)<br>おせき＼はん (大辞泉) | red rice (beans and mochi) for auspicious occasions (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -377,7 +377,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | — | — | お揃 | お＼そろ (三省堂) | same; matching | 大辞泉 · 三省堂 |
 | 揃い | そろ＼い (NHK, 新明解)<br>そろい＼ (NHK, 大辞泉, 新明解)<br>そろい￣ (NHK, 三省堂, 新明解) | お揃い | おそろい￣ (NHK, 大辞泉, 三省堂) | ➕ set; suit / entirely; all → being together; going together / matching (clothing); going together | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 雑煮 | ぞうに￣ (NHK, 大辞泉, 三省堂, 新明解)<br>ぞうに＼ (NHK, 大辞泉) | お雑煮 | おぞうに￣ (NHK, 大辞泉) | soup containing rice cakes and vegetables (New Year's dish) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| — | — | お母様 | おた＼あさま (新明解) | mother | 大辞泉 · 新明解 |
+| — | — | お母様 | おた＼あさま (新明解) | — | 大辞泉 · 新明解 |
 | 太鼓 | たいこ￣ | お太鼓 | おたいこ￣ (NHK, 大辞泉, 三省堂, 新明解)<br>おた＼いこ (大辞泉) | otaiko musubi; otaiko | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 太鼓結び | ⚠ | お太鼓結び | おたいこむ＼すび (NHK) | otaiko musubi; otaiko | NHK · 大辞泉 |
 | 平ら | たいら￣ (NHK, 大辞泉, 三省堂, 新明解)<br>た＼いら (大辞泉) | お平ら | おたいら￣ (新明解) | flat; level / calm; tranquil (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -398,7 +398,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 立ち会い | たちあい￣ | お立ち会い | おたちあい￣ (NHK, 三省堂) | presence (e.g. of an observer); observation / trading session (at an exchange) (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 立ち台 | たちだい￣ / たち＼だい | お立ち台 | おたちだい￣ (NHK, 三省堂, 新明解) | Balcony of Appearances; balcony where the imperial family appears before the public / (sports) interview platform; winner's platform / dancing platform (in a disco) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 立場 | た＼ちば (NHK, 大辞泉, 三省堂, 新明解)<br>たちば＼ (NHK, 大辞泉, 新明解) | お立場 | おたちば￣ (大辞泉) | position; situation / viewpoint; standpoint (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 達し | たっし￣ | お達し | おたっし￣ (NHK, 三省堂, 新明解) | notice or order handed down from above; announcement / Edo-period proclamation issued by the shogunate (or a daimyo, etc.) to the concerned parties | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 達し | たっし￣ | お達し | おたっし￣ (NHK, 三省堂, 新明解) | notice or order handed down from above; announcement | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 店 | たな￣ | お店 | おたな￣ (NHK, 新明解) | merchant's home (esp. used by apprentices, etc.) / (your) rental home | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 店者 | ⚠ | お店者 | おたなもの￣ | merchant house employee; tradesman | NHK · 大辞泉 · 新明解 |
 | — | — | お楽 | ⚠ おたの | — | 大辞泉 |
@@ -427,7 +427,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | — | — | お大事に | おだいじに￣ (NHK, 新明解)<br>おだいじに＼ (大辞泉) | take care of yourself; get well soon | NHK · 大辞泉 · 新明解 |
 | 台所 | だいどころ￣ | お台所 | おだ＼いどころ (大辞泉) | kitchen / financial situation; finances (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 台場 | だいば￣ | お台場 | ⚠ おだいば | Odaiba (artificial island in Tokyo Bay) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 大名 | だいみょ＼う | お大名 | ⚠ おだいみょう | daimyo (Japanese feudal lord) (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 大名 | だいみょ＼う | お大名 | ⚠ おだいみょう | — | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 題目 | だいもく￣ | お題目 | おだいもく￣ (NHK, 大辞泉, 三省堂, 新明解)<br>おだ＼いもく (大辞泉) | Nichiren chant / (an empty) slogan | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 内裏様 | だいりさま＼ (NHK)<br>だいりさ＼ま (NHK, 大辞泉) | お内裏様 | おだいりさ＼ま (三省堂) | imperial palace; person living in the imperial palace (esp. the emperor) / festival dolls representing the emperor and the empress (base) | NHK · 大辞泉 · 三省堂 |
 | 出し | だし＼ | お出し | おだ＼し (大辞泉) | dashi; Japanese soup stock made from fish and kelp | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -439,8 +439,8 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 近く | ち＼かく (NHK, 大辞泉, 三省堂, 新明解)<br>ちか＼く (NHK, 大辞泉, 新明解) | お近く | おちかく￣ (大辞泉) | near; neighbourhood / nearly (e.g. "it took nearly one year"); close to (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 近付き | ちかずき￣ | お近付き | ⚠ おちかづき | acquaintance; making someone's acquaintance | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 力落とし | ちからお＼とし | お力落とし | おちからお＼とし (NHK, 大辞泉)<br>おちからおとし￣ (NHK) | discouragement; disappointment (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 稚児 | ち＼ご (NHK, 大辞泉, 三省堂, 新明解)<br>ちご￣ (NHK) | お稚児 | おちご￣ (NHK) | infant; child / pageboy; page (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| — | — | お乳の人 | おち＼のひと (新明解) | wet nurse (esp. for nobility) | 大辞泉 · 新明解 |
+| 稚児 | ち＼ご (NHK, 大辞泉, 三省堂, 新明解)<br>ちご￣ (NHK) | お稚児 | おちご￣ (NHK) | infant; child | NHK · 大辞泉 · 三省堂 · 新明解 |
+| — | — | お乳の人 | おち＼のひと (新明解) | — | 大辞泉 · 新明解 |
 | 茶 | ちゃ￣ | お茶 | おちゃ￣ | ➕ tea / tea plant (Camellia sinensis) → tea (esp. green or barley) / tea break; teatime / tea ceremony / having tea or coffee (esp. at a café) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 茶入れ | ちゃいれ￣ (NHK, 三省堂)<br>ちゃいれ＼ (NHK, 大辞泉) | お茶入れ | おちゃいれ￣ (NHK) | tea container (usually for thick tea used at the tea ceremony) (base) | NHK · 大辞泉 · 三省堂 |
 | 茶請け | ちゃうけ￣ | お茶請け | おちゃうけ￣ (NHK, 三省堂, 新明解) | cake or snack served with tea | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -472,14 +472,14 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | ちょぼ口 | ⚠ | おちょぼ口 | おちょぼ＼ぐち | puckered-up mouth; button of a mouth | 三省堂 · 新明解 |
 | 通じ | つうじ￣ | お通じ | おつ＼うじ (大辞泉, 三省堂, 新明解) | (bowel) movement; evacuation | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 使い | つかい￣ | お使い | おつかい￣ (NHK, 大辞泉, 三省堂) | errand; mission / messenger; bearer / familiar spirit | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 使い番 | つかいばん￣ | お使い番 | おつか＼いばん (NHK) | errand runner / messenger (Azuchi-Momoyama period); patroller (base) | NHK · 大辞泉 |
+| 使い番 | つかいばん￣ | お使い番 | おつか＼いばん (NHK) | errand runner | NHK · 大辞泉 |
 | — | — | お使い姫 | おつかい＼ひめ | — | 三省堂 |
 | 使い物 | つかいもの￣ | お使い物 | おつかいもの￣ (NHK, 三省堂) | useful thing; usable article / present; gift (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 疲れ | つかれ＼ | お疲れ | おつかれ￣ (大辞泉, 三省堂, 新明解) | ➕ tiredness; fatigue → thanks (for coming, helping, etc.); good work / see you; goodbye / tiredness; fatigue | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 付き | つき＼ (NHK, 大辞泉, 三省堂, 新明解)<br>づき￣ (三省堂)<br>つ＼き (三省堂) | お付き | おつき￣ | retainer; attendant | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 付き合い | つきあ＼い (NHK, 大辞泉, 三省堂, 新明解)<br>つきあい￣ (NHK) | お付き合い | おつき＼あい (大辞泉) | association; socializing | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お月様 | お＼つきさま (NHK, 大辞泉, 三省堂)<br>おつき＼さま (NHK, 大辞泉)<br>おつ＼きさま (NHK) | the Moon | NHK · 大辞泉 · 三省堂 |
-| 次 | つぎ＼ | お次 | おつぎ￣ (大辞泉, 新明解)<br>おつ＼ぎ (新明解) | next; next person / room adjoining a noble's parlor | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 次 | つぎ＼ | お次 | おつぎ￣ (大辞泉, 新明解)<br>おつ＼ぎ (新明解) | next; next person | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 作り | つくり＼ (NHK, 大辞泉, 三省堂, 新明解)<br>つ＼くり (三省堂) | お作り | おつ＼くり (NHK, 大辞泉, 新明解)<br>おつくり￣ (NHK, 新明解)<br>おつく＼り (NHK, 三省堂) | sashimi / make-up | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 付け | つけ＼ (NHK, 大辞泉, 三省堂, 新明解)<br>つけ￣ (三省堂)<br>つ＼け (三省堂) | お付け | おつけ￣ | 🔄 bill; bill of sale / tab (for later payment); credit → broth; soup (esp. miso soup) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 告げ | つげ￣ | お告げ | おつげ￣ | oracle; revelation | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -514,7 +514,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 手数 | てす＼う | お手数 | おてす＼う / おてすう￣ (大辞泉) | trouble; bother | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 手透き | てすき￣ (NHK, 大辞泉, 三省堂, 新明解)<br>てすき＼ (NHK, 大辞泉) | お手透き | おて＼すき / おてすき￣ (大辞泉) | not busy; unengaged / leisure (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 手玉 | てだま￣ (NHK, 大辞泉, 三省堂, 新明解)<br>てだま＼ (NHK, 大辞泉) | お手玉 | おて＼だま | beanbag; beanbag juggling game / bobbling the ball | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 手付き | て＼つき | お手付き | おて＼つき (NHK, 大辞泉, 三省堂, 新明解)<br>おてつき￣ (NHK, 三省堂, 新明解) | 🔄 manner of using one's hands → touching a wrong card (in karuta); buzzing too early (in a quiz) / making a mistress of a servant; mistress (who is one's servant) / foul (comp. karuta); touching a card which is not in the same territory as the correct card | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 手付き | て＼つき | お手付き | おて＼つき (NHK, 大辞泉, 三省堂, 新明解)<br>おてつき￣ (NHK, 三省堂, 新明解) | 🔄 manner of using one's hands → touching a wrong card (in karuta); buzzing too early (in a quiz) / foul (comp. karuta); touching a card which is not in the same territory as the correct card | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 手付け | てつけ￣ (NHK, 新明解)<br>てつけ＼ (大辞泉, 三省堂, 新明解) | お手付け | ⚠ おてつけ | deposit; earnest money (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 手伝い | てつだ＼い | お手伝い | おて＼つだい (NHK, 大辞泉, 三省堂, 新明解)<br>おてつ＼だい (NHK, 大辞泉) | maid; helper / help; assistance | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 手手 | て＼て | お手手 | おて＼て (NHK, 三省堂, 新明解)<br>おてて￣ (NHK, 新明解) | hand; hands | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -547,7 +547,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 出来 | でき￣ | お出来 | おで＼き | 🔄 workmanship; craftsmanship / grades; results → boil; blister | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 凸 | で＼こ | お凸 | おで＼こ | brow; forehead / prominent forehead; beetle brow / not catching anything | NHK |
 | 弟子 | でし＼ | お弟子 | おでし￣ (NHK) | pupil; disciple (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| — | — | お出木偶 | ⚠ おででこ | doll used as part of a street performance (Edo period) | 大辞泉 |
+| — | — | お出木偶 | ⚠ おででこ | — | 大辞泉 |
 | — | — | お出座し | おでまし￣ | presence; appearance | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 田 | で＼ん | お田 | おで＼ん | oden; dish of various ingredients, e.g. egg, daikon, potato, chikuwa, konnyaku stewed in soy-flavored dashi | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 電話 | でんわ￣ | お電話 | おで＼んわ (NHK, 大辞泉) | telephone call / telephone (device) | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -571,11 +571,11 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 年寄り | としよ＼り (NHK, 大辞泉, 三省堂, 新明解)<br>としより＼ (NHK, 大辞泉, 新明解) | お年寄り | おとしより￣ (NHK, 大辞泉) | old person; elderly person | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 屠蘇 | と＼そ | お屠蘇 | おと＼そ (NHK, 大辞泉, 三省堂) | New Year's sake; spiced sake | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お父さん | ⚠ おとっさん | father; dad / husband / you (of an elderly person older than the speaker); he | 大辞泉 |
-| 父ちゃん | ⚠ | お父ちゃん | ⚠ おとっちゃん | dad; daddy / husband (base) | 大辞泉 |
-| — | — | お父つぁん | ⚠ おとっつぁん | father; dad | 大辞泉 |
+| 父ちゃん | ⚠ | お父ちゃん | ⚠ おとっちゃん | dad; daddy | 大辞泉 |
+| — | — | お父つぁん | ⚠ おとっつぁん | — | 大辞泉 |
 | 魚 | と＼と (大辞泉, 新明解)<br>とと￣ (新明解) | お魚 | ⚠ おとと | fish | 大辞泉 · 新明解 |
 | 届け | とどけ＼ | お届け | おとどけ￣ (大辞泉) | delivery (of a package, goods, etc.) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 殿様 | とのさま￣ | お殿様 | おと＼のさま (大辞泉) | lord; nobleman | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 殿様 | とのさま￣ | お殿様 | おと＼のさま (大辞泉) | — | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 惚け | とぼけ＼ | お惚け | ⚠ おとぼけ | feigned ignorance | NHK · 大辞泉 |
 | 泊まり | とまり￣ | お泊まり | おと＼まり (大辞泉, 三省堂)<br>おとまり￣ (三省堂) | (overnight) stay; lodging | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 弔い | とむらい￣ | お弔い | おとむらい￣ (NHK, 大辞泉, 新明解) | funeral; burial / condolence (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -602,12 +602,12 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 慰み | なぐさみ￣ (NHK, 大辞泉, 三省堂, 新明解)<br>なぐさみ＼ (新明解) | お慰み | おなぐさみ￣ | amusement; diversion (to pass time) (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 情け | な＼さけ (NHK, 大辞泉, 三省堂, 新明解)<br>なさけ＼ (NHK) | お情け | おな＼さけ (NHK, 三省堂) | pity; sympathy / affection; love | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 馴染み | なじみ＼ (NHK, 大辞泉, 三省堂, 新明解)<br>なじみ￣ (NHK, 新明解) | お馴染み | おなじみ￣ | familiar; well-known / old acquaintance; old friend | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 鍋 | な＼べ | お鍋 | おな＼べ (NHK, 大辞泉, 三省堂, 新明解)<br>おなべ￣ (NHK) | ➕ pan; pot / stew; hot pot → pan; pot / transgender man (female-to-male); butch lesbian / maidservant; housemaid / night work | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 鍋 | な＼べ | お鍋 | おな＼べ (NHK, 大辞泉, 三省堂, 新明解)<br>おなべ￣ (NHK) | ➕ pan; pot / stew; hot pot → pan; pot / transgender man (female-to-male); butch lesbian | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 涙 | な＼みだ | お涙 | おな＼みだ (三省堂, 新明解) | tear; tears / sympathy (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お涙頂戴 | おな＼みだちょうだい | tearjerker; sob story | 三省堂 |
 | 悩み | なやみ＼ | お悩み | おなやみ￣ (三省堂) | trouble; troubles (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 成り | なり＼ | お成り | おなり￣ | going out (of a noble, shogun, royalty, etc.); visit | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 縄 | なわ＼ | お縄 | おなわ￣ (大辞泉, 三省堂) | policeman's rope / arresting (a criminal) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 縄 | なわ＼ | お縄 | おなわ￣ (大辞泉, 三省堂) | policeman's rope | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 納戸 | なんど￣ | お納戸 | おなんど￣ / おな＼んど (新明解) | storage room; storeroom / grayish blue (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 納戸色 | なんどいろ￣ | お納戸色 | おなんどいろ￣ | grayish blue; greyish blue (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 納戸役 | なんどやく￣ / なんど＼やく | お納戸役 | おなんどやく￣ (大辞泉, 新明解)<br>おなんど＼やく (新明解) | — | NHK · 大辞泉 · 新明解 |
@@ -625,7 +625,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 荷物 | に＼もつ | お荷物 | おに＼もつ (大辞泉, 三省堂, 新明解) | baggage; luggage / burden; albatross around one's neck | NHK · 大辞泉 · 三省堂 · 新明解 |
 | ニュー | にゅ＼ー | おニュー | おにゅ＼ー (三省堂) | newly purchased item | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 庭番 | ⚠ | お庭番 | おにわばん￣ (三省堂) | spy working for the Edo shogunate; oniwaban | 大辞泉 · 三省堂 |
-| 主 | ぬ＼し | お主 | おぬ＼し | you (when referring to one's equals or inferiors) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 主 | ぬ＼し | お主 | おぬ＼し | — | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 値打ち | ねうち￣ | お値打ち | おねうち￣ (三省堂) | bargain; good buy | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 姉 | ね＼え | お姉 | おね＼え (大辞泉, 三省堂, 新明解) | elder sister / effeminate man | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お姉ことば | おねえこ＼とば | sociolect emphasizing the femininity of the speaker (esp. used by homosexual men) | 大辞泉 · 新明解 |
@@ -651,7 +651,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 葉書 | はがき￣ | お葉書 | おは＼がき (大辞泉) | postcard / memo; note (base) | NHK · 大辞泉 · 新明解 |
 | 萩 | は＼ぎ (NHK, 大辞泉, 三省堂, 新明解)<br>はぎ￣ (NHK, 大辞泉)<br>はぎ＼ (NHK, 大辞泉) | お萩 | おは＼ぎ | 🔄 bush clover; Japanese clover (any flowering plant of genus Lespedeza) / dark red exterior with blue interior (color combination worn in autumn) → rice ball coated with sweetened red beans, soybean flour or sesame | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 羽車 | はぐ＼るま | お羽車 | おはぐ＼るま | portable shrine used to transport a sacred object | NHK · 大辞泉 · 新明解 |
-| 歯黒 | ⚠ | お歯黒 | おはぐろ￣ | tooth blackening / tooth-blackening dye | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 歯黒 | ⚠ | お歯黒 | おはぐろ￣ | — | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お歯黒蜻蛉 | おはぐろと＼んぼ (NHK) | Calopteryx atrata (species of damselfly) | NHK · 大辞泉 |
 | 箱 | はこ￣ | お箱 | おはこ￣ (NHK, 大辞泉) | 🔄 box; case / car (of a train, etc.) → one's favourite party trick (favorite); one's specialty / No. 18; eighteenth / repertoire of 18 kabuki plays | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 運び | はこび￣ (NHK, 大辞泉, 三省堂, 新明解)<br>はこび＼ (大辞泉) | お運び | おはこび￣ (NHK, 大辞泉, 三省堂, 新明解)<br>おは＼こび (三省堂, 新明解) | progress; pace (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -747,7 +747,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 舟 | ふ＼ね | お舟 | おふ＼ね / おふね￣ (NHK) | ship; boat / tank; tub (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お船入り | ⚠ おふねいり | — | 大辞泉 |
 | 古 | ふ＼る | お古 | おふ＼る (NHK, 三省堂, 新明解) | used article (esp. clothes) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 触れ | ふれ＼ (NHK, 三省堂, 新明解)<br>ふれ￣ (NHK, 大辞泉, 新明解) | お触れ | おふれ￣ | official notice / Edo-period proclamation issued by the shogunate (or a daimyo, etc.) usu. to the general populace | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 触れ | ふれ＼ (NHK, 三省堂, 新明解)<br>ふれ￣ (NHK, 大辞泉, 新明解) | お触れ | おふれ￣ | official notice | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 風呂 | ふろ＼ (NHK, 大辞泉, 三省堂, 新明解)<br>ふ＼ろ (大辞泉) | お風呂 | おふ＼ろ (NHK, 大辞泉) | bath | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 風呂屋 | ふろ＼や | お風呂屋 | おふろや￣ (NHK) | public bathhouse | NHK · 三省堂 · 新明解 |
 | 仏供 | ⚠ | お仏供 | ⚠ おぶく | offering to Buddha (often rice) | 大辞泉 |
@@ -779,17 +779,17 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | — | — | お待たせ | おまたせ￣ | — | NHK |
 | 町 | まち＼ | お町 | ⚠ おまち | town; block / downtown; main street (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 待ち兼ね | ⚠ | お待ち兼ね | おまちかね￣ (NHK) | long-awaited; long-waited-for / someone who has waited a long time; something that one has waited impatiently for | NHK · 大辞泉 |
-| 待ち遠 | まちどお￣ | お待ち遠 | おまちどお￣ (NHK) | anxiously awaited; looking forward impatiently (base) | NHK · 三省堂 |
+| 待ち遠 | まちどお￣ | お待ち遠 | おまちどお￣ (NHK) | — | NHK · 三省堂 |
 | — | — | お待ち遠様 | おまちどおさま￣ | I'm sorry to have kept you waiting | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 祭り | まつり￣ (NHK, 大辞泉, 三省堂, 新明解)<br>ま＼つり (三省堂) | お祭り | おまつり￣ | ➕ festival; feast / harassment by an Internet pitchfork mob; online shaming → festival; feast / tangling of two anglers' lines | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お祭り騒ぎ | おまつりさ＼わぎ | festival merrymaking; revelry | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 招き | まねき＼ | お招き | おまねき￣ (NHK, 大辞泉) | invitation (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 守り | まもり＼ | お守り | おまもり￣ | charm; amulet | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 丸 | まる￣ | お丸 | おま＼る (NHK, 大辞泉, 三省堂, 新明解)<br>おまる￣ (新明解) | 🔄 circle / entirety; whole → bedpan; chamber pot | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 巡り | まわり￣ | お巡り | おま＼わり (大辞泉, 三省堂, 新明解) | 🔄 rotation / making the rounds → police officer; cop / walking in a circle (dog trick) / side dish (eaten with rice) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 巡り | まわり￣ | お巡り | おま＼わり (大辞泉, 三省堂, 新明解) | 🔄 rotation / making the rounds → police officer; cop / walking in a circle (dog trick) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お巡りさん | おま＼わりさん | police officer | NHK · 大辞泉 · 三省堂 |
 | 飯 | ま＼んま (大辞泉, 三省堂, 新明解)<br>まんま＼ (大辞泉, 三省堂, 新明解)<br>まんま￣ (新明解) | お飯 | おま＼んま (NHK, 三省堂, 新明解) | cooked rice / food; meal | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 身 | み￣ (NHK, 大辞泉, 三省堂, 新明解)<br>み＼ (大辞泉) | お身 | お＼み (NHK, 新明解)<br>おみ￣ (NHK, 大辞泉) | your body; your health / you | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 身 | み￣ (NHK, 大辞泉, 三省堂, 新明解)<br>み＼ (大辞泉) | お身 | お＼み (NHK, 新明解)<br>おみ￣ (NHK, 大辞泉) | your body; your health | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 見合い | みあい￣ | お見合い | おみあい￣ (大辞泉, 三省堂) | (formal) meeting with a view to marriage; interview with a prospective spouse | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お御足 | おみあし￣ | foot; leg | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 見え | みえ＼ | お見え | おみえ￣ (三省堂) | arrival; coming | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -830,7 +830,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 目が高い | ⚠ | お目が高い | ⚠ おめがたかい | having an expert eye; having a discerning eye (base) | 新明解 |
 | 眼鏡 | め＼がね | お眼鏡 | おめ＼がね (NHK, 大辞泉, 三省堂, 新明解)<br>おめがね￣ (NHK, 新明解) | (your) judgment; discernment | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 恵み | めぐみ￣ | お恵み | おめぐみ￣ (三省堂) | blessing; grace (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 廻り | めぐり￣ | お廻り | ⚠ おめぐり | dumpling cooked in miso served during the dog days of summer at the imperial court / accompaniments for a rice dish / wooden pestle | NHK · 大辞泉 |
+| 廻り | めぐり￣ | お廻り | ⚠ おめぐり | dumpling cooked in miso served during the dog days of summer at the imperial court | NHK · 大辞泉 |
 | 目溢し | めこ＼ぼし (NHK, 大辞泉, 三省堂, 新明解)<br>めこぼし￣ (新明解) | お目溢し | おめこぼし￣ (大辞泉) | connivance; overlooking | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お目覚 | おめ＼ざ | early-morning treat (traditionally given to children in some parts of Japan); wake-up sweet | NHK · 新明解 |
 | 目覚め | めざめ＼ | お目覚め | おめざめ￣ (NHK, 大辞泉) | waking; waking up (base) | NHK · 大辞泉 · 新明解 |
@@ -848,13 +848,13 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | — | — | お目出糖 | おめでとう￣ | Japanese sweets made with glutinous rice and azuki bean paste | 大辞泉 |
 | 目通し | めど＼おし (NHK, 三省堂, 新明解)<br>めどおし￣ (新明解) | お目通し | おめどおし￣ (NHK, 三省堂) | glancing through (base) | NHK · 三省堂 · 新明解 |
 | 目通り | めど＼おり (NHK, 大辞泉, 三省堂)<br>めどおり￣ (NHK, 大辞泉, 新明解) | お目通り | おめどおり￣ (NHK, 三省堂, 新明解)<br>おめど＼おり (NHK) | audience (with someone of high standing) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| — | — | お目に掛かる | ⚠ おめにかかる | to meet (someone of higher status) / to be recognized (esp. by someone of higher status); to be visible | 三省堂 · 新明解 |
+| — | — | お目に掛かる | ⚠ おめにかかる | to meet (someone of higher status) | 三省堂 · 新明解 |
 | — | — | お目に掛ける | ⚠ おめにかける | to show | 三省堂 · 新明解 |
-| 目見得 | めみえ＼ (三省堂, 新明解)<br>めみえ￣ (新明解) | お目見得 | おめみえ￣ | audience (with a lord, dignitary, etc.); interview / first (public) appearance; debut / trial service (of a servant); probation | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 目見得 | めみえ＼ (三省堂, 新明解)<br>めみえ￣ (新明解) | お目見得 | おめみえ￣ | audience (with a lord, dignitary, etc.); interview / first (public) appearance; debut | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お目目 | おめ＼め (大辞泉, 三省堂)<br>おめめ￣ (大辞泉) | eyes | 大辞泉 · 三省堂 |
 | 目文字 | ⚠ | お目文字 | おめもじ￣ (NHK, 三省堂, 新明解)<br>おめ＼もじ (大辞泉) | personal meeting (esp. used by females) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お目汚し | おめよごし￣ | — | NHK · 三省堂 · 新明解 |
-| — | — | お孟様 | おも＼うさま | father | 大辞泉 · 新明解 |
+| — | — | お孟様 | おも＼うさま | — | 大辞泉 · 新明解 |
 | 持たせ | もたせ￣ / もたせ＼ | お持たせ | おも＼たせ (NHK, 大辞泉, 三省堂, 新明解)<br>おもたせ￣ (NHK, 新明解) | gift received from a visitor | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 持ち帰り | もちかえり￣ | お持ち帰り | おもちかえり￣ / おも＼ちかえり (三省堂) | one-night stand; taking home a woman from a bar, club, etc. / takeout (food); take-out | NHK · 大辞泉 · 三省堂 · 新明解 |
 | もて成し | もてなし￣ | おもて成し | おもてなし￣ (NHK) | hospitality; reception / (light) refreshment; entertaining with food and drink | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -863,7 +863,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 貰い | もらい￣ | お貰い | おも＼らい (NHK, 大辞泉, 新明解)<br>おもらい￣ (NHK) | tip; gratuity (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お漏らし | おも＼らし (三省堂, 新明解) | wetting oneself; peeing in one's pants | 大辞泉 · 三省堂 · 新明解 |
 | 守り | も＼り (NHK, 大辞泉, 三省堂, 新明解)<br>もり￣ (大辞泉) | お守り | おも＼り (NHK, 大辞泉, 三省堂, 新明解)<br>おもり￣ (NHK, 大辞泉, 新明解) | babysitting; babysitter / taking care of; looking after | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 館 | やかた￣ | お館 | おやかた￣ / おや＼かた (NHK, 新明解) | mansion; palace / nobleman; noblewoman (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 館 | やかた￣ | お館 | おやかた￣ / おや＼かた (NHK, 新明解) | mansion; palace | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お喧しゅう | おやかましゅう￣ (NHK) | — | NHK · 大辞泉 |
 | 焼き | やき￣ | お焼き | おや＼き | 🔄 roasting; grilling / tempering (in metallurgy) → oyaki; fried round wheat or buckwheat flour cake with various fillings / imagawayaki; thick pancake containing bean jam, served hot | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 役 | やく＼ | お役 | おやく￣ (kezi) | role; assignment / position (of responsibility); post (base) | NHK · 大辞泉 · 三省堂 · 新明解 · kezi |
@@ -887,7 +887,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 湯 | ゆ＼ | お湯 | おゆ￣ (NHK, 大辞泉) | hot water / hot bath | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 遊戯 | ゆ＼うぎ | お遊戯 | おゆ＼うぎ (大辞泉, 三省堂) | play; playing / play and dance (at a kindergarten or elementary school) (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 譲り | ゆずり￣ | お譲り | おゆ＼ずり (NHK) | inheritance; something given or received (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 湯殿 | ゆどの＼ (NHK, 三省堂)<br>ゆどの￣ (NHK, 大辞泉, 新明解) | お湯殿 | ⚠ おゆどの | bathroom / bathing (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 湯殿 | ゆどの＼ (NHK, 三省堂)<br>ゆどの￣ (NHK, 大辞泉, 新明解) | お湯殿 | ⚠ おゆどの | — | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 湯屋 | ゆや＼ (NHK, 大辞泉, 三省堂, 新明解)<br>ゆ＼や (大辞泉) | お湯屋 | おゆや￣ (NHK) | public bathhouse / building with a bath (esp. in a shrine or temple) (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 許し | ゆるし＼ | お許し | おゆるし￣ (大辞泉) | pardon; forgiveness (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お湯割り | おゆわり￣ | alcohol diluted with hot water | NHK · 三省堂 |
@@ -896,13 +896,13 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 呼び | よび￣ | お呼び | および￣ | call; invitation | 大辞泉 · 三省堂 · 新明解 |
 | 呼び立て | よびたて￣ | お呼び立て | およびたて￣ | requesting someone to come; calling someone over | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お嫁さん | およめさん￣ | wife | 三省堂 |
-| 寝 | よ＼る | お寝 | ⚠ およる | sleep; rest | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 寝 | よ＼る | お寝 | ⚠ およる | — | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 楽 | ら＼く / らく＼ | お楽 | おらく￣ (NHK) | comfort; ease / easy; simple (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 悧巧 | りこう￣ | お悧巧 | おりこう￣ (大辞泉) | well-behaved (esp. of children and pets); obedient | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 寮 | りょ＼う | お寮 | ⚠ おりょう | hostel; dormitory / bureau (government department beneath a ministry under the ritsuryō system) (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 寮 | りょ＼う | お寮 | ⚠ おりょう | hostel; dormitory | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 鈴 | り＼ん | お鈴 | おり＼ん (三省堂) | bell (often globular) (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 留守 | る＼す | お留守 | おる＼す (NHK) | absence; being away from home / house-sitting; house-sitter (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 留守居 | るす＼い (NHK, 大辞泉, 三省堂, 新明解)<br>るすい￣ (大辞泉, 新明解)<br>るすい＼ (新明解) | お留守居 | おるすい￣ (NHK) | house-sitting; house-sitter / caretaker (official post in the Edo period); keeper (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 留守居 | るす＼い (NHK, 大辞泉, 三省堂, 新明解)<br>るすい￣ (大辞泉, 新明解)<br>るすい＼ (新明解) | お留守居 | おるすい￣ (NHK) | house-sitting; house-sitter | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 留守番 | るすばん￣ | お留守番 | おるすばん￣ (NHK) | care-taking; house-sitting / caretaker; house-sitter (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 礼 | れ＼い / れい￣ | お礼 | おれい￣ | thanks; gratitude / manners; etiquette / bow | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 礼返し | れいが＼えし | お礼返し | おれいが＼えし (NHK, 新明解) | returning a favor; gift in acknowledgement of a favor (base) | NHK · 大辞泉 · 新明解 |
@@ -913,7 +913,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 別れ | わかれ＼ | お別れ | おわかれ￣ (NHK, 三省堂) | parting; farewell | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お別れ会 | おわかれ＼かい / おわかれかい￣ | gathering to remember a deceased person; memorial gathering / farewell party; goodbye party | 大辞泉 |
 | — | — | お座す | おわしま＼す | — | 新明解 |
-| 座す | ⚠ | お座す | おわ＼す (NHK, 新明解)<br>お＼わす (新明解) | to be / to go; to come | NHK · 大辞泉 · 新明解 |
+| 座す | ⚠ | お座す | おわ＼す (NHK, 新明解)<br>お＼わす (新明解) | — | NHK · 大辞泉 · 新明解 |
 | 詫び | わび￣ | お詫び | おわび￣ (NHK, 大辞泉, 新明解) | apology | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 笑い | わらい￣ | お笑い | おわらい￣ (NHK, 三省堂, 新明解) | ➕ laugh; laughter / smile → comical (story, song); comic / the comedy business (rakugo, manzai, etc.) / something laughable | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 笑い種 | わらいぐさ￣ | お笑い種 | おわらいぐさ￣ / おわら＼いぐさ (新明解) | laughingstock (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -928,7 +928,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | — | — | お中 | お＼んちゅう (NHK, 大辞泉, 三省堂, 新明解)<br>おんちゅう￣ (大辞泉, 新明解) | ... and Company; Messrs | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お年 | お＼んとし | age (esp. advanced) | 三省堂 |
 | — | — | おの字 | おんの＼じ | (being) most satisfactory; (being) quite satisfied | NHK · 三省堂 · 新明解 |
-| — | — | お身 | お＼んみ | your body; your health / you | NHK · 大辞泉 · 三省堂 · 新明解 |
+| — | — | お身 | お＼んみ | your body; your health | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | お許 | お＼んもと | — | NHK · 三省堂 · 新明解 |
 | — | — | お礼 | おんれい￣ | thanks; gratitude / manners; etiquette / bow | 新明解 |
 
@@ -948,7 +948,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | — | — | ご意見番 | ごいけんばん￣ | advisor; adviser (to a lord, etc.) | 大辞泉 · 三省堂 · 新明解 |
 | 倚子 | ⚠ | ご倚子 | ⚠ ごいし | traditional square chair with armrests and a torii-shaped back (used by the emperor, etc. during ceremonies) (base) | 大辞泉 |
 | 一緒 | いっしょ￣ | ご一緒 | ごいっしょ￣ (大辞泉, 三省堂) | (doing) together | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 一新 | いっしん￣ | ご一新 | ごい＼っしん | Meiji Restoration | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 一新 | いっしん￣ | ご一新 | ごい＼っしん | — | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 影 | え＼い | ご影 | ⚠ ごえい | image (esp. of a deity, buddha, royal, noble, etc.) | 大辞泉 |
 | 詠歌 | え＼いか | ご詠歌 | ごえ＼いか | pilgrim's song; pilgrim's hymn | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 縁 | え＼ん | ご縁 | ごえ＼ん (NHK, 大辞泉) | fate; chance / relationship; tie | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -981,7 +981,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 恵贈 | けいぞう￣ | ご恵贈 | ⚠ ごけいぞう | presenting (a gift, etc.); giving (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 恵投 | けいとう￣ | ご恵投 | ⚠ ごけいとう | presentation; giving (base) | 大辞泉 · 三省堂 · 新明解 |
 | 恵与 | け＼いよ | ご恵与 | ⚠ ごけいよ | presentation; giving (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 家人 | けにん￣ | ご家人 | ごけにん￣ | immediate vassal (of the shogun; Kamakura and Muromachi periods) / low-ranking vassal (of the shogun; Edo period) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 家人 | けにん￣ | ご家人 | ごけにん￣ | — | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 賢察 | けんさつ￣ | ご賢察 | ⚠ ごけんさつ | discernment (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 健勝 | けんしょう￣ | ご健勝 | ⚠ ごけんしょう | good health (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 見 | ⚠ | ご見 | ⚠ ごげん | special Nara-period administrative division for areas containing a detached palace (Yoshino and Izumi) / secretary; third highest-ranking officials in the Dazaifu (base) | 大辞泉 |
@@ -1005,17 +1005,17 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 三家 | さ＼んけ | ご三家 | ごさ＼んけ | three branches of the Tokugawa family (Owari, Kii and Mito) / big three; top three | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 座 | ざ￣ (NHK, 大辞泉, 三省堂, 新明解)<br>ざ＼ (NHK) | ご座 | ご＼ざ (大辞泉, 新明解) | seat; place / position; status (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 在世 | ざ＼いせ (NHK, 大辞泉)<br>ざいせ￣ (NHK) | ご在世 | ござ＼いせ (NHK) | — | NHK · 大辞泉 |
-| — | — | ご座います | ございま＼す | to be; to exist / to be (doing) / did; (have) done | 大辞泉 · 三省堂 · 新明解 |
+| — | — | ご座います | ございま＼す | to be; to exist / to be (doing) | 大辞泉 · 三省堂 · 新明解 |
 | 座所 | ⚠ | ご座所 | ござ＼しょ (NHK, 大辞泉, 三省堂, 新明解)<br>ござしょ￣ (NHK, 新明解) | abode (of a nobleman or emperor); Imperial chamber | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | ご座候 | ご＼ざそうろう | — | 三省堂 |
-| — | — | ご座船 | ござぶね￣ / ござぶ＼ね | boat reserved for nobles / pleasure boat | NHK · 新明解 |
-| — | — | ご座ります | ござりま＼す | to be; to exist / to come; to go | 三省堂 · 新明解 |
-| 座る | ざる＼ | ご座る | ござ＼る | to be / to come; to go / to be (doing) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| — | — | ご座んす | ござ＼んす | to be; to exist / to come; to go | 大辞泉 · 三省堂 · 新明解 |
+| — | — | ご座船 | ござぶね￣ / ござぶ＼ね | — | NHK · 新明解 |
+| — | — | ご座ります | ござりま＼す | — | 三省堂 · 新明解 |
+| 座る | ざる＼ | ご座る | ござ＼る | — | NHK · 大辞泉 · 三省堂 · 新明解 |
+| — | — | ご座んす | ござ＼んす | to be; to exist | 大辞泉 · 三省堂 · 新明解 |
 | 子息 | し＼そく (NHK, 大辞泉, 三省堂, 新明解)<br>しそ＼く (NHK, 新明解) | ご子息 | ごし＼そく / ごしそ＼く (NHK) | (another's) son (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 𠮟正 | しっせい￣ | ご𠮟正 | ⚠ ごしっせい | pointing out errors; correction (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 酒 | しゅ＼ | ご酒 | ごしゅ￣ (NHK, 大辞泉, 三省堂, 新明解)<br>ご＼しゅ (大辞泉) | alcohol; sake | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 朱印 | しゅいん￣ | ご朱印 | ごしゅいん￣ | goshuin; seal stamp given to worshippers and visitors to shrines and temples / letter bearing the shogun's scarlet seal | 大辞泉 · 三省堂 · 新明解 |
+| 朱印 | しゅいん￣ | ご朱印 | ごしゅいん￣ | goshuin; seal stamp given to worshippers and visitors to shrines and temples | 大辞泉 · 三省堂 · 新明解 |
 | 朱印船 | しゅいんせん￣ | ご朱印船 | ごしゅいんせん￣ (NHK, 大辞泉, 新明解) | shogun-authorized trading vessel (authorised) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 祝儀 | しゅ＼うぎ | ご祝儀 | ごしゅ＼うぎ (NHK, 三省堂, 新明解) | celebration; celebratory event / congratulatory gift (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | ご愁傷様 | ごしゅうしょうさま￣ (NHK, 三省堂)<br>ごしゅうしょうさま＼ (NHK) | my condolences | NHK · 大辞泉 · 三省堂 |
@@ -1031,7 +1031,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | — | — | ご所柿 | ごしょ＼がき | — | NHK · 新明解 |
 | — | — | ご所車 | ごしょぐ＼るま | ox-drawn coach | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | ご所解き | ごしょどき￣ | — | 三省堂 |
-| 真影 | しんえい￣ | ご真影 | ごしんえい￣ | imperial portrait; photograph of the incumbent Emperor and Empress distributed to schools between 1890 and the end of the Second World War / portrait or photo of a person of high rank | 大辞泉 · 三省堂 · 新明解 |
+| 真影 | しんえい￣ | ご真影 | ごしんえい￣ | portrait or photo of a person of high rank | 大辞泉 · 三省堂 · 新明解 |
 | 新規 | し＼んき | ご新規 | ごし＼んき (大辞泉) | new customer | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 新造 | しんぞ￣ | ご新造 | ごし＼んぞ (NHK, 三省堂)<br>ごしんぞ￣ (NHK) | wife (esp. of a prominent, recently married man) | NHK · 大辞泉 · 三省堂 |
 | 新造 | しんぞう￣ | ご新造 | ごし＼んぞう (NHK, 大辞泉)<br>ごしんぞう￣ (NHK, 大辞泉, 新明解) | wife (esp. of a prominent, recently married man) | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -1057,8 +1057,8 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 清覧 | せいらん￣ | ご清覧 | ⚠ ごせいらん | — | 大辞泉 · 三省堂 · 新明解 |
 | 前 | ⚠ | ご前 | ご＼ぜ | presence (of a nobleman, the emperor, etc.) / outrider (person riding horseback in the lead position of a cavalcade) / My Lord; My Lady | 大辞泉 · 三省堂 · 新明解 |
 | 膳 | ぜ＼ん (NHK, 大辞泉, 三省堂, 新明解)<br>ぜん￣ (NHK, 三省堂, 新明解) | ご膳 | ごぜん￣ (NHK, 三省堂, 新明解)<br>ご＼ぜん (NHK, 大辞泉, 三省堂, 新明解) | meal / Emperor's meal; meal of a noble / high-quality (of a food or drink); premium | NHK · 大辞泉 · 三省堂 · 新明解 |
-| — | — | ご前様 | ごぜんさま＼ / ごぜんさ＼ま | person of high rank; nobleman / wife of a nobleman | NHK |
-| — | — | ご前試合 | ごぜんじ＼あい | contest held in the presence of a daimyo, shogun or the Emperor / match attended by the team's owner | NHK |
+| — | — | ご前様 | ごぜんさま＼ / ごぜんさ＼ま | wife of a nobleman | NHK |
+| — | — | ご前試合 | ごぜんじ＼あい | match attended by the team's owner | NHK |
 | — | — | ご膳汁粉 | ごぜんじ＼るこ | shiruko made with strained red bean paste | NHK · 三省堂 |
 | — | — | ご膳蕎麦 | ごぜんそ＼ば | high-quality soba | NHK · 三省堂 |
 | 息災 | そくさい￣ (NHK, 大辞泉, 三省堂, 新明解)<br>そくさ＼い (NHK) | ご息災 | ⚠ ごそくさい | good health / stopping misfortune; preventing disaster (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -1066,7 +1066,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 足労 | そくろう￣ | ご足労 | ごそ＼くろう (NHK, 三省堂, 新明解)<br>ごそく＼ろう (NHK, 大辞泉, 新明解)<br>ごそくろう￣ (NHK) | inviting another to one's home, office, etc.; the trouble of coming (going) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 尊顔 | そんがん￣ | ご尊顔 | ⚠ ごそんがん | (one's) countenance; face (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 尊父 | そ＼んぷ | ご尊父 | ごそ＼んぷ (大辞泉) | your father (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 雑作 | ぞうさ￣ (NHK, 大辞泉, 三省堂, 新明解)<br>ぞうさ＼ (NHK)<br>ぞ＼うさ (大辞泉, 新明解) | ご雑作 | ⚠ ごぞうさ | trouble; difficulty / hospitality; treatment (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 雑作 | ぞうさ￣ (NHK, 大辞泉, 三省堂, 新明解)<br>ぞうさ＼ (NHK)<br>ぞ＼うさ (大辞泉, 新明解) | ご雑作 | ⚠ ごぞうさ | trouble; difficulty | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 存じ | ぞ＼んじ (大辞泉, 新明解)<br>ぞんじ￣ (大辞泉, 三省堂, 新明解)<br>ぞんじ＼ (新明解) | ご存じ | ごぞ＼んじ | knowing; being aware (of) / (an) acquaintance | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 体 | た＼い | ご体 | ごたい￣ (大辞泉) | body | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 大切 | たいせつ￣ | ご大切 | ⚠ ごたいせつ | important; significant / precious; valuable (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -1086,8 +1086,8 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 亭主 | て＼いしゅ | ご亭主 | ごて＼いしゅ (NHK) | household head; master / husband (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 丁寧 | て＼いねい | ご丁寧 | ⚠ ごていねい | polite; courteous / careful; close / overly courteous; overly careful | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 殿 | ⚠ | ご殿 | ご＼てん | palace; court | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 典医 | て＼んい | ご典医 | ごて＼んい (NHK, 三省堂, 新明解) | doctor to a shogun or daimyo (Edo period) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| — | — | ご殿女中 | ごてんじょ＼ちゅう | maid-in-waiting in the domestic quarters of a shogun or daimyo (Edo period) | NHK · 三省堂 · 新明解 |
+| 典医 | て＼んい | ご典医 | ごて＼んい (NHK, 三省堂, 新明解) | — | NHK · 大辞泉 · 三省堂 · 新明解 |
+| — | — | ご殿女中 | ごてんじょ＼ちゅう | — | NHK · 三省堂 · 新明解 |
 | 燈 | と＼う | ご燈 | ごとう￣ | lighted lamp (or candle, etc.) provided as a religious offering | 大辞泉 |
 | 当所 | と＼うしょ | ご当所 | ごと＼うしょ (NHK, 三省堂, 新明解) | this place; this office (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | ご当所相撲 | ごとうしょず＼もう (新明解) | — | 大辞泉 · 新明解 |
@@ -1099,7 +1099,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 内室 | ないしつ￣ | ご内室 | ⚠ ごないしつ | one's wife (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 内書 | ⚠ | ご内書 | ⚠ ごないしょ | — | 大辞泉 |
 | 内証 | ないしょう￣ (NHK, 大辞泉, 新明解)<br>ないしょ＼う (NHK, 新明解) | ご内証 | ⚠ ごないしょう | secrecy; confidentiality / one's circumstances (esp. fiscal) (base) | NHK · 大辞泉 · 新明解 |
-| 内方 | ないほう￣ | ご内方 | ごな＼いほう | inside / (another's) wife (base) | 大辞泉 |
+| 内方 | ないほう￣ | ご内方 | ごな＼いほう | inside | 大辞泉 |
 | 難 | な＼ん | ご難 | ごな＼ん (NHK, 三省堂, 新明解)<br>ごなん￣ (大辞泉) | misfortune; calamity | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | ご難続き | ごなんつ＼ずき | — | NHK |
 | 入来 | にゅうらい￣ | ご入来 | ⚠ ごにゅうらい | august visit; arrival (base) | 大辞泉 · 三省堂 · 新明解 |
@@ -1115,7 +1115,7 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | — | — | ご飯屋 | ごはんや￣ | eatery; restaurant | 三省堂 |
 | — | — | ご飯論法 | ごはんろ＼んぽう | giving evasive answers by arguing over the definition of a word | 大辞泉 |
 | 番 | ば＼ん | ご番 | ごばん￣ (大辞泉) | number (in a series) / (one's) turn (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 番所 | ばんしょ＼ (NHK, 大辞泉, 三省堂, 新明解)<br>ばんしょ￣ (大辞泉) | ご番所 | ⚠ ごばんしょ | guardhouse; sentry box / checkpoint (Edo period) (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 番所 | ばんしょ＼ (NHK, 大辞泉, 三省堂, 新明解)<br>ばんしょ￣ (大辞泉) | ご番所 | ⚠ ごばんしょ | guardhouse; sentry box | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 贔屓 | ひ＼いき | ご贔屓 | ごひ＼いき (大辞泉) | favour; favor / favourite; favorite (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 廟 | びょ＼う | ご廟 | ⚠ ごびょう | mausoleum / shrine / the (imperial) court | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 病気 | びょうき￣ | ご病気 | ごびょうき￣ (kezi) | illness (usu. excluding minor ailments, e.g. common cold); disease | kezi |
@@ -1124,21 +1124,21 @@ Every お/ご word of the [Japanese Pronunciation Guide](README.md), in kana ord
 | 服 | ふく＼ | ご服 | ごふく￣ (大辞泉) | clothes (esp. Western clothes); clothing / counter for doses of medicine, gulps of tea, puffs of a cigarette, etc. (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 不承 | ふしょう￣ | ご不承 | ごふしょう￣ | dissent; disagreement (base) | 大辞泉 · 三省堂 · 新明解 |
 | 不浄 | ふじょう￣ | ご不浄 | ごふじょう￣ | bathroom; toilet (room) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 婦人 | ふじん￣ | ご婦人 | ⚠ ごふじん | woman; lady (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 府内 | ふ＼ない | ご府内 | ごふ＼ない (NHK, 大辞泉, 新明解) | within the town limits of Edo | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 婦人 | ふじん￣ | ご婦人 | ⚠ ごふじん | — | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 府内 | ふ＼ない | ご府内 | ごふ＼ない (NHK, 大辞泉, 新明解) | — | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 不例 | ふれい￣ | ご不例 | ごふれい￣ (三省堂) | indisposition; sickness (base) | 大辞泉 · 三省堂 · 新明解 |
 | 無音 | ぶいん￣ | ご無音 | ごぶいん￣ (大辞泉, 三省堂, 新明解) | long silence; not making contact for a long time (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 無沙汰 | ぶさた￣ | ご無沙汰 | ごぶさた￣ | not writing or contacting for a while; neglecting (failing) to write (call, visit, etc.) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 物 | ぶ＼つ | ご物 | ⚠ ごぶつ | stock; products / goods (esp. stolen); loot (base) | 大辞泉 · 三省堂 · 新明解 |
 | 仏前 | ぶつぜん￣ | ご仏前 | ごぶつぜん￣ (NHK, 三省堂) | before a Buddha or a mortuary tablet / offerings made to Buddha or placed on a mortuary tablet | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 分 | ぶ＼ん | ご分 | ⚠ ごぶん | you | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 分 | ぶ＼ん | ご分 | ⚠ ごぶん | — | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 幣 | へ＼い | ご幣 | ごへ＼い (NHK, 三省堂)<br>ごへい￣ (NHK, 大辞泉, 新明解) | staff with plaited paper streamers | NHK · 大辞泉 · 三省堂 · 新明解 |
 | — | — | ご幣担ぎ | ごへいか＼つぎ | superstition; superstitious person | NHK · 新明解 |
 | — | — | ご幣餅 | ごへ＼いもち | skewered sweet rice cakes served with soy sauce and miso | NHK |
 | — | — | ご幣を担ぐ | ⚠ ごへいをかつぐ | — | 三省堂 · 新明解 |
-| 辺 | へん￣ (NHK, 大辞泉, 三省堂, 新明解)<br>へ＼ん (NHK, 新明解) | ご辺 | ごへん￣ (三省堂)<br>ごへ＼ん (新明解)<br>ご＼へん (新明解) | you | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 辺 | へん￣ (NHK, 大辞泉, 三省堂, 新明解)<br>へ＼ん (NHK, 新明解) | ご辺 | ごへん￣ (三省堂)<br>ごへ＼ん (新明解)<br>ご＼へん (新明解) | — | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 鞭撻 | べんたつ￣ | ご鞭撻 | ⚠ ごべんたつ | encouragement; urging | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 報 | ほう￣ (NHK, 大辞泉, 三省堂, 新明解)<br>ほ＼う (新明解) | ご報 | ごほう￣ (大辞泉, 三省堂, 新明解) | information; news / reward; retribution (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 報 | ほう￣ (NHK, 大辞泉, 三省堂, 新明解)<br>ほ＼う (新明解) | ご報 | ごほう￣ (大辞泉, 三省堂, 新明解) | information; news | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 芳志 | ほ＼うし (NHK, 大辞泉, 三省堂, 新明解)<br>ほうし￣ (NHK, 新明解) | ご芳志 | ⚠ ごほうし | (your) kindness (base) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 芳心 | ほうしん￣ | ご芳心 | ⚠ ごほうしん | kind intentions (base) | 大辞泉 · 新明解 |
 | 芳情 | ほうじょう￣ | ご芳情 | ⚠ ごほうじょう | your good wishes; your kind intentions (base) | 大辞泉 · 三省堂 · 新明解 |

@@ -1198,7 +1198,7 @@ Entries marked (大辞泉) use the accent that dictionary gives for compounds (�
 | ～国会 | こ＼っかい | parliament, Diet | 通常国会 つうじょうこ＼っかい<br>特別国会 とくべつこ＼っかい<br>臨時国会 りんじこ＼っかい |
 | ～言葉 | こ＼とば | words, way of speaking | 話しことば はなしこ＼とば<br>売りことば うりこ＼とば<br>買いことば かいこ＼とば |
 | ～熟す | ⚠ こなす | to do ... well; to do ... completely | 遣り熟す やりこな＼す<br>読み熟す よみこな＼す<br>噛み熟す かみこな＼す |
-| ～古墳 | こ＼ふん | ancient burial mound; barrow | 装飾古墳 そうしょくこ＼ふん<br>壁画古墳 へきがこ＼ふん<br>キトラ古墳 きとらこ＼ふん |
+| ～古墳 | こ＼ふん | — | 装飾古墳 そうしょくこ＼ふん<br>壁画古墳 へきがこ＼ふん<br>キトラ古墳 きとらこ＼ふん |
 | ～込み | こみ￣ | including | 税込み ぜいこみ￣ |
 | ～込む | ⚠ こむ | to go into; to do thoroughly | 入り込む いりこ＼む<br>入り込む はいりこ＼む<br>売り込む うりこ＼む |
 | ～コース | こ＼ーす | course; route | アウトコース あうとこ＼ーす<br>エリートコース えりーとこ＼ーす<br>直線コース ちょくせんこ＼ーす |
@@ -1567,7 +1567,7 @@ Entries marked (大辞泉) use the accent that dictionary gives for compounds (�
 | ～映え | ばえ￣ | looking good in | 見映え みばえ￣<br>夕映え ゆうばえ￣<br>代わり映え かわりばえ￣ |
 | ～羽織 | ば＼おり | haori (Japanese formal coat) | あわせ羽織 あわせば＼おり<br>夏羽織 なつば＼おり<br>二人羽織 ににんば＼おり |
 | ～馬鹿 | ⚠ ばか | enthusiast, nut | 釣り馬鹿 つりばか |
-| ～幕府 | ば＼くふ | shogunate; bakufu | 江戸幕府 えどば＼くふ<br>鎌倉幕府 かまくらば＼くふ<br>徳川幕府 とくがわば＼くふ |
+| ～幕府 | ば＼くふ | — | 江戸幕府 えどば＼くふ<br>鎌倉幕府 かまくらば＼くふ<br>徳川幕府 とくがわば＼くふ |
 | ～離れ | ⚠ ばなれ | turning away from; shift away from | 現実離れ げんじつば＼なれ<br>素人離れ しろうとば＼なれ<br>世間離れ せけんば＼なれ |
 | ～払い・ばらい | ば＼らい | payment | 不払い ふば＼らい<br>後払い あとば＼らい |
 | ～張り・ばり | ばり￣ | in the style of | ガラス張り がらすばり￣<br>革張り かわばり￣ |
@@ -1670,7 +1670,7 @@ Entries marked (大辞泉) use the accent that dictionary gives for compounds (�
 | ～参り | ⚠ まいり | visit to a shrine or grave | 恵方参り えほうま＼いり<br>お百度参り おひゃくどま＼いり<br>お礼参り おれいま＼いり |
 | ～任せ | ⚠ まかせ | leaving it to | 彼方任せ あなたま＼かせ<br>心任せ こころま＼かせ<br>力任せ ちからま＼かせ |
 | ～負け | まけ￣ | losing to | 漆負け うるしまけ￣<br>根気負け こんきまけ￣<br>逆転負け ぎゃくてんまけ￣ |
-| ～増し | まし￣ | increase | 水増し みずまし￣<br>焼き増し やきまし￣<br>割り増し わりまし￣ |
+| ～増し | まし￣ | — | 水増し みずまし￣<br>焼き増し やきまし￣<br>割り増し わりまし￣ |
 | ～交じり | ま＼じり | mixed with | 雪交じり ゆきま＼じり<br>片言交じり かたことま＼じり<br>白髪交じり しらがま＼じり |
 | ～麻酔 | ま＼すい | anaesthesia; anesthesia | 局所麻酔 きょくしょま＼すい<br>全身麻酔 ぜんしんま＼すい<br>腰椎麻酔 ようついま＼すい |
 | ～待ち | まち￣ | waiting for | 客待ち きゃくまち￣<br>キャンセル待ち きゃんせるまち￣<br>信号待ち しんごうまち￣ |
@@ -2453,7 +2453,7 @@ Entries marked (大辞泉) use the accent that dictionary gives for compounds (�
 | 河童 | かっぱ￣ | お河童 | おかっぱ￣ | 🔄 kappa; mythical water-dwelling creature / excellent swimmer → bobbed hair | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 株 | かぶ￣ | お株 | おかぶ￣ (NHK, 三省堂, 新明解) | 🔄 stock; share / stump → one's forte; strong point | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 冠 | かんむり￣ | お冠 | おかんむり￣ | 🔄 traditional cap worn by Shinto clergy and courtiers / crown; diadem → bad temper; bad mood | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 蔵 | くら＼ | お蔵 | おくら￣ | 🔄 warehouse; storehouse → shelving (a play, movie, etc.); closing down / rice storehouse (of the Edo shogunate) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 蔵 | くら＼ | お蔵 | おくら￣ | 🔄 warehouse; storehouse → shelving (a play, movie, etc.); closing down | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 下げ | さげ＼ | お下げ | おさ＼げ | 🔄 lowering; sinking / depreciation; price fall → wearing one's hair in braids | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 絞り | しぼり＼ | お絞り | おし＼ぼり | 🔄 shibori; tie-dye / aperture; aperture stop → wet towel (supplied at table); hot, moistened hand towel | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 湿り | しめり￣ (NHK, 大辞泉, 三省堂, 新明解)<br>しめり＼ (大辞泉) | お湿り | おし＼めり (NHK, 大辞泉, 三省堂, 新明解)<br>おしめり￣ (NHK, 新明解) | 🔄 dampness; humidity → welcome rain (esp. after a dry spell); gentle rain | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -2461,7 +2461,7 @@ Entries marked (大辞泉) use the accent that dictionary gives for compounds (�
 | 高い | たか＼い | お高い | おたかい￣ (大辞泉, 新明解)<br>おたか＼い (新明解) | 🔄 high; tall / expensive; high-priced → haughty | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 玉 | たま＼ | お玉 | おた＼ま | 🔄 ball; sphere / bead (of sweat, dew, etc.); drop → ladle / (hen's) egg | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 付け | つけ＼ (NHK, 大辞泉, 三省堂, 新明解)<br>つけ￣ (三省堂)<br>つ＼け (三省堂) | お付け | おつけ￣ | 🔄 bill; bill of sale / tab (for later payment); credit → broth; soup (esp. miso soup) | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 手付き | て＼つき | お手付き | おて＼つき (NHK, 大辞泉, 三省堂, 新明解)<br>おてつき￣ (NHK, 三省堂, 新明解) | 🔄 manner of using one's hands → touching a wrong card (in karuta); buzzing too early (in a quiz) / making a mistress of a servant; mistress (who is one's servant) / foul (comp. karuta); touching a card which is not in the same territory as the correct card | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 手付き | て＼つき | お手付き | おて＼つき (NHK, 大辞泉, 三省堂, 新明解)<br>おてつき￣ (NHK, 三省堂, 新明解) | 🔄 manner of using one's hands → touching a wrong card (in karuta); buzzing too early (in a quiz) / foul (comp. karuta); touching a card which is not in the same territory as the correct card | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 出来 | でき￣ | お出来 | おで＼き | 🔄 workmanship; craftsmanship / grades; results → boil; blister | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 流れ | ながれ＼ | お流れ | おな＼がれ | 🔄 flow (of a fluid or gas); stream / flow (of people, things); passage (of time) → cancellation; abandonment | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 萩 | は＼ぎ (NHK, 大辞泉, 三省堂, 新明解)<br>はぎ￣ (NHK, 大辞泉)<br>はぎ＼ (NHK, 大辞泉) | お萩 | おは＼ぎ | 🔄 bush clover; Japanese clover (any flowering plant of genus Lespedeza) / dark red exterior with blue interior (color combination worn in autumn) → rice ball coated with sweetened red beans, soybean flour or sesame | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -2476,7 +2476,7 @@ Entries marked (大辞泉) use the accent that dictionary gives for compounds (�
 | 前 | ま＼え (NHK, 大辞泉, 三省堂, 新明解)<br>まえ￣ (大辞泉) | お前 | おまえ￣ | 🔄 in front (of); before (e.g. a building) / before; earlier → you / before (a god, nobleman, etc.); in front of | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 負け | まけ￣ | お負け | おまけ￣ | 🔄 defeat; loss / failing to live up to (one's name, looks, etc.) → something thrown in (with a purchase); something extra / (giving a) discount; price reduction / addition; embellishment (e.g. to a story) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 丸 | まる￣ | お丸 | おま＼る (NHK, 大辞泉, 三省堂, 新明解)<br>おまる￣ (新明解) | 🔄 circle / entirety; whole → bedpan; chamber pot | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 巡り | まわり￣ | お巡り | おま＼わり (大辞泉, 三省堂, 新明解) | 🔄 rotation / making the rounds → police officer; cop / walking in a circle (dog trick) / side dish (eaten with rice) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 巡り | まわり￣ | お巡り | おま＼わり (大辞泉, 三省堂, 新明解) | 🔄 rotation / making the rounds → police officer; cop / walking in a circle (dog trick) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 目玉 | めだま＼ | お目玉 | おめ＼だま (NHK, 大辞泉, 三省堂, 新明解)<br>おめだま￣ (NHK) | 🔄 eyeball / special feature; centerpiece → scolding; telling-off | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 焼き | やき￣ | お焼き | おや＼き | 🔄 roasting; grilling / tempering (in metallurgy) → oyaki; fried round wheat or buckwheat flour cake with various fillings / imagawayaki; thick pancake containing bean jam, served hot | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 八つ | やつ＼ (NHK, 大辞泉, 新明解)<br>や＼つ (三省堂, 新明解) | お八つ | おや＼つ | 🔄 eight / eight years of age → between-meal snack / mid-afternoon (around 3 o'clock) snack; afternoon refreshment | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -2505,7 +2505,7 @@ Entries marked (大辞泉) use the accent that dictionary gives for compounds (�
 | 手 | て＼ | お手 | おて＼ / おて￣ (NHK, 三省堂) | ➕ hand; arm / forepaw; foreleg → hand; arm / handwriting; penmanship / paw!; shake! | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 手元 | てもと＼ (NHK, 大辞泉, 三省堂, 新明解)<br>てもと￣ (大辞泉) | お手元 | おてもと￣ | ➕ at hand; on hand / way of moving one's arms; skill → chopsticks / (something) at hand; (in) one's possession | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 天気 | て＼んき | お天気 | おて＼んき | ➕ weather / fair weather; fine weather → weather / mood; temper | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 鍋 | な＼べ | お鍋 | おな＼べ (NHK, 大辞泉, 三省堂, 新明解)<br>おなべ￣ (NHK) | ➕ pan; pot / stew; hot pot → pan; pot / transgender man (female-to-male); butch lesbian / maidservant; housemaid / night work | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 鍋 | な＼べ | お鍋 | おな＼べ (NHK, 大辞泉, 三省堂, 新明解)<br>おなべ￣ (NHK) | ➕ pan; pot / stew; hot pot → pan; pot / transgender man (female-to-male); butch lesbian | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 熱 | ねつ＼ | お熱 | おね＼つ (NHK, 大辞泉, 三省堂) | ➕ heat / fever; temperature → having a crush on someone | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 花 | はな＼ | お花 | おはな￣ (NHK, 大辞泉, 三省堂) | ➕ flower; blossom / cherry blossom → ikebana; Japanese art of flower arrangement / flower | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 花畑 | はなば＼たけ | お花畑 | おはなば＼たけ | ➕ field of flowers; flower garden → field of flowers; flower garden / field of alpine flowers / fantasy; delusion | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -2594,7 +2594,7 @@ Entries marked (大辞泉) use the accent that dictionary gives for compounds (�
 | 買い上げ | かいあげ￣ | お買い上げ | おかいあげ￣ (NHK, 大辞泉) | buying; purchasing | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 返し | かえし＼ | お返し | おかえし￣ | ➕ reversal; return / return gift; return favour → return gift; return favour / revenge / change (in a cash transaction) | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 帰り | かえり＼ | お帰り | おかえり￣ (NHK, 三省堂, 新明解) | ➕ return; coming back → return / welcome home | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 構い | ⚠ | お構い | おかまい￣ | entertainment; hospitality / banishment (Edo-period punishment) | NHK · 大辞泉 · 三省堂 · 新明解 |
+| 構い | ⚠ | お構い | おかまい￣ | entertainment; hospitality | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 悔やみ | くやみ＼ | お悔やみ | おくやみ￣ (NHK, 三省堂, 新明解) | condolences | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 越し | こし￣ (NHK, 大辞泉, 三省堂, 新明解)<br>こ＼し (新明解) | お越し | おこし￣ (NHK, 大辞泉, 三省堂, 新明解)<br>おこ＼し (NHK, 三省堂, 新明解)<br>お＼こし (新明解) | buttocks; lower back / kimono underskirt | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 好み | こ＼のみ (NHK, 大辞泉, 三省堂, 新明解)<br>このみ＼ (NHK, 新明解) | お好み | おこのみ￣ | (your) choice; preference | NHK · 大辞泉 · 三省堂 · 新明解 |
