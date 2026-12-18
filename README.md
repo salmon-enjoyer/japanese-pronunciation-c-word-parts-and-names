@@ -1615,7 +1615,7 @@ Archived for now: [archive/NAMES-AND-PLACES.md](archive/NAMES-AND-PLACES.md).
 
 ## 20. Accent by Use
 
-**使い分け: 896 words whose accent changes with the way they are used.** 一番 is いちば⁠＼⁠ん for “number one” and いちばん⁠￣ for “the most”.
+**使い分け: 896 words whose accent changes with the way they are used.** 一番 is いち⁠＼⁠ばん for “number one” and いちばん⁠￣ for “the most”.
 
 - A word is here only if a dictionary says **which accent goes with which use**. Words with two accents that mean the same thing are not here.
 - Each column is one dictionary: NHK, 大辞泉, 三省堂 and 新明解. **—** means that dictionary doesn’t split the word. “ / ” = both are fine for that use, the first one first.
