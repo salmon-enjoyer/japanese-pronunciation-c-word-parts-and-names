@@ -246,8 +246,8 @@ Every word of NHK, 大辞泉, 三省堂 and 新明解 that starts with お, ご,
 | 下げ | さげ⁠＼ (NHK, 大辞泉, 三省堂, 新明解) | お下げ | おさ⁠＼⁠げ (NHK, 大辞泉, 三省堂, 新明解) | 🔄 lowering; sinking; bringing down; letting down / depreciation; price fall / punch line (of a rakugo story) → wearing one's hair in braids | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 刺身 | さしみ⁠＼ (NHK, 大辞泉, 三省堂, 新明解) | お刺身 | おさしみ⁠￣ (大辞泉) | sashimi (raw sliced fish, shellfish or crustaceans) (base) | 大辞泉 |
 | 定まり | ⚠ さだまり | 御定まり | おさだまり⁠￣ (NHK, 大辞泉, 三省堂, 新明解) | usual; normal; stereotyped | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 札 | さつ⁠￣ (NHK, 大辞泉, 三省堂, 新明解 2nd)<br>さ⁠＼⁠つ (新明解) | お札 | おさつ⁠￣ (NHK, 大辞泉, 新明解 by use)<br>おさ⁠＼⁠つ (三省堂, 新明解 by use) | banknote; bill; note | NHK · 大辞泉 · 三省堂 · 新明解 |
-| 薩 | ⚠ さつ | お薩 | おさ⁠＼⁠つ (NHK, 大辞泉) | — | NHK · 大辞泉 |
+| 札 | さつ⁠￣ (NHK, 大辞泉, 三省堂, 新明解 2nd)<br>さ⁠＼⁠つ (新明解) | お札 | おさつ⁠￣ (NHK, 大辞泉, 新明解) | banknote; bill; note | NHK · 大辞泉 · 新明解 |
+| 薩 | ⚠ さつ | お薩 | おさ⁠＼⁠つ (NHK, 大辞泉, 三省堂, 新明解) | — | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 里 | さと⁠￣ (NHK, 大辞泉, 三省堂, 新明解) | お里 | おさと⁠￣ (NHK, 大辞泉, 三省堂, 新明解) | one's parents' home / one's origins; one's upbringing; one's past | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 砂糖 | さと⁠＼⁠う (NHK, 大辞泉, 三省堂, 新明解) | お砂糖 | おさとう⁠￣ (大辞泉) | sugar (base) | 大辞泉 |
 | 里帰り | さとが⁠＼⁠えり (NHK, 大辞泉, 三省堂, 新明解)<br>さとがえり⁠＼ (NHK 2nd) | お里帰り | おさとが⁠＼⁠えり (新明解) | returning home to one's parents (orig. of a married person); visiting one's parents (for a prolonged period of stay) / bride's first visit to her parents after getting married / coming back (of an item; after having been on loan, etc. abroad) (base) | 新明解 |
