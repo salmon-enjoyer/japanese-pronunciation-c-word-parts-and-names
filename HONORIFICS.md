@@ -30,7 +30,7 @@ Every word of NHK, 大辞泉, 三省堂 and 新明解 that starts with お, ご,
 <details>
 <summary>872 words with an accent</summary>
 
-| Base | Pitch | Honorific | Pitch | Meaning | Sources |
+| Base | Base accent | Honorific | Honorific accent | Meaning | Sources |
 |---|---|---|---|---|---|
 | 愛想 | あいそ＼ (NHK, 大辞泉, 三省堂, 新明解) | お愛想 | おあいそ￣ (NHK, 大辞泉, 三省堂, 新明解) | compliments; civilities; courtesies; flattery / hospitality; special treatment; entertainment / bill (at a restaurant); check | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 愛想 | あいそ＼う (NHK, 大辞泉, 三省堂, 新明解) | お愛想 | おあいそう￣ (NHK) | compliments; civilities; courtesies; flattery / hospitality; special treatment; entertainment / bill (at a restaurant); check | NHK · 大辞泉 |
@@ -910,7 +910,7 @@ Every word of NHK, 大辞泉, 三省堂 and 新明解 that starts with お, ご,
 <details>
 <summary>347 words with no accent in any of the four dictionaries</summary>
 
-| Base | Pitch | Honorific | Pitch | Meaning | Sources |
+| Base | Base accent | Honorific | Honorific accent | Meaning | Sources |
 |---|---|---|---|---|---|
 | 相 | あ＼い (NHK, 大辞泉, 三省堂, 新明解) | 御相 | ⚠ おあい | sitting between the host and guest of honour at a drinking party (honor); companion | 大辞泉 |
 | 相子 | あいこ＼ (NHK, 大辞泉, 三省堂, 新明解)<br>あいこ￣ (NHK 2nd, 大辞泉 2nd, 新明解 2nd) | お相子 | ⚠ おあいこ | quits; even; square | 大辞泉 |
@@ -1267,7 +1267,7 @@ Every word of NHK, 大辞泉, 三省堂 and 新明解 that starts with お, ご,
 <details>
 <summary>235 words with an accent</summary>
 
-| Base | Pitch | Honorific | Pitch | Meaning | Sources |
+| Base | Base accent | Honorific | Honorific accent | Meaning | Sources |
 |---|---|---|---|---|---|
 | 愛嬌 | あいきょ＼う (NHK, 三省堂, 新明解) | ご愛嬌 | ごあいきょ＼う (大辞泉)<br>ごあいきょう￣ (大辞泉 2nd) | entertainment; amusement; fun | 大辞泉 |
 | 挨拶 | あ＼いさつ (NHK, 大辞泉, 三省堂, 新明解) | ご挨拶 | ごあ＼いさつ (NHK, 三省堂, 新明解) | ➕ greeting; greetings; salutation; salute; polite set phrase used when meeting or parting from someone / speech (congratulatory or appreciative); address / reply; response / courtesy visit (to offer condolences, say congratulations, pay respect, introduce oneself, etc.) / revenge; retaliation / a fine thing to say → greeting / a fine thing to say | NHK · 大辞泉 · 三省堂 · 新明解 |
@@ -1510,7 +1510,7 @@ Every word of NHK, 大辞泉, 三省堂 and 新明解 that starts with お, ご,
 <details>
 <summary>222 words with no accent in any of the four dictionaries</summary>
 
-| Base | Pitch | Honorific | Pitch | Meaning | Sources |
+| Base | Base accent | Honorific | Honorific accent | Meaning | Sources |
 |---|---|---|---|---|---|
 | 倚子 | ⚠ いし | ご倚子 | ⚠ ごいし | traditional square chair with armrests and a torii-shaped back (used by the emperor, etc. during ceremonies) (base) | 大辞泉 |
 | 影 | え＼い (大辞泉) | ご影 | ⚠ ごえい | image (esp. of a deity, buddha, royal, noble, etc.) | 大辞泉 |
@@ -1742,7 +1742,7 @@ Every word of NHK, 大辞泉, 三省堂 and 新明解 that starts with お, ご,
 <details>
 <summary>51 words with an accent</summary>
 
-| Base | Pitch | Honorific | Pitch | Meaning | Sources |
+| Base | Base accent | Honorific | Honorific accent | Meaning | Sources |
 |---|---|---|---|---|---|
 | 明かし | あかし￣ (NHK, 大辞泉, 三省堂, 新明解) | 御明かし | みあかし￣ (NHK, 大辞泉 2nd, 三省堂, 新明解)<br>みあ＼かし (NHK 2nd, 大辞泉) | lighted lamp (or candle, etc.) provided as a religious offering | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 軍 | いくさ￣ (NHK, 大辞泉, 三省堂, 新明解)<br>いくさ＼ (NHK 2nd, 新明解 2nd) | 御軍 | みい＼くさ (NHK) | war; battle; campaign; fight (base) | NHK · 大辞泉 |
@@ -1801,7 +1801,7 @@ Every word of NHK, 大辞泉, 三省堂 and 新明解 that starts with お, ご,
 <details>
 <summary>155 words with no accent in any of the four dictionaries</summary>
 
-| Base | Pitch | Honorific | Pitch | Meaning | Sources |
+| Base | Base accent | Honorific | Honorific accent | Meaning | Sources |
 |---|---|---|---|---|---|
 | 饗 | ⚠ あえ | 御饗 | ⚠ みあえ | — | 大辞泉 |
 | 証文 | ⚠ あかしぶみ | 御証文 | ⚠ みあかしぶみ | — | 大辞泉 |
@@ -1966,7 +1966,7 @@ Every word of NHK, 大辞泉, 三省堂 and 新明解 that starts with お, ご,
 <details>
 <summary>27 words with an accent</summary>
 
-| Base | Pitch | Honorific | Pitch | Meaning | Sources |
+| Base | Base accent | Honorific | Honorific accent | Meaning | Sources |
 |---|---|---|---|---|---|
 | 意 | い＼ (NHK, 大辞泉, 三省堂, 新明解) | 御意 | ぎょい￣ (NHK, 三省堂, 新明解 2nd)<br>ぎょ＼い (NHK 2nd, 大辞泉, 新明解) | your will; your pleasure; your wish / certainly; as you say; you are quite right | NHK · 大辞泉 · 三省堂 · 新明解 |
 | 衣 | い＼ (NHK, 大辞泉, 三省堂) | 御衣 | ぎょ＼い (NHK, 大辞泉, 新明解) | imperial garments | NHK · 大辞泉 · 新明解 |
@@ -2001,7 +2001,7 @@ Every word of NHK, 大辞泉, 三省堂 and 新明解 that starts with お, ご,
 <details>
 <summary>19 words with no accent in any of the four dictionaries</summary>
 
-| Base | Pitch | Honorific | Pitch | Meaning | Sources |
+| Base | Base accent | Honorific | Honorific accent | Meaning | Sources |
 |---|---|---|---|---|---|
 | — | — | 御衣黄 | ⚠ ぎょいこう | — | 大辞泉 |
 | 意を得る | ⚠ いをえる | 御意を得る | ⚠ ぎょいをえる | to get (e.g. the gist of something); to understand / to turn out as one thought (base) | 大辞泉 · 三省堂 |
@@ -2030,7 +2030,7 @@ Every word of NHK, 大辞泉, 三省堂 and 新明解 that starts with お, ご,
 <details>
 <summary>18 words with an accent</summary>
 
-| Base | Pitch | Honorific | Pitch | Meaning | Sources |
+| Base | Base accent | Honorific | Honorific accent | Meaning | Sources |
 |---|---|---|---|---|---|
 | 内 | うち￣ (NHK, 大辞泉, 三省堂, 新明解 by use)<br>うち＼ (大辞泉 2nd)<br>う＼ち (大辞泉 3rd, 新明解 by use) | 御内 | お＼んうち (大辞泉, 三省堂, 新明解) | inside; within / while (e.g. one is young); during; within (e.g. a day); in the course of / among; amongst; (out) of; between / in (secret, chaos, poverty, etc.); amidst; with (e.g. success) / within oneself; one's feelings; inner thoughts / we; our company; our organization / one's home; one's family / my spouse; my husband; my wife / signed on behalf of (husband's name) by his wife / I; me (base) | 大辞泉 · 三省堂 · 新明解 |
 | 方 | かた＼ (NHK, 大辞泉, 三省堂, 新明解) | 御方 | お＼んかた (NHK, 大辞泉, 新明解) | lady; gentleman; person | NHK · 大辞泉 · 新明解 |
@@ -2056,7 +2056,7 @@ Every word of NHK, 大辞泉, 三省堂 and 新明解 that starts with お, ご,
 <details>
 <summary>17 words with no accent in any of the four dictionaries</summary>
 
-| Base | Pitch | Honorific | Pitch | Meaning | Sources |
+| Base | Base accent | Honorific | Honorific accent | Meaning | Sources |
 |---|---|---|---|---|---|
 | 方 | かた＼ (NHK, 大辞泉, 三省堂, 新明解) | 御方 | ⚠ おおんかた | direction; way / person; lady; gentleman / method of; manner of; way of / care of ... / person in charge of ... / side (e.g. "on my mother's side") (base) | 大辞泉 |
 | — | — | 御衣 | ⚠ おおんぞ | — | 大辞泉 |
