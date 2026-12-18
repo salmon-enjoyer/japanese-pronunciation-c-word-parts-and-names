@@ -19,7 +19,7 @@
 
 **Sources:** every section says where its information comes from. The full list is in [Credits](#credits). Nothing is guessed: if no source has it, it says —. The topics come from the sources. The order of the sections is a recommendation.
 
-**Last updated:** December 17th, 2026
+**Last updated:** December 18th, 2026
 
 > [!TIP]
 > For counters and suffixes, read the general patterns first: [12.5 General Patterns](#125-general-patterns) and [14.6 General Patterns](#146-general-patterns).
@@ -52,9 +52,9 @@
 | Source | Used for |
 |---|---|
 | [NHK日本語発音アクセント新辞典](https://www.amazon.co.jp/dp/4140113456) (2016) | Accents, suffix tables, and the tables of every particle, verb and adjective form (appendix, pp. 1–119) |
-| 大辞泉 第二版 · 大辞林 第四版 · 三省堂国語辞典 第八版 · 新明解国語辞典 第八版 | Accent by use (20, part B 🔒), honorifics ([15](#15-honorifics)) and looking up words. The English in the 大辞林 and 三省堂 bilingual editions is AI-translated. |
+| 大辞泉 第二版 · 大辞林 第四版 · 三省堂国語辞典 第八版 · 新明解国語辞典 第八版 | Accent by use ([20](#20-accent-by-use)), honorifics ([15](#15-honorifics)) and looking up words. The English in the 大辞林 and 三省堂 bilingual editions is AI-translated. |
 | [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) — EDRDG | English meanings |
-| [Namegen](https://namegen.jp/) | Names |
+| [Namegen](https://namegen.jp/) | Names (section 16, archived for now) |
 | [Jiten](https://jiten.moe) word frequency lists (Global and 日常) | Picking common words for examples |
 
 ---
@@ -66,22 +66,21 @@
 | Section | Covers | Status |
 |---|---|---|
 | [12. Counters](#12-counters) | How the pitch falls when you count things | ✅ 780 entries |
-| [13. Prefixes](#13-prefixes) | What a word beginning does to the pitch | ✅ Filled in |
-| [14. Suffixes](#14-suffixes) | What a word ending does to the pitch | ✅ 1292 entries |
+| [13. Prefixes](#13-prefixes) | What a word beginning does to the pitch | 📦 Archived for now ([archive/PREFIXES.md](archive/PREFIXES.md)) |
+| [14. Suffixes](#14-suffixes) | What a word ending does to the pitch | ✅ 2,527 entries |
 | [15. Honorifics](#15-honorifics) | What お, ご, み, おん and ぎょ do to the pitch | ✅ 1,963 words |
-| [16. Names and Places](#16-names-and-places) | Accent of people, places and companies | ✅ Filled in |
+| [16. Names and Places](#16-names-and-places) | Accent of people, places and companies | 📦 Archived for now ([archive/NAMES-AND-PLACES.md](archive/NAMES-AND-PLACES.md)) |
+| [20. Accent by Use](#20-accent-by-use) | Words whose accent depends on how you use them (使い分け) | ✅ 896 words |
 
 **Jump inside the sections**
 
 **[12. Counters](#12-counters):** [12.1 Animals](#121-animals) (6) · [12.2 Everything Else](#122-everything-else) (509) · [12.3 ～つ](#123-つ) (10) · [12.4 ～人](#124-人) (20) · [12.5 General Patterns](#125-general-patterns) (6) · [12.6 Numbers and Measurement](#126-numbers-and-measurement) (92) · [12.7 ～十](#127-十) (31) · [12.8 ～百](#128-百) (9) · [12.9 Time and Date](#129-time-and-date) (15) · [12.10 ～年](#1210-年) (20) · [12.11 ～日](#1211-日) (35) · [12.12 ～月](#1212-月) (13) · [12.13 More counter rules](#1213-more-counter-rules)
 
-**[13. Prefixes](#13-prefixes):** [13.1 General patterns](#131-general-patterns) · [13.2 今〜](#132-今) · [13.3 先〜 and 前〜](#133-先-and-前) · [13.4 毎〜](#134-毎) · [13.5 来〜](#135-来) · [13.6 One-kanji prefixes](#136-one-kanji-prefixes) (442) · [13.7 Prefixes of two or more kanji, or kanji and kana](#137-prefixes-of-two-or-more-kanji-or-kanji-and-kana) (326) · [13.8 Katakana prefixes](#138-katakana-prefixes) (391) · [13.9 Prefixes written in kana](#139-prefixes-written-in-kana) (50)
-
 **[14. Suffixes](#14-suffixes):** [14.1 Buildings](#141-buildings) (8) · [14.2 Compound Endings](#142-compound-endings) (783) · [14.3 Conjugation](#143-conjugation) (5) · [14.4 Everything Else](#144-everything-else) (1633) · [14.5 Food](#145-food) (2) · [14.6 General Patterns](#146-general-patterns) (2) · [14.7 Geography](#147-geography) (18) · [14.8 Language](#148-language) (6) · [14.9 Medical and The Body](#149-medical-and-the-body) (5) · [14.10 Naming](#1410-naming) (10) · [14.11 Numbers and Maths](#1411-numbers-and-maths) (6) · [14.12 People](#1412-people) (14) · [14.13 Power and War](#1413-power-and-war) (12) · [14.14 School](#1414-school) (5) · [14.15 Spatial](#1415-spatial) (8) · [14.16 Time and Date](#1416-time-and-date) (10) · [14.17 More topics to add](#1417-more-topics-to-add)
 
 **[15. Honorifics](#15-honorifics):** [Which prefix goes where](#which-prefix-goes-where) · [Words that change meaning](#words-that-change-meaning) · [15.1 ◯ ⇨ 平板](#151---平板) (25) · [15.2 ◯◯〜◯ ⇨ お＼◯◯〜◯](#152---お) (11) · [15.3 Adjectives](#153-adjectives) (14) · [15.4 Verbs](#154-verbs) (40) · [15.5 Other](#155-other) (1) · [15.6 What お does to the accent](#156-what-お-does-to-the-accent) · [15.7 How often each pattern happens](#157-how-often-each-pattern-happens) · [15.8 Full list](#158-full-list)
 
-**[16. Names and Places](#16-names-and-places):** [16.1 Place names](#161-place-names) · [16.2 Family names](#162-family-names) · [16.3 Given names](#163-given-names) · [16.4 Full names](#164-full-names) · [16.5 Titles, companies and short names](#165-titles-companies-and-short-names)
+**[20. Accent by Use](#20-accent-by-use):** [20.1 Noun or adverb](#201-noun-or-adverb) · [20.2 Different meanings of one word](#202-different-meanings-of-one-word) · [20.3 Sound words](#203-sound-words) · [20.4 Alone, after another word, or as an ending](#204-alone-after-another-word-or-as-an-ending) · [20.5 Other differences in use](#205-other-differences-in-use) · [20.6 Before だ, の, な, に or と](#206-before-だ-の-な-に-or-と) · [20.7 Counters](#207-counters)
 
 **When dictionaries disagree,** every accent is listed with the dictionary that gives it, for example おさむい￣ (NHK, 三省堂, 新明解) / おさむ＼い (NHK, 新明解).
 
@@ -1080,137 +1079,7 @@ Seven of the twelve drop at the end (がつ⁠＼⁠). 3, 5 and 9 drop right bef
 
 ## 13. Prefixes
 
-What a word beginning does to the pitch. 13.1 to 13.5 show patterns with example words; 13.6 to 13.9 list 1209 prefixes. The three long lists are in their own files: [PREFIXES-ONE-KANJI.md](PREFIXES-ONE-KANJI.md), [PREFIXES-KANJI-WORDS.md](PREFIXES-KANJI-WORDS.md) and [PREFIXES-KATAKANA.md](PREFIXES-KATAKANA.md).
-
-**How to read the tables:**
-
-| Sign | Meaning |
-|---|---|
-| ＼ | The pitch drops right after the kana before it. |
-| ￣ | Flat: no drop. |
-| ～ | The word that follows the prefix. |
-| (三省堂) | 三省堂国語辞典 prints this accent for the prefix itself ([造2], [接頭], or an accent followed by “–”). |
-| (大辞泉) | 大辞泉 prints this accent for an entry that is only a prefix (〘接頭〙). |
-| (新明解) | 新明解国語辞典 prints this accent for an entry, or a numbered part of one, marked （接頭）. |
-| 2nd, 3rd | That dictionary lists this accent second or third. |
-| as an adverb | The dictionary gives this accent for the word used as an adverb. |
-| ⚠ + reading | No dictionary prints an accent for the prefix itself. The words in the last column show how real words with it are said. |
-| * … (assumed from trend, verify) | Worked out from the printed words in the last column: at least 10 of them, and at least 8 in 10 of every length, follow it. Check it before relying on it. |
-| — | No source has this. |
-| Listed as a prefix by | The sources that call the word a prefix. |
-
-Example words are the words the dictionaries print under the prefix meaning, each with the accent every dictionary gives it. Meanings are copied from JMdict; when JMdict has no prefix meaning for the word, all its current meanings are shown.
-
-### 13.1 General patterns
-
-| Prefix | Usual accent | Examples |
-|---|---|---|
-| 素, 不 in 3-mora words | Drop after the first mora | 素足 す⁠＼⁠あし (NHK, 大辞泉, 三省堂, 新明解) / すあし⁠￣ (新明解 2nd)<br>素顔 す⁠＼⁠がお (NHK, 大辞泉, 三省堂, 新明解)<br>素肌 す⁠＼⁠はだ (NHK, 大辞泉, 三省堂, 新明解)<br>不慣れ ふ⁠＼⁠なれ (NHK, 大辞泉, 三省堂, 新明解) |
-| 真 in 3-mora words | Mostly flat | 真昼 まひる⁠￣ (NHK, 大辞泉, 三省堂, 新明解)<br>真冬 まふゆ⁠￣ (NHK, 大辞泉, 三省堂, 新明解)<br>真夏 まなつ⁠￣ (NHK, 大辞泉, 三省堂, 新明解) |
-| 真 in longer words | Drop after the second mora | 真心 まご⁠＼⁠ころ (NHK, 大辞泉, 三省堂, 新明解)<br>真四角 ましか⁠＼⁠く (NHK, 三省堂, 新明解) / まし⁠＼⁠かく (NHK 2nd, 大辞泉, 新明解 2nd) |
-| 小, 生, 大 that add a feeling | Older: drop after the first mora. Younger speakers use the compound rule. | 大嫌い だ⁠＼⁠いきらい (NHK, 大辞泉, 三省堂, 新明解)<br>大好き だ⁠＼⁠いすき (NHK, 大辞泉, 三省堂, 新明解) |
-| 準, 純, 超, 反, 非 | Drop after the first mora, or said as a separate word. Some join. | 非常識 ひじょ⁠＼⁠うしき (NHK, 大辞泉, 三省堂, 新明解)<br>非合法 ひご⁠＼⁠うほう (NHK, 大辞泉, 三省堂, 新明解) |
-
-The accent depends on both the prefix and the word after it. (新明解 rule 90)
-
-<sub>Source: 新明解 rules 90 (p. 102), 91 (pp. 102–103). Each example’s accents: the dictionaries named after it.</sub>
-
-### 13.2 今〜
-
-| Drop after the first mora | Flat | Other |
-|---|---|---|
-| 今回 こ⁠＼⁠んかい (NHK, 大辞泉, 三省堂, 新明解)<br>今季 こ⁠＼⁠んき (NHK, 大辞泉, 三省堂, 新明解)<br>今期 こ⁠＼⁠んき (NHK, 大辞泉, 三省堂, 新明解)<br>今次 こ⁠＼⁠んじ (NHK, 大辞泉, 三省堂, 新明解)<br>今度 こ⁠＼⁠んど (NHK, 大辞泉, 三省堂, 新明解)<br>今日 こ⁠＼⁠んにち (NHK, 大辞泉, 三省堂, 新明解)<br>今年 こ⁠＼⁠んねん (NHK, 大辞泉, 三省堂, 新明解)<br>今晩 こ⁠＼⁠んばん (NHK, 大辞泉, 三省堂, 新明解)<br>今夜 こ⁠＼⁠んや (NHK, 大辞泉, 三省堂, 新明解)<br>今朝 け⁠＼⁠さ (NHK, 大辞泉, 三省堂, 新明解) | 今週 こんしゅう⁠￣ (NHK, 大辞泉, 三省堂, 新明解)<br>今月 こんげつ⁠￣ (NHK, 大辞泉, 三省堂, 新明解)<br>今春 こんしゅん⁠￣ (NHK, 大辞泉, 三省堂)<br>今後 こんご⁠￣ (NHK, 大辞泉, 三省堂, 新明解) | 今世紀 こんせ⁠＼⁠いき (NHK, 三省堂) |
-
-### 13.3 先〜 and 前〜
-
-| Drop after the first mora | Flat |
-|---|---|
-| 前回 ぜ⁠＼⁠んかい (NHK, 大辞泉, 三省堂, 新明解)<br>先月 せ⁠＼⁠んげつ (NHK, 大辞泉, 三省堂, 新明解) / せんげつ⁠￣ (大辞泉 2nd) | 先週 せんしゅう⁠￣ (NHK, 大辞泉, 三省堂, 新明解)<br>先日 せんじつ⁠￣ (NHK, 大辞泉, 三省堂, 新明解) |
-
-### 13.4 毎〜
-
-| Drop after the first mora | Flat | Other |
-|---|---|---|
-| 毎朝 ま⁠＼⁠いあさ (NHK, 大辞泉, 三省堂) / まいあさ⁠￣ (NHK 2nd, 大辞泉 2nd)<br>毎晩 ま⁠＼⁠いばん (NHK, 大辞泉, 三省堂) / まいばん⁠￣ (NHK 2nd, 大辞泉 2nd)<br>毎日 ま⁠＼⁠いにち (NHK, 大辞泉, 三省堂, 新明解) / まいにち⁠￣ (NHK as an adverb, 大辞泉 2nd, 新明解 2nd) | 毎時 まいじ⁠￣ (NHK, 大辞泉, 三省堂, 新明解) / ま⁠＼⁠いじ (新明解 2nd)<br>毎度 まいど⁠￣ (NHK, 大辞泉, 三省堂, 新明解)<br>毎回 まいかい⁠￣ (NHK, 大辞泉, 三省堂)<br>毎期 まいき⁠￣ (NHK, 三省堂) / ま⁠＼⁠いき (NHK 2nd, 大辞泉)<br>毎秒 まいびょう⁠￣ (NHK, 大辞泉, 三省堂)<br>毎分 まいふん⁠￣ (NHK, 大辞泉, 三省堂)<br>毎夕 まいゆう⁠￣ (NHK, 大辞泉, 三省堂)<br>毎夜 まいよ⁠￣ (NHK, 大辞泉 2nd, 三省堂) / ま⁠＼⁠いよ (NHK 2nd, 大辞泉)<br>毎週 まいしゅう⁠￣ (NHK, 大辞泉, 三省堂)<br>毎月 まいつき⁠￣ (NHK, 大辞泉, 三省堂)<br>毎月 まいげつ⁠￣ (NHK, 大辞泉, 三省堂)<br>毎年 まいとし⁠￣ (NHK, 大辞泉, 三省堂)<br>毎年 まいねん⁠￣ (NHK, 大辞泉, 三省堂) | 毎時間 まいじ⁠＼⁠かん (NHK) / まいじかん⁠￣ (NHK 2nd) |
-
-### 13.5 来〜
-
-| Drop after the first mora | Flat | Other |
-|---|---|---|
-| 来月 ら⁠＼⁠いげつ (NHK, 大辞泉, 三省堂, 新明解) / らいげつ⁠￣ (大辞泉 2nd)<br>来季 ら⁠＼⁠いき (NHK, 三省堂)<br>来期 ら⁠＼⁠いき (NHK, 三省堂) | 来週 らいしゅう⁠￣ (NHK, 大辞泉, 三省堂, 新明解)<br>来春 らいしゅん⁠￣ (NHK, 大辞泉, 三省堂, 新明解)<br>来春 らいはる⁠￣ (NHK, 大辞泉, 三省堂, 新明解) / らいは⁠＼⁠る (NHK 2nd)<br>来年 らいねん⁠￣ (NHK, 大辞泉, 三省堂, 新明解) | 来学年 らいがく⁠＼⁠ねん (NHK) / らいが⁠＼⁠くねん (NHK 2nd)<br>来学期 らいが⁠＼⁠っき (NHK) |
-
-<sub>Source: kezi, “Prefixes” (13.2 to 13.5): which words go in which column. Each word’s accents: the dictionaries named after it.</sub>
-
-### 13.6 One-kanji prefixes
-
-442 prefixes: see [PREFIXES-ONE-KANJI.md](PREFIXES-ONE-KANJI.md).
-
-### 13.7 Prefixes of two or more kanji, or kanji and kana
-
-326 prefixes: see [PREFIXES-KANJI-WORDS.md](PREFIXES-KANJI-WORDS.md).
-
-### 13.8 Katakana prefixes
-
-391 prefixes: see [PREFIXES-KATAKANA.md](PREFIXES-KATAKANA.md).
-
-### 13.9 Prefixes written in kana
-
-50 prefixes, in あいうえお order.
-
-| Word | Accent | Meaning | Examples and notes |
-|---|---|---|---|
-| あた～ | ⚠ あた | — | あた塩っからい あたじおっから⁠＼⁠い (新明解)<br>Listed as a prefix by: 新明解 |
-| あらら～ | ⚠ あらら | — | Listed as a prefix by: 大辞泉 |
-| い～ | ⚠ い | — | Listed as a prefix by: 大辞泉 |
-| いけ～ | ⚠ いけ | prefix used to strengthen a derogatory adjective | いけしゃあしゃあ い⁠＼⁠けしゃあしゃあ (大辞泉)<br>いけずうずうしい いけずうずうし⁠＼⁠い (大辞泉)<br>いけ好かない いけすかない⁠￣ (NHK, 大辞泉, 三省堂) / いけすか⁠＼⁠ない (NHK 2nd)<br>Listed as a prefix by: JMdict, 大辞泉, 三省堂, 新明解 |
-| いささ～ | ⚠ いささ | — | Listed as a prefix by: 大辞泉, 新明解 |
-| いち～ | ⚠ いち | very; excellent | Listed as a prefix by: 大辞泉 |
-| いろ～ | ⚠ いろ | — | Listed as a prefix by: 大辞泉 |
-| うそ～ | ⚠ うそ | — | うそ寒い うそさむ⁠＼⁠い (NHK, 大辞泉, 三省堂, 新明解) / うそさむい⁠￣ (NHK 2nd, 新明解 2nd)<br>Listed as a prefix by: 大辞泉, 新明解 |
-| うっ～ | ⚠ うっ | — | Listed as a prefix by: 大辞泉 |
-| うん～ | ⚠ うん | some | Listed as a prefix by: 三省堂 |
-| え～ | ⚠ え | — | Listed as a prefix by: 大辞泉 |
-| かッ～ | ⚠ かっ | very | Listed as a prefix by: JMdict |
-| から～ | ⚠ から | — | Listed as a prefix by: 大辞泉 |
-| くそー～ | ⚠ くっそ | very; extremely; really | Listed as a prefix by: JMdict |
-| ぐい～ | ⚠ ぐい | — | Listed as a prefix by: 大辞泉 |
-| こっ～ | ⚠ こっ | — | Listed as a prefix by: 大辞泉 |
-| ごっこ～ | ⚠ ごっこ | playing at (something); game of make-believe; something done together | ごっこ遊び ごっこあ⁠＼⁠そび (三省堂)<br>Listed as a prefix by: 新明解 |
-| しち～ | ⚠ しち | — | Listed as a prefix by: 大辞泉 |
-| しゃ～ | ⚠ しゃ | — | Listed as a prefix by: 大辞泉 |
-| しゃっ～ | ⚠ しゃっ | — | Listed as a prefix by: 大辞泉 |
-| しょっ～ | ⚠ しょっ | — | Listed as a prefix by: 大辞泉 |
-| ず～ | ⚠ ず | — | ず抜ける ずぬけ⁠＼⁠る (NHK, 新明解 2nd) / ずぬける⁠￣ (新明解)<br>ず太い ずぶと⁠＼⁠い (新明解)<br>Listed as a prefix by: 新明解 |
-| ずい～ | ⚠ ずい | — | Listed as a prefix by: 大辞泉 |
-| ずぶ～ | ⚠ ずぶ | — | Listed as a prefix by: 大辞泉 |
-| そんじょう～ | ⚠ そんじょう | — | Listed as a prefix by: 大辞泉 |
-| たな～ | ⚠ たな | — | Listed as a prefix by: 大辞泉 |
-| ちょい～ | ⚠ ちょい | — | Listed as a prefix by: 三省堂 |
-| つい～ | ⚠ つい | just (now) / quite (near) / unintentionally; subconsciously; by mistake; against one's better judgement (judgment) | ついくぐる ついくぐ⁠＼⁠る (新明解)<br>Listed as a prefix by: 大辞泉, 新明解 |
-| つん～ | ⚠ つん | — | つんのめる つんのめ⁠＼⁠る (NHK, 大辞泉, 三省堂, 新明解)<br>Listed as a prefix by: 三省堂 |
-| である～ | ⚠ である | — | Listed as a prefix by: 三省堂 |
-| でも～ | ⚠ でも | pseudo-; quack; in-name-only / for lack of anything better to do | Listed as a prefix by: JMdict, 大辞泉, 新明解 |
-| でもしか～ | ⚠ でもしか | for lack of anything better to do | Listed as a prefix by: JMdict, 大辞泉 |
-| とち～ | ⚠ とち | — | Listed as a prefix by: 大辞泉 |
-| との～ | ⚠ との | — | Listed as a prefix by: 大辞泉 |
-| どう～ | ⚠ どう | — | Listed as a prefix by: 大辞泉 |
-| どか～ | ⚠ どか | — | どか食い どかぐい⁠￣ (新明解)<br>どか減り どかべり⁠￣ (新明解)<br>どか雪 どかゆき⁠￣ (NHK, 新明解) / どか⁠＼⁠ゆき (NHK 2nd, 大辞泉, 新明解 2nd)<br>Listed as a prefix by: 大辞泉, 新明解 |
-| どら～ | ⚠ どら | loafing; indolent; lazy; debauched; profligate | Listed as a prefix by: JMdict |
-| なんちゃって～ | ⚠ なんちゃって | — | Listed as a prefix by: 三省堂 |
-| はま～ | ⚠ はま | — | Listed as a prefix by: 新明解 |
-| パパさん～ | ⚠ ぱぱさん | dad | Listed as a prefix by: JMdict |
-| ひ～ | ⚠ ひ | — | Listed as a prefix by: 大辞泉 |
-| ひち～ | ⚠ ひち | — | Listed as a prefix by: 大辞泉 |
-| ひど～ | ⚠ ひど | — | Listed as a prefix by: 大辞泉 |
-| ひん～ | ⚠ ひん | — | ひんめくる ひんめく⁠＼⁠る (新明解)<br>ひん曲げる ひんまげ⁠＼⁠る (大辞泉, 三省堂, 新明解)<br>Listed as a prefix by: 三省堂, 新明解 |
-| ふーん～ | ⚠ ふん | roughly; harshly; violently | Listed as a prefix by: JMdict, 大辞泉 |
-| ぶん～ | ⚠ ぶん | — | Listed as a prefix by: 大辞泉, 三省堂 |
-| ほろ～ | ⚠ ほろ | — | ほろ苦い ほろにが⁠＼⁠い (NHK, 大辞泉) / ほろにがい⁠￣ (大辞泉 2nd)<br>ほろ酔い ほろよい⁠￣ (NHK, 大辞泉)<br>Listed as a prefix by: 大辞泉, 新明解 |
-| ママさん～ | ⚠ ままさん | mother; housewife | Listed as a prefix by: JMdict |
-| 〇〇～ | ⚠ まるまる | certain; unnamed; undisclosed; unidentified | Listed as a prefix by: JMdict |
-| もて～ | ⚠ もて | emphatic prefix / being popular (esp. with the opposite sex); being well-liked | Listed as a prefix by: JMdict |
-
-For お and ご, see [15. Honorifics](#15-honorifics).
+Archived for now: [archive/PREFIXES.md](archive/PREFIXES.md) (patterns and 1,209 prefixes). For お and ご, see [15. Honorifics](#15-honorifics).
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -1738,83 +1607,362 @@ All 1,963 words, in kana order: [Honorifics: the full list](HONORIFICS.md). Word
 
 ## 16. Names and Places
 
-Accent of people, places and companies. People from a place may say its name differently from the standard accent.
+Archived for now: [archive/NAMES-AND-PLACES.md](archive/NAMES-AND-PLACES.md).
 
-### 16.1 Place names
+<p align="right"><a href="#top">⬆ Back to top</a></p>
 
-| Type | Usual accent | Examples |
-|---|---|---|
-| 1–2 moras | Mostly a drop after the first mora | 伊勢 い＼せ<br>佐賀 さ＼が<br>奈良 な＼ら<br>滋賀 し＼が<br>呉 く＼れ |
-| | Some are flat | 江戸 えど￣<br>水戸 みと￣<br>岐阜 ぎふ￣ |
-| 3 moras | Flat, or a drop after the first mora | 渋谷 しぶや￣<br>上野 うえの￣<br>銀座 ぎんざ￣<br>神戸 こ＼うべ<br>目黒 め＼ぐろ<br>巣鴨 す＼がも |
-| 3-mora prefectures | Mostly a drop after the first mora | 愛知 あ＼いち<br>秋田 あ＼きた<br>岩手 い＼わて<br>京都 きょ＼うと<br>群馬 ぐ＼んま<br>富山 と＼やま |
-| 4 moras | Often a drop after the second mora | 青森 あお＼もり<br>岡山 おか＼やま<br>神奈川 かな＼がわ<br>山梨 やま＼なし<br>静岡 しず＼おか<br>福岡 ふく＼おか |
-| | Or flat | 東京 とうきょう￣<br>大阪 おおさか￣<br>横浜 よこはま￣<br>札幌 さっぽろ￣<br>新宿 しんじゅく￣ |
-| Foreign, in katakana | Like loanwords. See 6.4 in part B (🔒 private for now). | — |
+---
 
-**With an ending**
+## 20. Accent by Use
 
-| Ending | Accent |
-|---|---|
-| 〜県, 〜市, 〜州, 〜部, 〜山 (さん) | Drop right before it: 〜＼けん, 〜＼し, 〜＼しゅう, 〜＼ぶ, 〜＼さん |
+**使い分け: 896 words whose accent changes with the way they are used.** 一番 is いちば⁠＼⁠ん for “number one” and いちばん⁠￣ for “the most”.
 
-More endings are in [14.7 Geography](#147-geography).
+- A word is here only if a dictionary says **which accent goes with which use**. Words with two accents that mean the same thing are not here.
+- Each column is one dictionary: NHK, 大辞泉, 三省堂 and 新明解. **—** means that dictionary doesn’t split the word. “ / ” = both are fine for that use, the first one first.
+- 「 」 is a short example printed in the dictionary; 〜 stands for the word.
+- **Meaning** is JMdict’s English. When the dictionaries make clear which meaning goes with which accent, the meaning stands next to that accent. “Other:” = meanings not tied to one accent. A row with no accent in this column gives the meanings of the whole word. **Note** gives style labels and the dictionary they come from.
+- Verbs are not in this list. The most common words are here, most common first. The rarer ones are in the [second file](ACCENT-BY-USE.md).
 
-<sub>Source: 新明解 rules 20–21 (pp. 30–33) · kezi, “Regions, Cities & Places”. Accents: NHK and kezi.</sub>
+### 20.1 Noun or adverb
 
-### 16.2 Family names
+One accent as a noun, another as an adverb. 186 words in all: the 66 most common are here, the other 120 are in the [second file](ACCENT-BY-USE.md#noun-or-adverb).
 
-The last kanji and the length decide. These are tendencies.
+| Word | Reading | Meaning | NHK | 大辞泉 | 三省堂 | 新明解 | Note |
+|---|---|---|---|---|---|---|---|
+| もう | もう | **も⁠＼⁠う / もう⁠￣** already; yet; by now; now; (not) any more; (not) any longer<br>**もう⁠￣** further; more; again; another; the other<br>Other: soon; shortly; before long; presently / jeez; geez; gee; boy; come on; damn; seriously / truly; really; extremely | も⁠＼⁠う / もう⁠￣ 「〜だめだ」<br>もう⁠￣ 「〜一度」 | — | も⁠＼⁠う adverb · そのことが実現したようす 「宿題は〜終わった」<br>もう⁠￣ adverb · その数量をつけ加えることをあらわす 「〜二、三日かかる」 | も⁠＼⁠う adverb · 現時点ですでにその状態になっている様子 「会場は〜いっぱいだ」<br>もう⁠￣ adverb · 現在の状態にさらに同種のものを加える様子 「水を〜一杯ください」 | — |
+| ああ | ああ | like that; so | ああ⁠￣ 「〜言う」<br>あ⁠＼⁠あ interjection | — | ああ⁠￣ adverb · あのよう<br>あ⁠＼⁠あ before は / も 「〜も高いとは」 | ああ⁠￣ adverb · 話し手・聞き手から離れて存在し、両者が共に認め得る事象や状態を指し示す様子 「なるほど〜やって砂金を採るのか」<br>あ⁠＼⁠あ before だ | — |
+| こう・斯う | こう | in this way; like this; so; thus / this (much); so / uh; er; mm; well | こ⁠＼⁠う 「〜だ」<br>こう⁠￣ 「〜する」 | — | こう⁠￣ adverb · このよう<br>こ⁠＼⁠う before は / も 「〜も雨が続くとは」 | こう⁠￣ / こ⁠＼⁠う adverb · 話し手に近いと意識される所で観察される事象や状態を、話し手自身の主体的な立場から指し示す様子を表わす 「〜見れば、人の顔に思えるだろ」<br>こ⁠＼⁠う before だ, は, と, で, も<br>こう⁠￣ directly before a verb or adjective 「〜する、〜いう」 | こ⁠＼⁠う spoken (三省堂) |
+| 多分 | たぶん | **た⁠＼⁠ぶん** probably; likely; perhaps; maybe<br>**たぶん⁠￣** a lot of; much; many; considerable; large (amount); generous | たぶん⁠￣ 「ご祝儀を〜に頂く」<br>た⁠＼⁠ぶん 「〜行けると思う」 | たぶん⁠￣ noun, with だ/な · 数量・金額の多いこと 「〜な寄付にあずかる」<br>た⁠＼⁠ぶん adverb · ある事柄についての推量を表す 「〜雨だろう」 | た⁠＼⁠ぶん adverb · 断定するには少し自信のないときに使うことば 「〜あすには治るだろう」<br>たぶん⁠￣ noun · たくさん 「〜のご祝儀」 | たぶん⁠￣ 他と比べて、そのものの占める数量が大であると認められること 「〜の寄付をいただきまして恐縮です」<br>た⁠＼⁠ぶん adverb · そうなる可能性が十分にあると予測する様子 「明日は〜晴れるだろう」 | たぶん⁠￣ literary, one meaning (三省堂) |
+| みんな・皆・皆んな・皆な | みんな | everyone; everybody; all / everything; all | みんな⁠＼ / みんな⁠￣<br>みんな⁠＼ noun 「〜が集まる」<br>みんな⁠￣ adverb 「家族が〜集まる」 | — | みんな⁠＼ noun, pronoun<br>みんな⁠￣ adverb | みんな⁠￣ adverb 「〜私が悪いのです」<br>みんな⁠＼ pronoun 「〜のおかげで予定通りに事が進んだ」 | 大辞林 also: flat as an adverb |
+| 一番 | いちばん | **いち⁠＼⁠ばん** number one; first; first place<br>**いちばん⁠￣** best; most<br>Other: game; round; bout / as a test; as an experiment; by way of experiment; by way of trial; tentatively / song (e.g. in noh); piece | いち⁠＼⁠ばん 「〜の札」<br>いちばん⁠￣ 「〜大きい」 | いち⁠＼⁠ばん 最も優れているもの 「〜の成績」<br>いちばん⁠￣ この上なく 「君が〜上手だ」 | いち⁠＼⁠ばん noun · 第一 「会員番号〜」<br>いちばん⁠￣ adverb · この上なく 「県内で〜大きい病院」 | いち⁠＼⁠ばん 何らかの順序に従って番号を付けた時に、「一」に当たること 「〜の下足札」<br>いちばん⁠￣ 序列・等級などで第一に位置づけられる様子 「一年で〜暑い月」 | — |
+| そうそう | そうそう | **そうそう⁠￣** so much; so often; so long; so many; particularly; especially<br>**そ⁠＼⁠う そ⁠＼⁠う** that's right; quite; indeed<br>Other: oh, yes!; that's it; I remember | — | — | そうそう⁠￣ adverb · そんなに<br>そ⁠＼⁠う そ⁠＼⁠う interjection · うなずくときのことば 「〜、それでいい」 | そうそう⁠￣ / そ⁠＼⁠うそう adverb · そうだと肯定するにしても限界があるものだという意を表わす 「いくら好きだって〜食べられまい」<br>そ⁠＼⁠うそう interjection · 忘れていたことを思い出した時に使う言葉 「〜、いつかの千円を返してくれないか」 | そ⁠＼⁠う そ⁠＼⁠う spoken, one meaning (三省堂) |
+| １杯・一杯・一盃 | いっぱい | **い⁠＼⁠っぱい** one cup (of); one glass (of); one bowl (of); cupful; glassful; bowlful; spoonful<br>**いっぱい⁠￣** full; filled (with); brimming (with); crowded; packed / fully; to capacity; to the maximum; as much as possible<br>Other: one drink (of alcohol) / a lot; much; many / all of ...; the entire ... / one (squid, octopus, crab, etc.) / one (boat) | い⁠＼⁠っぱい noun 「〜で十分です」<br>いっぱい⁠￣ adverb 「宿題が〜ある」 | い⁠＼⁠っぱい 一つの杯・茶碗などに入る分量 「コップ〜の水」<br>いっぱい⁠￣ adverb · 一定の容器や場所などに物があふれんばかりに満ちているさま 「日が〜さし込む」 | い⁠＼⁠っぱい noun 「〜の酒を勧める」<br>いっぱい⁠￣ adverb, with だ/な · これ以上になるとあふれるようす 「ビールを〜につぐ」 | い⁠＼⁠っぱい その容器に満ちる分量 「もう〜下さい」<br>いっぱい⁠￣ 容量の限度までそこに何かが入っている様子 「会場は人で〜だ」<br>いっぱい⁠￣ / い⁠＼⁠っぱい 可能な限度まで使う様子 「精〜やってみよう」 | — |
+| 又 | また | **また⁠￣** on the other hand; while<br>**また⁠￣ / ま⁠＼⁠た** and; in addition; besides; moreover; furthermore<br>Other: again; once more; once again; another time; some other time / also; too; as well; likewise / or; otherwise / really; how; (what, why) on earth / some time (in the future) / indirect | また⁠￣ 「〜伺います」<br>また⁠＼ 「〜の機会に行きましょう」 | — | — | また⁠＼ 同じような状況が少し間を置いて繰り返されることを表わす 「〜の…」<br>また⁠￣ adverb · 関連する一方と対照的な他方の事を述べる様子 「〜伺います」<br>また⁠￣ / ま⁠＼⁠た conjunction · 前に述べた事情のほかに、以下の事情も共存することを表わす 「浅草に行って映画を見た。〜帰りに上野にも寄ってみた」 | — |
+| 何も | なにも | **なにも⁠￣** (not) anything; (nothing) at all; (not) any; nothing<br>**な⁠＼⁠にも** (not) at all; (not) in the least; (not) especially; (not) to that extent<br>Other: and everything else; and all | な⁠＼⁠にも 「〜笑わなくてもいいだろう」<br>なにも⁠￣ 「〜いらない」 | — | なにも⁠￣ adverb · どんなこと／ものも<br>な⁠＼⁠にも adverb · 特に 「〜行く必要はない」 | なにも⁠￣ 考えられる可能性のいっさいを否定する様子 「証拠は〜見つからなかった」<br>な⁠＼⁠にも 関係するもののいっさいが含められる意を表わす 「…も〜」 | — |
+| 一旦 | いったん | once / for a short time; briefly; temporarily | — | いった⁠＼⁠ん noun · 一度 「〜は中止と決まっていた」<br>いったん⁠￣ adverb · ひとたび 「〜怒りだすと、手がつけられない」 | — | — | — |
+| 昨日・きのう | きのう | yesterday | きの⁠＼⁠う noun 「〜まで留守にしていた」<br>きのう⁠￣ adverb 「〜渋谷で会った」 | きの⁠＼⁠う 今日より1日前の日<br>きのう⁠￣ adverb | — | きの⁠＼⁠う きょうの一日前の日<br>きのう⁠￣ adverb 「〜〔=過去〕の人」 | 大辞林 also: flat as an adverb |
+| 明日・あした・朝 | あした | tomorrow ‖ morning | あした⁠＼ noun 「〜は晴れる」<br>あした⁠￣ adverb 「〜そちらに向かう」 | あした⁠＼ 今日の次の日<br>あした⁠￣ adverb | — | あした⁠＼ 「あす」の口頭語的表現<br>あした⁠￣ adverb | あした⁠＼ spoken (新明解); 大辞林 also: flat as an adverb |
+| 結局 | けっきょく | after all; in the end; ultimately; eventually / conclusion; end / end of a game of go, shogi, etc. | けっきょく⁠＼ noun 「〜は妥協した」<br>けっきょく⁠￣ adverb 「〜来なかった」 | けっきょく⁠＼ noun · 囲碁で、1局を打ちおえること<br>けっきょく⁠￣ adverb · いろいろなことがあったうえで、最後に落ち着くさまを表す 「あれこれやってみたが、〜だめだった」 | けっきょく⁠＼ noun · 終わり 「〜において」<br>けっきょく⁠￣ adverb, conjunction · 最後には 「〜中止になった」 | けっきょく⁠＼ / けっきょく⁠￣ 一局打ち終えること<br>けっきょく⁠￣ adverb · 次に述べるところが、いろいろの経緯の末に至りついた最終的な局面と言える様子 「〜の」<br>けっきょく⁠＼ before の / は | けっきょく⁠＼ literary (三省堂) |
+| 大体 | だいたい | **だいたい⁠￣** generally; on the whole; mostly; almost; nearly; approximately; roughly; about<br>Other: general; rough / outline; main points; gist; substance; essence / in the first place; first and foremost; from the start; to begin with | だいた⁠＼⁠い noun 「〜は終わった」<br>だいたい⁠￣ adverb 「〜完成した」 | だいた⁠＼⁠い noun · 細かい点を除いた主要な部分 「事件の〜を語る」<br>だいたい⁠￣ adverb · 物事の要点、また数量などを、大づかみにとらえるさま 「話は〜わかった」 | — | だいた⁠＼⁠い / だいたい⁠￣ 細かなところは除いた、主要な部分 「事件の〜を述べる」<br>だいたい⁠￣ adverb · 細かな点は問題にしないで、主要な部分だけに目を向けて物事をとらえる様子 「構想は〜まとまった」 | — |
+| 余り | あんまり | **あんまり⁠￣** (not) very; (not) much<br>**あんまり⁠＼⁠** extreme; great; severe; tremendous; terrible<br>Other: too much; excessively; overly / not very good; so-so; mediocre | あんまり⁠＼ 「〜だ」<br>あんまり⁠￣ 「〜好きじゃない」 | あんまり⁠＼ with だ/な 「〜な言葉に腹を立てる」<br>あんまり⁠￣ adverb 「〜うれしくて涙が出た」 | あんまり⁠￣ adverb<br>あんまり⁠＼ with だ/な · 程度がひどくて、非難したくなるようす 「たのんだ用事を忘れてくるとは〜だ」 | あんまり⁠＼ with だ/な 「余り」の口頭語的強調表現 「子供をだますなんて〜だ」<br>あんまり⁠￣ adverb 「余り」の口頭語的強調表現 「〜笑いすぎて涙が出た」 | あんまり⁠＼ spoken (新明解); あんまり⁠￣ spoken (新明解) |
+| まあまあ | まあまあ | **まあま⁠＼⁠あ** so-so; passable; not (so) bad; reasonable<br>**ま⁠＼⁠あまあ** now, now; there, there; there now<br>**ま⁠＼⁠あ ま⁠＼⁠あ** my, my; oh my!; dear me! | まあま⁠＼⁠あ 「〜の出来」<br>ま⁠＼⁠あ ま⁠＼⁠あ 「〜そんなに怒らないで」 | まあま⁠＼⁠あ with だ/な · 十分ではないが、一応は満足できるさま 「〜な出来」<br>ま⁠＼⁠あまあ interjection · 驚きや意外な気持ちを表す語 「〜、よくいらっしゃいました」 | まあま⁠＼⁠あ adverb · 完全にではないが、ある程度まで行っているようす 「〜知っている」<br>ま⁠＼⁠あ ま⁠＼⁠あ adverb · まあ 「まあ」をくり返し、気持ちを強めた言い方 「〜どうぞ」 | ま⁠＼⁠あまあ 相手のいらだつ気持を抑えたり なだめたり して、自分の提案を通そうとする様子 「〜そう言わずに引き受けてくれよ」<br>まあま⁠＼⁠あ 不満は残るものの、現状を容認せざるを得ないと思う気持を表わす 「この暑さなら〜がまんしよう」<br>ま⁠＼⁠あ ま⁠＼⁠あ interjection 「まあ」の意外だという気持をさらに強めて発する声 | — |
+| 毎日 | まいにち | every day; daily | ま⁠＼⁠いにち noun 「〜を大切に生きる」<br>ま⁠＼⁠いにち / まいにち⁠￣ adverb 「〜行く」 | — | — | ま⁠＼⁠いにち / まいにち⁠￣ どの日もどの日も何かが行なわれる様子 「〜〜同じ事の繰り返しだ」<br>ま⁠＼⁠いにち その日その日 「〜が楽しくてたまらない」 | — |
+| 全く | まったく | really; truly; entirely; completely; wholly; perfectly / indeed / good grief | まったく⁠＼ 「〜の素人だ」<br>まったく⁠￣ 「〜分からない」 | — | まったく⁠￣ adverb · そうでない点が、少しもないようす 「両者が〜一体となる」<br>まったく⁠＼ before の 「〜もう」 | まったく⁠￣ adverb · すべての面にわたってそうとしかいいようがない様子 「〜の」<br>まったく⁠＼ before の | まったく⁠＼ spoken (三省堂) |
+| 半分 | はんぶん | half | はんぶ⁠＼⁠ん noun 「〜に分ける」<br>はんぶん⁠￣ adverb 「〜もらう」 | — | はんぶ⁠＼⁠ん noun<br>はんぶん⁠￣ adverb · 同じように二つに分けたうちの、一つ分 「〜本気だ」 | はんぶ⁠＼⁠ん 全体を二つに等分したものの一つ<br>はんぶん⁠￣ adverb 「やっと仕事が〜終わった」 | はんぶん⁠￣ slang/informal, one meaning (三省堂) |
+| 先に・曩に | さきに | **さ⁠＼⁠きに** previously; before; earlier; formerly; recently<br>**さきに⁠￣** first; before (something or someone else); ahead (of); earlier<br>Other: beforehand; in advance; ahead of time | さ⁠＼⁠きに / さきに⁠￣ 「〜行われた会議」<br>さきに⁠￣ 「〜行く」 | — | — | さ⁠＼⁠きに adverb · その事があったのが、現在をさかのぼる ある時点においてのことである様子 「〜発表された政府の統計によると」<br>さきに⁠￣ 時間・順序の上で前である様子 「〜行くね」 | — |
+| やっと | やっと | at last; finally / barely; narrowly; just; by the skin of one's teeth | — | — | — | やっと⁠￣ adverb · 精一杯努力した結果、そのことを最低限の状態で達成する様子 「背伸びして〜棚に手が届く」<br>やっと⁠＼ noun | — |
+| 明日・あす | あす | tomorrow / near future | あす⁠＼ noun 「〜はわが身」<br>あす⁠￣ adverb 「〜行われる試合」 | あす⁠＼ 今日の次の日 「〜お宅に伺います」<br>あす⁠￣ adverb 「〜お宅に伺います」 | — | あす⁠＼ きょうの次の日<br>あす⁠￣ adverb 「〜は雨のようだ」 | 大辞林 also: flat as an adverb |
+| 一回 | いっかい | once; one time; one round; one game; one bout; one heat; one inning | — | — | — | いっか⁠＼⁠い / いっかい⁠￣ その回数が単数であることを表わす語<br>いっかい⁠￣ adverb 「〜二回と交渉を重ねる」 | 大辞林 also: flat as an adverb |
+| 沢山 | たくさん | **たくさん⁠￣** a lot; lots; plenty; many; a large number; much; a great deal; a good deal<br>**たくさ⁠＼⁠ん** enough; sufficient / enough; too many; too much | たくさ⁠＼⁠ん 「もう小言は〜だ」<br>たくさん⁠￣ 「〜食べる」 | たくさ⁠＼⁠ん noun, with だ/な · 数量の多いこと 「〜な贈り物」<br>たくさん⁠￣ adverb 「〜な贈り物」 | たくさ⁠＼⁠ん noun, with だ/な<br>たくさん⁠￣ adverb · 数・量が多いようす 「もう〜です」 | たくさん⁠￣ adverb · 数量が多い様子 「〜食べてください」<br>たくさ⁠＼⁠ん before の | たくさん⁠￣ old-fashioned, one meaning (三省堂); 大辞林 also: flat as an adverb |
+| パッと | ぱっと | **ぱ⁠＼⁠っと** suddenly; in a flash; quickly; rapidly; swiftly; nimbly<br>**ぱっと⁠￣** conspicuously; prominently; showily; attractively; impressively | — | — | ぱ⁠＼⁠っと adverb · 急にすばやく動くようす 「道に〜飛び出す」<br>ぱっと⁠￣ adverb · 目立つようす | ぱ⁠＼⁠っと / ぱっと⁠￣ それまでと違った動きや局面が一気に展開する様子 「一遍に〜花が開く」<br>ぱっと⁠￣ だれの目にも一目ですぐ分かるほど、その華やかさなどが目立つ様子 「〜した顔だち」 | — |
+| 明らか | あきらか | clear; obvious; evident; plain; definite / bright; light | — | — | あき⁠＼⁠らか with だ/な · だれにもよくわかるようす 「〜に不利だ」<br>あきらか⁠￣ adverb · 明らかに 「それ、〜おかしいよね」 | — | あき⁠＼⁠らか classical/poetic, one meaning (三省堂); あきらか⁠￣ slang/informal (三省堂) |
+| 二人 | ふたり | two persons; two people; pair; couple | ふたり⁠＼ noun 「〜で会う」<br>ふたり⁠￣ adverb 「〜来る」 | — | — | ふたり⁠＼ 人の数をかぞえるとき、数が 二であることを表わす 「ひとり、〜とかぞえる」<br>ふたり⁠￣ adverb · 二人である様子 「友達が〜来る」 | — |
+| 皆 | みな | everyone; everybody; all / everything; all | みな⁠＼ noun 「〜が集まる」<br>みな⁠￣ adverb 「家族が〜集まる」<br>みな⁠＼ / みな⁠￣ | — | みな⁠＼ noun · すべての人／もの 「〜が賛成した」<br>みな⁠￣ adverb · すべて 「木が〜枯れた」 | みな⁠￣ adverb · その場に存在する対象のすべてにわたる様子 「どれも〜おもしろい」<br>みな⁠＼ pronoun · その場に居るすべての人を指して言う語 「〜早く帰ってくれ」 | みな⁠＼ literary, one meaning (三省堂); みな⁠￣ literary (三省堂); 大辞林 also: flat as an adverb |
+| 何回 | なんかい | how many times | な⁠＼⁠んかい / なんか⁠＼⁠い noun 「その本は〜も読んだ」<br>な⁠＼⁠んかい / なんかい⁠￣ adverb 「〜見てもおもしろい」 | — | — | — | — |
+| 勢い・勢 | いきおい | **いきお⁠＼⁠い** force; vigor; vigour; energy; spirit; life<br>**いきお⁠＼⁠い / いきおい⁠￣** naturally; necessarily; inevitably<br>Other: influence; authority; power; might / impetus; impulse; momentum; course (of events) | いきお⁠＼⁠い noun 「〜がいい」<br>いきお⁠＼⁠い / いきおい⁠￣ adverb 「〜…することになった」 | — | — | いきお⁠＼⁠い 進行が速まり運動が強まるにつれて自然に加わる、抵抗を排除する力 「緒戦の勝利に〜を得る」<br>いきお⁠＼⁠い / いきおい⁠￣ 事の成行きから言って、そういう結論に至ることは当然だと考えられる様子 「〜慎重にならざるを得ない」 | — |
+| 一発 | いっぱつ | **いっぱつ⁠＼⁠** one shot; one charge; one explosion<br>**いっぱつ⁠￣** one try; one attempt<br>Other: one blow; one punch / home run / win on the first go-around after calling rīchi / ippatsu (comp. karuta); taking a card which is read immediately after sending it | いっぱつ⁠＼ noun 「〜で仕留める」<br>いっぱつ⁠￣ adverb 「〜やってみようか」 | — | — | いっぱつ⁠＼ 銃砲の弾丸一個<br>いっぱつ⁠￣ adverb 「〜やってみよう」 | 大辞林 also: flat as an adverb |
+| 一体 | いったい | **いったい⁠￣** (what) the heck; (why) in the world; (who) on earth; (where) the hell; (how) the hell<br>**いったい⁠￣ / い⁠＼⁠ったい** one object; one body; one unit; one group; one mass<br>Other: one form; one style; one format; one fashion / one Buddhist image; one carving; one sculpture / one corpse; one sample (of bones, remains, etc.) / generally; in general; on the whole; by and large; for the most part | い⁠＼⁠ったい noun 「〜の人形」<br>いったい⁠￣ adverb 「〜どうなっているんだ」 | いったい⁠￣ / い⁠＼⁠ったい noun 「〜を成す」<br>いったい⁠￣ adverb | いったい⁠￣ noun · 一つのからだのように、ひとまとまりになる状態<br>い⁠＼⁠ったい noun · 一つ | いったい⁠￣ いくつかのものがまとまって一つの組織となっていること 「夫婦〜となって働く」<br>い⁠＼⁠ったい 神仏・聖人の像や人形、また遺体の単数を表わす語 | — |
+| だんだん・段々・段段 | だんだん | gradually; by degrees; little by little; more and more; increasingly / steps; stairs; staircase; terrace | だんだ⁠＼⁠ん / だ⁠＼⁠んだん noun 「〜になっている畑」<br>だんだん⁠￣ adverb 「〜大きくなる」 | だ⁠＼⁠んだん / だんだ⁠＼⁠ん noun · いくつかの段のあるもの 「裾が〜になっているスカート」<br>だんだん⁠￣ / だんだ⁠＼⁠ん adverb · 順を追ってゆっくりと変化してゆくさま 「病気は〜快方に向かう」<br>だんだ⁠＼⁠ん interjection 「斗量さん、〜」 | だんだ⁠＼⁠ん noun · 階段 「〜畑」<br>だんだん⁠￣ adverb · 変化が少しずつ大きくなるようす 「〜暗くなってきた」 | だんだ⁠＼⁠ん / だ⁠＼⁠んだん いく段かの階段・石段など 「神社の〜をかけ上がる」<br>だ⁠＼⁠んだん 「順を追ってことを進める」の意の古風な表現 「〜のおもてなし、痛み入ります」<br>だんだん⁠￣ adverb, with に · 事態がその方向に向かって、少しずつではあるが確実に進んでいく様子 「〜寒くなってくる」<br>だんだ⁠＼⁠ん / だんだん⁠￣ before と / に | だんだ⁠＼⁠ん literary, one meaning (三省堂); だ⁠＼⁠んだん old-fashioned (新明解) |
+| 糞 | くそ | **くそ⁠＼⁠** feces; excrement; dung<br>**くそ⁠￣** very; extremely; really<br>Other: damn; damn it; shit; crap / damn; damned; blasted; stupid / terrible; awful; shit; crap / a lot / negligible; insignificant; not mattering at all; counting for nothing; hardly worth consideration; out of the question | — | — | くそ⁠＼ noun · 大便 「鼻〜」<br>くそ⁠￣ adverb · 非常に 「〜泣いた」 | — | — |
+| 半年 | はんとし | half a year; six months | はんとし⁠＼ noun 「〜が過ぎた」<br>はんとし⁠￣ adverb 「〜待った」 | — | — | はんとし⁠＼ 一年の半分<br>はんとし⁠￣ adverb | — |
+| 遠く | とおく | far away; distant place; a (great) distance; a long way off; afar / long ago; far back; far (into the future) / by far | とおく⁠＼ noun 「〜へ行く」<br>とおく⁠￣ adverb 「〜離れる」 | — | とおく⁠＼ noun · 遠い所 「〜へ行く」<br>とおく⁠￣ adverb · はるかに 「〜アフリカまで行く」 | とおく⁠＼ 遠い所 「〜へ行く」<br>とおく⁠￣ adverb · 対象との隔たりが大きい様子 「〜海の向こうでは」 | — |
+| 鬼 | おに | **おに⁠＼⁠** spirit of a deceased person<br>Other: ogre; demon; oni / ogre-like person (i.e. fierce, relentless, merciless, etc.) / it (in a game of tag, hide-and-seek, etc.); seeker; chaser; tagger; tigger / very; extremely; super- | — | — | おに⁠＼ noun · たたりをする、または、生きている人を守る、死んだ人のたましい 「護国の〜となる」<br>おに⁠￣ adverb · 非常に 「〜かっこいい」 | — | おに⁠＼ slang/informal, one meaning (三省堂); おに⁠￣ slang/informal (三省堂) |
+| その日・其の日・其日 | そのひ | that day; the very same day | そのひ⁠＼ noun 「〜はだめだ」<br>そのひ⁠￣ adverb 「私も〜一緒に行きます」 | — | — | そのひ⁠＼ その当日<br>そのひ⁠￣ adverb 「〜は都合が悪い」 | — |
+| 一日 | いちにち | one day / all day (long); the whole day; from morning till night / first day of the month | いちにち⁠＼ noun 「〜で届く」<br>いちにち⁠￣ adverb 「〜よく働いた」 | いちにち⁠＼ 午前零時から午後12時までの24時間<br>いちにち⁠￣ adverb | — | いちにち⁠＼ 朝太陽が出てから夜暗くなるまでの間をまとめて言う呼び方 「〜が暮れた」<br>いちにち⁠￣ adverb 「〜駅長・〜内閣」 | 大辞林 also: flat as an adverb |
+| 一度 | いちど | **いち⁠＼⁠ど** one degree; one tone; one musical interval<br>Other: once; one time; on one occasion | いち⁠＼⁠ど 「気温が〜下がる」<br>いちど⁠＼ noun 「〜の失敗」<br>いちど⁠￣ adverb 「〜来たことがある」 | いちど⁠＼ 回 「〜おいでください」<br>いちど⁠￣ adverb 「〜おいでください」 | いちど⁠＼ 一回 「〜来たことがある」<br>いち⁠＼⁠ど 一つの目もりでしめされる単位 | いちど⁠＼ その度数が単数であることを表わす語<br>いちど⁠￣ adverb 「誰でも〜は経験する」 | 大辞林 also: flat as an adverb |
+| まんま | まんま | **ま⁠＼⁠んま** food<br>Other: as (it is); remaining (in a state); keeping (the same); leaving (unchanged) / with (e.g. one's eyes closed, the light on); while (e.g. standing, alive); as / as (one pleases, one is told, etc.); according to | — | — | — | まんま⁠＼ 「儘」の口頭語形<br>まんま⁠￣ adverb 「昔の〜の店構え」<br>ま⁠＼⁠んま 「飯」の幼児語 | — |
+| 全体 | ぜんたい | **ぜんたい⁠￣** whole; entirety / to begin with; in the first place<br>**ぜんたい⁠￣ / ぜ⁠＼⁠んたい** ... the heck (e.g. "what the heck?"); ... in the world (e.g. "why in the world?"); ... on earth (e.g. "who on earth?") | ぜんたい⁠￣ noun 「〜を見る」<br>ぜんたい⁠￣ / ぜ⁠＼⁠んたい adverb 「〜何が起こったんだ」 | — | — | ぜんたい⁠￣ noun · 他と区別される形を備え、それ自身一体化されているととらえられるもののすべて 「町の〜が見渡せる丘」<br>ぜんたい⁠￣ adverb · 問題とする事柄について、発端から現状に至るまでを包括的にとらえて言及する様子 「〜君が悪いからさ」<br>ぜんたい⁠￣ / ぜ⁠＼⁠んたい adverb · 「一体全体」の略 | — |
+| 何かしら | なにかしら | **なにかしら⁠￣** something (or other); some ... or other<br>Other: somehow (or other); for some reason; without knowing why | — | — | なにかしら⁠￣ adverb · 何か知らないが、何か 「いつも〜本を読んでいる」<br>な⁠＼⁠にかしら なんだろうか 「あの白いのは〜」 | — | な⁠＼⁠にかしら spoken (三省堂) |
+| 折角 | せっかく | **せっかく⁠￣** with trouble; at great pains<br>Other: rare; valuable; precious; long-awaited / kind; generous | — | — | — | せっかく⁠￣ adverb · 好ましい結果を期待して、その事を実現させようと努力する様子 「〜用意した料理がすっかり冷えてしまった」<br>せっかく⁠＼ before の / だ | — |
+| 詰まり・詰り | つまり | **つ⁠＼⁠まり** that is to say; that is; in other words; I mean; that (this, it) means / in short; in brief; to sum up; ultimately; in the end; in the long run; when all is said and done; what it all comes down to; when you get right down to it; basically<br>Other: clogging; obstruction; stuffing; (degree of) blockage / shrinkage / end; conclusion | つまり⁠＼ 「水道の〜」<br>つ⁠＼⁠まり 「結局」 | — | つまり⁠＼ noun · つまること 「排水溝の〜」<br>つ⁠＼⁠まり adverb, conjunction · わかりやすく／短く言えば 「弟の子、〜おいに当たる」 | つまり⁠＼ 何かの終り 「とどの〜」<br>つ⁠＼⁠まり conjunction · 前文を受けて、以下はその意味を敷衍したり 要約したり するものだという関係にあることを表わす | — |
+| 十 | とお | ten; 10 / ten years of age | と⁠＼⁠お noun 「ことし〜になる娘」<br>とお⁠￣ / と⁠＼⁠お adverb 「〜数える」 | — | — | と⁠＼⁠お ものの数をかぞえるとき、数が十であることを表わす<br>とお⁠￣ adverb 「〜が〜〔=すべてみんな〕」 | — |
+| 只今・唯今 | ただいま | **ただいま⁠＼⁠** I'm home!; I'm back!; it's me!<br>**ただ⁠＼⁠いま** at once; right away; in a minute; shortly; soon<br>Other: now; at present; at the moment / just now; a moment ago | ただ⁠＼⁠いま 「〜参ります」<br>ただいま⁠＼ 「あいさつ」 | — | ただ⁠＼⁠いま adverb, noun · 今 「〜の時刻は正午です」<br>ただいま⁠￣ interjection · 外から帰ったときの、身内・仲間へのあいさつ 「〜帰りました」 | ただ⁠＼⁠いま 「今」の意を強調したり あらたまって言ったり する語 「今日〜から禁煙する」<br>ただいま⁠＼ interjection 「只今帰りました」の省略表現 | ただいま⁠￣ spoken (三省堂) |
+| 時々・時時 | ときどき | **ときどき⁠＼ / ときどき⁠￣** sometimes; occasionally; at times; from time to time; now and then; once in a while; at intervals<br>**とき⁠＼⁠どき** seasonal; of the season; appropriate (for the season or occasion) | とき⁠＼⁠どき noun 「その〜で変化する」<br>ときどき⁠￣ adverb 「〜来る」 | とき⁠＼⁠どき noun · その時その時 「〜の花を飾る」<br>ときどき⁠￣ adverb · ある時間を置いて、繰り返されるさま 「〜大阪へ行く」 | ときどき⁠￣ adverb · 同じことが、間をおいて、何回かくり返されるようす 「君は〜おもしろいことを言うね」<br>とき⁠＼⁠どき noun · そのときそのとき 「〜の草花」 | とき⁠＼⁠どき その時その時 「〜の風次第で」<br>ときどき⁠＼ ある程度の時間的な間隔をおいて、その事が繰り返される様子<br>ときどき⁠￣ adverb 「〜は窓を開けて換気すること」 | — |
+| 一面・１面 | いちめん | **いちめん⁠￣** the whole surface / one aspect; one side / (on) the other hand / front page (e.g. newspaper)<br>**いちめん⁠￣ / いち⁠＼⁠めん** one broad, flat object<br>Other: one face; one surface | いちめん⁠￣ / いち⁠＼⁠めん noun 「鏡〜を注文する，そういう〜もある」<br>いちめん⁠￣ adverb 「〜厳しいところもある」 | — | — | いちめん⁠￣ 特定の方向から見た、物の表面 「〜の真理」<br>いちめん⁠￣ そのあたり一帯 「〜火の海だった」<br>いちめん⁠￣ / いち⁠＼⁠めん 琴・鏡・テニス コートなど、面を持った物の単数を表わす語<br>いちめん⁠￣ 新聞の第一ページ 「〜トップの記事」<br>いちめん⁠￣ adverb · 別の面から見た様子 | — |
+| 都合 | つごう | **つごう⁠￣** circumstances; condition; convenience<br>**つごう⁠￣ / つ⁠＼⁠ごう** in all; in total; all told<br>Other: arranging; managing / lending money; raising money | つごう⁠￣ 「土曜日のほうが〜がいい」<br>つごう⁠￣ / つ⁠＼⁠ごう 「〜400人」 | — | — | つごう⁠￣ 事情 「〜がいい」<br>つ⁠＼⁠ごう / つごう⁠￣ adverb · 対象となる数量を、すべて合わせて計算する様子 「〜五千円の買物になる」 | — |
+| 第一 | だいいち | **だ⁠＼⁠い いち⁠＼⁠** first; foremost; number one<br>**だ⁠＼⁠いいち** above all; besides; in any case; to begin with<br>Other: most important / best; greatest; most | — | — | — | だ⁠＼⁠い いち⁠＼ 順序の最初に当たること 「まず〜に何をやるか」<br>だ⁠＼⁠いいち adverb · ほかの事はともかくとして、まず 「〜あの声が気にくわない」 | — |
+| 二つ | ふたつ | two / two years old / second (in order) | ふたつ⁠＼ noun 「〜に分ける」<br>ふたつ⁠￣ adverb 「〜もらう」 | — | — | ふたつ⁠＼ ものの数をかぞえるとき、数が二であることを表わす 「〜に一つだ」<br>ふたつ⁠￣ adverb · 対象とするものが、二つ 「問題は〜ある」 | — |
+| 正月 | しょうがつ | **しょうがつ⁠＼⁠** first month of the year; January<br>Other: New Year (esp. first three days) | — | — | — | しょうがつ⁠＼ 一年の第一の月<br>しょうがつ⁠￣ adverb 「（お）〜の晴れ着」 | 大辞林 also: flat as an adverb |
+| 散々・散散 | さんざん | **さんざん⁠￣** thoroughly; completely; utterly<br>**さんざ⁠＼⁠ん** severely; harshly; terribly; miserably; wretchedly; badly | さんざ⁠＼⁠ん 「〜な目に遭う」<br>さんざん⁠￣ 「〜待った」 | — | さんざ⁠＼⁠ん with だ/な · ひどいようす 「〜な目にあった」<br>さんざん⁠￣ adverb · ひどく 「〜待たされた」 | さんざん⁠￣ adverb · ひどさの程度が一通りではない様子 「人に〜めんどうを掛けておいて」<br>さんざ⁠＼⁠ん / さんざん⁠￣ with だ/な 「〜な目にあった」 | — |
+| 何点 | なんてん | how many points | な⁠＼⁠んてん 「個数。国宝が〜も出品されている，絵を〜持っているか聞いてみる」<br>なんて⁠＼⁠ん / な⁠＼⁠んてん noun 「点数。〜が合格ラインだろう」<br>なんてん⁠￣ / な⁠＼⁠んてん adverb 「点数。〜取れば合格だろうか」 | — | — | — | — |
+| 一泊 | いっぱく | **いっぱく⁠＼ / いっぱく⁠￣** (staying) one night; overnight stay<br>Other: overnight rental; per-night rental | いっぱく⁠＼ noun 「〜で朝食つき」<br>いっぱく⁠￣ adverb 「温泉で〜過ごす」 | — | — | いっぱく⁠＼ / いっぱく⁠￣ 一晩泊まること<br>いっぱく⁠￣ adverb 「〜旅行」 | — |
+| 由来 | ゆらい | **ゆらい⁠￣** origin; source; history; derivation<br>**ゆ⁠＼⁠らい** originally; from the start; by nature | ゆ⁠＼⁠らい 「〜人間というものは…」<br>ゆらい⁠￣ 「名前の〜」 | ゆらい⁠￣ noun · 物事がそれを起源とするところ 「伝説に〜する地名」<br>ゆ⁠＼⁠らい adverb · 昔からそのようであるさま 「すると、才媛は〜多情なものと見えますね」 | ゆらい⁠￣ noun · ものごとの起こりや移り変わり 「ことばの〜を調べる」<br>ゆ⁠＼⁠らい adverb · もともと 「〜学者というものは」 | ゆらい⁠￣ どのようにして、それが現在まで伝えられて来たかの歴史 「〜書」<br>ゆ⁠＼⁠らい adverb · その物事の始まりから そのような性格や傾向が備わっていると判断される様子 「〜役人というものは、保身の術にたけているものだ」 | ゆ⁠＼⁠らい literary (三省堂) |
+| ありのまま | ありのまま | as it is; plain (truth); bare; undisguised; unvarnished; unexaggerated; honest; true; frank; candid | ありのまま⁠＼ / ありのまま⁠￣ noun 「〜を話す」<br>ありのまま⁠￣ adverb 「事実を〜伝える」 | — | ありのまま⁠＼ noun<br>ありのまま⁠￣ adverb · 実際／自然の状態に、手を加えないようす 「事実を〜語る」 | — | — |
+| 大勢 | おおぜい | **おおぜ⁠＼⁠い** crowd of people; great number of people<br>**おおぜい⁠￣** in great numbers | おおぜ⁠＼⁠い noun 「〜で出かける」<br>おおぜい⁠￣ adverb 「〜集まる」 | おおぜ⁠＼⁠い 多くの人 「〜の出席者」<br>おおぜい⁠￣ adverb 「〜の出席者」 | おおぜ⁠＼⁠い noun<br>おおぜい⁠￣ adverb · 多くの人数 | おおぜ⁠＼⁠い 何かする人数が一般に予測されるよりも多いこと<br>おおぜい⁠￣ adverb 「〜で出掛ける」 | 大辞林 also: flat as an adverb |
+| 三つ | みっつ | three / three years of age | みっつ⁠＼ noun 「〜になる」<br>みっつ⁠￣ adverb 「〜数える」 | — | — | みっつ⁠＼ ものの数をかぞえるとき、数が三であることを表わす 「その原因としては、〜の事が考えられる」<br>みっつ⁠￣ adverb · 対象とするものが「三つ」である様子 「課題を〜あげる」 | 大辞林 also: flat as an adverb |
+| おととい・一昨日 | おととい | day before yesterday | おとと⁠＼⁠い noun 「〜は雨だった」<br>おととい⁠￣ adverb 「〜実施した会議」 | おとと⁠＼⁠い 昨日の前の日<br>おととい⁠￣ adverb | — | おとと⁠＼⁠い きのうの前日<br>おととい⁠￣ adverb | 大辞林 also: flat as an adverb |
+| 三人 | さんにん | three people | — | — | — | さんに⁠＼⁠ん 問題とする人数が三であること<br>さんにん⁠￣ adverb | — |
+| 丸々・丸丸 | まるまる | **まるま⁠＼⁠る** plump; rotund; chubby<br>**まるまる⁠￣** entirely; completely; wholly | まるま⁠＼⁠る 「〜と太る」<br>まるまる⁠￣ 「全部」 | — | まるまる⁠￣ adverb 「〜三日間」<br>まるま⁠＼⁠る adverb · よくふとっているようす 「〜したタヌキ」 | まるまる⁠￣ 欠ける部分が全く無く、全部が対象となる様子 「〜損をした」<br>まるま⁠＼⁠る よく太っていて、見た目にいかにも丸い感じがする様子 「〜肥えた赤ん坊」 | — |
+| どんと | どんと | **どん⁠＼⁠と** powerfully; vigorously; with all one's strength<br>Other: lots of; heaps of; plenty | — | — | どん⁠＼⁠と adverb · 火薬が爆発する音のようす 「花火が〜あがる」<br>どんと⁠￣ in 〜来い | — | — |
+| 山々・山山 | やまやま | **やま⁠＼⁠やま** (many) mountains<br>Other: very much (wanting to do something one cannot); greatly; really / so many; a lot of | やま⁠＼⁠やま noun 「連なる〜」<br>やまやま⁠￣ adverb 「見たいのは〜だが」 | — | やま⁠＼⁠やま noun · 多くのさまざまな山 「伊豆の〜」<br>やまやま⁠￣ adverb · たくさん 「積もる話は〜ある」 | やま⁠＼⁠やま あの山この山 「伊豆の〜」<br>やまやま⁠￣ adverb · そうしたくても現実にはそのとおりに実現できそうにない事が たくさんある様子 「書きたいことは〜ある」 | — |
 
-| Length | Ending | Usual accent |
-|---|---|---|
-| 2 moras | 〜田, 野, 賀, 我 | Flat |
-| | 〜井, 木 | Drop after the first mora |
-| 3 moras | 〜井, 木, 田 (だ), 沢, 島 | Mostly flat |
-| | 〜田 (た), 野, 上, 川, 口, 崎, 山 | Mostly a drop after the first mora |
-| 4 moras | 〜上, 川 (がわ), 沢, 島, 本, 山 | Mostly flat |
-| | 〜内, 川 (かわ), 口, 崎, 下, 永, 橋, 原, 森 | Drop after the second mora |
+### 20.2 Different meanings of one word
 
-**Common names**
+The accent tells you which meaning is meant. 402 words in all: the 125 most common are here, the other 277 are in the [second file](ACCENT-BY-USE.md#different-meanings-of-one-word).
 
-| Flat | Drop after the first mora |
-|---|---|
-| 木村 きむら￣<br>北村 きたむら￣<br>鈴木 すずき￣<br>田中 たなか￣<br>中村 なかむら￣<br>林 はやし￣<br>松田 まつだ￣<br>山本 やまもと￣ | 佐藤 さ＼とう<br>くぼた く＼ぼた<br>みやじ み＼やじ |
+| Word | Reading | Meaning | NHK | 大辞泉 | 三省堂 | 新明解 | Note |
+|---|---|---|---|---|---|---|---|
+| で・出 | で | **で⁠￣** coming out; going out; outflow; efflux; rising (of the Sun or the Moon)<br>Other: attending (work); appearing (on stage); one's turn to go on / start; beginning / origins; background; person (or item) originating from ...; graduate of ...; native of ...; member of ... (lineage) / architectural member that projects outward / highest point of the stern of a ship / amount (comprising something); amount of time or effort required to do something | で⁠＼ 「量。〜がない」<br>で⁠￣ 「出ること，出身。人の〜が少ない」 | — | で⁠￣ 出ること 「水の〜が悪い」<br>で⁠＼ 支出 「今月は〜が多い」 | — | — |
+| ちょっと | ちょっと | **ちょ⁠＼⁠っと / ちょっと⁠￣** just a minute; for a moment; briefly<br>Other: a little; a bit; slightly / somewhat; rather; fairly; pretty; quite / (not) easily; (not) readily / hey!; come on; excuse me / thanks, but no; not feasible; not possible / a little more than (a week, month, etc.); slightly more than | ちょっと⁠＼ 「その道で〜は知られている」<br>ちょ⁠＼⁠っと / ちょっと⁠￣ 「〜待ってもらいたい」 | — | — | — | — |
+| あれ | あれ | **あれ⁠￣** huh?; eh?; what?; oh; hey!; look!; listen!<br>Other: that; that thing / that person / then; that time / that place (over there) / down there (i.e. one's genitals) / period; menses | — | — | — | あれ⁠￣ 意外な事に気づいた時に思わず出す声 「〜カバンに財布がない」<br>あ⁠＼⁠れ 助けを求めたりする時に思わず出す声 | — |
+| 物 | もの | **もの⁠＼⁠** thing; object; article; stuff; substance<br>Other: one's things; possessions; property; belongings / things; something; anything; everything; nothing / quality / reason; the way of things / used to emphasize emotion, judgment, etc.; used to indicate a common occurrence in the past (after a verb in past tense); used to indicate a general tendency; used to indicate something that should happen / item classified as ...; item related to ...; work in the genre of ... / cause of ...; cause for ... / somehow; somewhat; for some reason / really; truly | もの⁠＼ 「〜をもらう」<br>もの⁠￣ 「〜が〜だから」 | — | もの⁠＼ noun · 目で見たり、手でさわったり、機械で調べたり、さらには空想したりして、あると考えられる、すべて 「ここに〜を置かないで」<br>もの⁠￣ noun · 品質 「〜がいいから高いよ」 | もの⁠＼ / もの⁠￣ 見たり さわったり して 実際にあることが確かめられる、具体的な形・大きさなどを備えた一つひとつ 「ガスのような有毒な〜」<br>もの⁠＼ 社会的な存在として、何らかの状況に置かれた個々の人 「…〜」 | — |
+| ええ | ええ | **え⁠＼⁠え** yes; that is correct; right<br>**ええ⁠￣** um; errr; well<br>Other: huh? / grrr; gah; must I? / good | — | — | — | え⁠＼⁠え 相手の言に対して、肯定・承諾などの意を表わす語 「〜、そうです」<br>ええ⁠￣ 言うのをためらったり 次の言葉がすぐ出なかったり している時に発する語 「あの人は、〜、ちょっと名前が思い出せません」 | — |
+| 所・処 | ところ | place; spot; scene; site / address / district; area; locality / one's house; one's place (home, company, etc.) / point; aspect; side; facet / passage (in a text); part / space; room / thing; matter; what (one knows, thinks, etc.) / when; upon (doing); whereupon; as a result / about to (do); on the verge of (doing) / in the middle of (doing); currently (doing); was just (doing) / have just (done); just finished (doing) / approximately; around; about / time; moment; occasion; situation; circumstances / position; standing; place (where one belongs); side / counter for places | ところ⁠＼ 「彼の〜に行く」<br>か⁠＼⁠れの ところ⁠＼⁠に / ところ⁠￣ 「〜によっては雨，〜変われば」 | — | ところ⁠＼ noun · ある一点<br>ところ⁠￣ 「姉の〜に身を寄せる」 | ところ⁠＼ / ところ⁠￣ そこに何かが存在したり そこで何かが行なわれたり する限られた空間 「今立っている〜が昔城のあった〜です」<br>ところ⁠＼ 動作・作用の進行状況において、ちょうどその時点であることを表わす 「出かけようとする〜に電話がかかってきた」 | — |
+| 何だ | なんだ | **な⁠＼⁠んだ** what the heck; what the; damn<br>**なんだ⁠￣** well; um; you know<br>Other: what!; oh | — | — | — | な⁠＼⁠んだ 強い疑いや不信の念をいだくことを表わす語 「あの騒ぎは一体〜」<br>なんだ⁠￣ 直接的に そう言うのが はばかられたり 適当な表現が見つからなかったり する場合に、かわりに使う語 「そう言っちゃ〜けどとても君には出来まい」 | — |
+| 気 | き | **き⁠￣** mood; feelings<br>Other: spirit; mind; heart / nature; disposition / intention; mind; will; motivation / consciousness / care; attention; consideration; worry / interest / (the) air; atmosphere / ambience; atmosphere (of); air (of); mood / fragrance; aroma; flavour; taste / qi (in traditional Chinese philosophy and medicine); chi; ki | — | — | — | き⁠＼ / き⁠￣ 目には見えないが、その空間を満たしていると感じられる何ものか 「陰惨の〜がこもる」<br>き⁠￣ 外界の刺激によって変わる、その時どきの心の持ちよう 「こちらの挨拶を無視されて、いやな〜がした」 | — |
+| ゲーム | ゲーム | game | — | — | — | ゲ⁠＼⁠ーム / ゲーム⁠￣ 勝ち負けを争う遊び<br>ゲ⁠＼⁠ーム 試合 | — |
+| 結果 | けっか | **けっか⁠￣** result; consequence; outcome; effect; product<br>Other: consequently; as a result; hence; thus; accordingly / as a result of; following; as a consequence of / bearing fruit; fruiting | — | — | けっか⁠￣ noun · あることがもとで、そうなることがら／状態 「〜を出す」<br>け⁠＼⁠っか noun · 実をむすぶこと | — | けっか⁠￣ literary, one meaning (三省堂) |
+| ちょうど | ちょうど | exactly; precisely; just; right; opportunely; fortunately / just (like); as if; as though | ちょうど⁠￣ 「〜いい温度」<br>ちょうど⁠＼ 「1000円〜だ」 | — | — | — | — |
+| 誰も | だれも | **だ⁠＼⁠れも** everyone; anyone<br>**だれも⁠￣** no one; nobody | — | — | だ⁠＼⁠れも adverb, noun · だれでも 「〜知るとおり」<br>だれも⁠￣ adverb · そういう人がまったくいない場合に使う 「〜来ない」 | — | — |
+| 普段・不断 | ふだん | **ふ⁠＼⁠だん** usual; normal; everyday; habitual; ordinary<br>**ふだん⁠￣** constant; persistent; unremitting; ceaseless<br>Other: indecisiveness ‖ usual; normal; everyday; habitual; ordinary / usually; normally; generally; habitually; always | — | ふだん⁠￣ とだえないで続くこと 「〜な努力」<br>ふ⁠＼⁠だん 日常のこと 「〜の心がけ」 | — | ふだん⁠￣ 休みなく続けられること 「〜の…」<br>ふ⁠＼⁠だん 当然のこととして毎日のように変りなく繰り返されている状態にあること 「〜からの心がけが大事だ」 | — |
+| 辺 | へん | **へん⁠￣** area; vicinity; region<br>**へん⁠￣ / へ⁠＼⁠ん** side; edge<br>Other: circumstances | へん⁠￣ 「この〜も家が増えた」<br>へん⁠￣ / へ⁠＼⁠ん 「三角形の〜」 | — | — | へん⁠￣ 問題にされる地域およびその近く 「東京〜では」<br>へん⁠￣ 連続した状態にあるものの、ある部分やある段階 「疲れたから今日はこの〜で（やめよう）」<br>へん⁠￣ / へ⁠＼⁠ん 多角形（角）を構成している、個々の線分（半直線） 「二〜夾角の合同定理」<br>へん⁠￣ （不）等号の片側に書かれている数（式） 「〜〜(ヘンペン)掛け合わせる」 | — |
+| ボール | ボール | **ボール⁠￣ / ボ⁠＼⁠ール** ball / bowl<br>**ボ⁠＼⁠ール** ball (pitch delivered outside the strike zone)<br>Other: board (cardboard, pasteboard, etc.) | ボール⁠￣ / ボ⁠＼⁠ール 「球。〜を投げる；器」<br>ボ⁠＼⁠ール 「ストライクと〜」 | — | ボール⁠￣ 球 「〜は、相手がわにある」<br>ボ⁠＼⁠ール ストライクにならない投球 「〜球」 | — | — |
+| 何でも | なんでも | **な⁠＼⁠んでも / なんでも⁠￣** any; anything; whatever; whatever one likes; everything; all<br>**な⁠＼⁠んでも** I am told; I hear; I understand; they say | — | — | — | な⁠＼⁠んでも / なんでも⁠￣ adverb · 対象とするものについて、限定することなくすべてを容認する様子 「〜いいから取ってこい」<br>な⁠＼⁠んでも adverb · 伝聞に基づく情報であるからと、断定を保留する様子 「〜近いうちに引越すそうだ」<br>な⁠＼⁠んでも adverb · べてに優先してその事を行なう必要があると判断する様子 「こうなった以上、〜彼を連れてくるしかない」 | — |
+| 大人・おとな | おとな | adult; grown-up | — | — | — | おとな⁠￣ 一人前に成人した人<br>おとな⁠￣ / おと⁠＼⁠な 事情を聞き分けて、静かにしている様子 | — |
+| 元・素 | もと | **もと⁠￣** origin; source; beginning<br>Other: basis; base; foundation; root / cause / (raw) material; ingredient; base; mix (e.g. for a cake); (soup) stock / (one's) side / capital; principal; cost price / root (of a plant); (tree) trunk / part (of a brush, chopsticks, etc.) one holds (with the hand) / first three lines of a waka ‖ former; ex-; past; one-time / earlier times; the past; previous state / formerly; previously; originally; before | も⁠＼⁠と 「〜大臣，〜は教師だった」<br>もと⁠￣ 「〜が取れる」 | — | もと⁠￣ noun · 起こり 「新劇の〜を開いた」<br>もと⁠＼ noun · 原因 「酒が〜でけんかをする」<br>も⁠＼⁠と noun · short for 元職 「無所属〜」 | もと⁠￣ / もと⁠＼ 物事がそこから始まった、最初の所 「〜をたずねる」<br>もと⁠＼ / もと⁠￣ それが成り立つ基礎・根源となるもの 「農は国の〜」<br>もと⁠￣ 利益を生じるよりどころとしての元金・資金 「〜がかかる」<br>もと⁠＼ その物をささえている下の方の部分 「花の〜」<br>も⁠＼⁠と 以前の時 「〜の家」<br>もと⁠￣ / もと⁠＼ 物事がそこから始まった、最初の所 「〜をたずねる」 | もと⁠￣ classical/poetic, one meaning (新明解) |
+| 右 | みぎ | **みぎ⁠￣** right; right-hand side<br>**み⁠＼⁠ぎ / みぎ⁠￣** the above (in a piece of vertical writing); above-mentioned<br>Other: right hand / the right (wing); rightist / the better (of two) | み⁠＼⁠ぎ / みぎ⁠￣ 「〜のとおり，〜お願いします」<br>みぎ⁠￣ 「〜と左」 | — | みぎ⁠￣ 「向かって〜」<br>み⁠＼⁠ぎ 前にのべたこと／とおり 「〜のとおり」 | みぎ⁠￣ アナログ時計の文字盤に向かった時に、一時から五時までの表示のある側 「〜と左に注意して道路を渡る」<br>み⁠＼⁠ぎ 前までに述べたこと 「〜御礼まで」 | み⁠＼⁠ぎ literary (三省堂) |
+| 自体 | じたい | **じ⁠＼⁠たい** itself<br>**じたい⁠￣** originally; naturally; by nature; from the start<br>Other: one's own body; oneself | じ⁠＼⁠たい 「自身」<br>じたい⁠￣ 「元来」 | — | — | じ⁠＼⁠たい 自分のからだ 「〜の重みがある上に」<br>じ⁠＼⁠たい / じたい⁠￣ adverb · 問題のあり方を、その根源（本質）にさかのぼって見直し、物事を判断する様子 「〜お前の態度がよくない」 | じ⁠＼⁠たい old-fashioned (新明解) |
+| デッキ | デッキ | **デ⁠＼⁠ッキ** deck (of a ship) / platform (at the end of a railway passenger car); vestibule<br>**デ⁠＼⁠ッキ / デッキ⁠￣** tape deck<br>Other: deck (attached to a building) / observation deck (esp. at an airport) / deck (of cards) | デ⁠＼⁠ッキ 「船の〜」<br>デ⁠＼⁠ッキ / デッキ⁠￣ 「テープ〜」 | — | — | デ⁠＼⁠ッキ 客車のドアの外側の床の部分<br>デ⁠＼⁠ッキ / デッキ⁠￣ テープ（ビデオ）デッキの略<br>デ⁠＼⁠ッキ 甲板 「〜チェア・〜ブラシ」 | — |
+| 曲・局 | きょく | **きょく⁠￣** composition; piece of music; song; track (on a record) / tune; melody; air<br>**きょく⁠￣ / きょく⁠＼⁠** enjoyment; fun; interest; pleasure<br>Other: bureau; department / office (e.g. post, telephone); broadcasting station (e.g. television, radio); channel; exchange / affair; situation / game (of go, shogi, etc.) | きょく⁠￣ / きょ⁠＼⁠く 「ショパンの〜」<br>きょく⁠￣ 「おもしろみ。〜がない」<br>きょ⁠＼⁠く | — | — | きょく⁠￣ / きょく⁠＼ おもしろみ 「〜が無い」<br>きょく⁠￣ 音楽・歌謡の、ふし 「〜調」 | — |
+| きっと | きっと | **きっと⁠￣** surely; undoubtedly; almost certainly; most likely (e.g. 90 percent)<br>Other: sternly; severely / having no slack; rigid; stiff; tight | — | — | きっと⁠￣ 予想・推測が外れないだろう、という気持ちをあらわす 「あしたは〜晴れる」<br>き⁠＼⁠っと 急にきびしく変わるようす 「〜なる」 | きっと⁠￣ 物事が見込み通りに行なわれるにちがいないと確信をいだく様子 「〜お元気だよ」<br>き⁠＼⁠っと / きっと⁠￣ 強い対抗心や警戒心をいだいていて、全く隙を見せない態度で相手に構える様子 「〜睨む」 | きっと⁠￣ old-fashioned, one meaning (三省堂) |
+| 一 | いち | **いち⁠＼⁠** one; 1<br>Other: best / first; foremost / beginning; start / a (single); one (of many) / ace / bottom string (on a shamisen, etc.) | — | — | いち⁠＼ noun · ひとつ 「〜からやり直し」<br>い⁠＼⁠ち ある限られた 「戦後の〜時期」 | — | — |
+| 格好・恰好 | かっこう | **かっこう⁠￣** shape; form; figure; posture; pose<br>Other: appearance; style / state; situation / suitable; fit; reasonable / about | — | — | かっこう⁠￣ noun · 物の全体の形 「〜がいい／悪い」<br>か⁠＼⁠っこう ぐらい 「年は四十〜」 | — | — |
+| 何にも | なんにも | (not) anything; (nothing) at all; (not) any | な⁠＼⁠んにも 「〜増して」<br>なんにも⁠￣ 「〜ならない」 | — | — | — | — |
+| モデル | モデル | **モ⁠＼⁠デル / モデル⁠￣** model; dummy; mock-up<br>**モデル⁠￣** model (profession); fashion model<br>Other: model (of a vehicle, machine, etc.); version / model (e.g. mathematical) / model (for a fictional character, place, etc.); inspiration / model (in model theory) | — | — | — | モ⁠＼⁠デル / モデル⁠￣ 模型 「プラ〜」<br>モデル⁠￣ / モ⁠＼⁠デル 美術家が制作の題材とする人 「我が子を〜に画架に向かっている」<br>モデル⁠￣ ファッション モデルの略 | — |
+| ネット | ネット | **ネット⁠￣** Internet<br>**ネ⁠＼⁠ット** net (e.g. hairnet, tennis net)<br>Other: network / net (price, weight, etc.); nett | ネ⁠＼⁠ット 「ボールが〜にふれる」<br>ネット⁠￣ 「インターネットの略」 | ネ⁠＼⁠ット noun · 網 「ヘア〜」<br>ネット⁠￣ 「インターネット」の略 | ネ⁠＼⁠ット noun · 網 「〜タッチ」<br>ネット⁠￣ noun · short for インターネット 「〜検索する」 | ネ⁠＼⁠ット 網<br>ネット⁠￣ インターネットの略 | — |
+| 現在 | げんざい | the present; present time; now / as of / present tense / this world; this life / to actually exist; to exist right now; to exist right in front of one | — | — | げ⁠＼⁠んざい noun · 時間の流れのなかで話し手がここで経験している時 「〜ここにいるではないか」<br>げんざい⁠￣ noun · いまここにいる／あること 「人が〜する」 | げ⁠＼⁠んざい 主体が何かをしている、その時 「〜地を確認する」<br>げんざい⁠￣ どこニ 消滅などせず実際に存在すること 「日本国内に〜する外国人を対象とする」 | げんざい⁠￣ literary (三省堂) |
+| ボーイ | ボーイ | **ボーイ⁠￣ / ボ⁠＼⁠ーイ** boy<br>**ボーイ⁠￣** bellboy; porter; waiter | — | ボ⁠＼⁠ーイ 男の子<br>ボーイ⁠￣ 食堂やホテルなどで、飲食物の給仕や客の世話などをする男性 | — | ボーイ⁠￣ / ボ⁠＼⁠ーイ 男の子 「〜ソプラノ」<br>ボーイ⁠￣ 男性の給仕 | — |
+| パンツ | パンツ | **パ⁠＼⁠ンツ** underpants; pants; briefs; panties; shorts; knickers<br>**パンツ⁠￣** trousers (esp. women's); jodhpurs; breeches; pants; trunks (e.g. swimming) | パ⁠＼⁠ンツ / パンツ⁠￣ 「ズボン」<br>パ⁠＼⁠ンツ 「下着」 | — | — | パ⁠＼⁠ンツ 短い下ばき<br>パンツ⁠￣ ズボン 「〜スーツ」 | — |
+| こりゃ | こりゃ | **こ⁠＼⁠りゃ** hey there; I say; see here<br>Other: oh!; my goodness! | — | — | こりゃ⁠￣ これは 「〜またどういうわけだ」<br>こ⁠＼⁠りゃ 注意したり、しかったりすることば 「〜、そこの者」 | — | こりゃ⁠￣ spoken (三省堂); こ⁠＼⁠りゃ old-fashioned, one meaning (三省堂); こ⁠＼⁠りゃ spoken, one meaning (三省堂) |
+| 通り・通 | とおり | street; road; avenue; thoroughfare / traffic; coming and going / flow (of water, air, etc.); passage; running / transmission (of sound); reach (of voice) / reputation; favor; favour; popularity / understanding; comprehension; comprehensibility; clarity / the same way (as); as (follows, stated, expected, etc.) / counter for sets of things / counter for methods, ways, kinds, etc. | と⁠＼⁠おり 「その〜」<br>とおり⁠＼ 「〜がいい」 | — | とおり⁠＼ noun · 通ること／程度 「その名前のほうが〜がいい」<br>と⁠＼⁠おり noun · 一致する状態 「言う〜にする」<br>とおり⁠￣ 組み・そろい・種類などを数えることば 「ふた〜」 | とおり⁠＼ 通ること 「風の〜が悪い」<br>と⁠＼⁠おり すでに了解されている内容・結果・やり方と同じ状態である（何かをする）ことを表わす 「言われた〜にする」 | — |
+| 面 | めん | **めん⁠￣** mask; face guard / striking the head (in kendo)<br>**め⁠＼⁠ん** surface (esp. a geometrical surface)<br>Other: face / page / aspect; facet; side / chamfer / counter for broad, flat objects, levels or stages, e.g. in a video game | め⁠＼⁠ん 「表面，方面」<br>めん⁠￣ 「仮面，剣道，木工」 | — | めん⁠￣ noun · 仮面 「〜をかぶる／つける」<br>め⁠＼⁠ん noun · たてにのびるだけでなく、横にはばをもつもの 「立方体の各〜」 | めん⁠￣ 顔 「お〜がいい」<br>めん⁠￣ / め⁠＼⁠ん 〔剣道で〕顔・頭をおおう防具をねらって攻撃する わざ 「〜を一本取る」<br>め⁠＼⁠ん 立体と外部との境目を成し、広がりを持つが厚みは持たず、折れたり 角張ったり した所の無い一つながりの部分 「円錐の底〜」 | めん⁠￣ old-fashioned, one meaning (三省堂); めん⁠￣ slang/informal, one meaning (新明解) |
+| ストレス | ストレス | **スト⁠＼⁠レス** stress (mental or physical); strain<br>**スト⁠＼⁠レス / ストレ⁠＼⁠ス** stress (in pronunciation); emphasis<br>Other: mechanical stress | — | — | — | スト⁠＼⁠レス 外界から与えられた刺激が積もり積もった時に防衛反応として示す、生体の肉体上・精神上の不具合 「〜がたまる」<br>スト⁠＼⁠レス / ストレ⁠＼⁠ス 強さのアクセント | — |
+| 食・蝕 | しょく | **しょ⁠＼⁠く** eclipse (solar, lunar, etc.); occultation<br>**しょく⁠￣** food; foodstuff<br>Other: eating; appetite / meal; portion | — | — | しょく⁠￣ noun · 食べること 「衣〜住」<br>しょ⁠＼⁠く noun · 天体がほかの天体にさえぎられて見えなくなること 「部分〜」 | — | しょく⁠￣ literary, one meaning (三省堂) |
+| こら | こら | hey! / hey! | — | — | — | こ⁠＼⁠ら 「なんというふるまいか」と、相手の行動をとがめ やめさせる語 「〜、静かにしなさい」<br>こら⁠￣ / こ⁠＼⁠ら 「これはどうした事か」と、意想外な事態にあきれて発する語 「〜また何と」 | — |
+| 数字 | すうじ | **すうじ⁠￣** numeral; digit; numeric character<br>**す⁠＼⁠うじ** a few characters<br>Other: figure; number | — | すうじ⁠￣ 数を表すのに用いる記号や文字<br>す⁠＼⁠うじ 数個の文字 | — | — | — |
+| パンチ | パンチ | **パ⁠＼⁠ンチ** punch (drink)<br>**パンチ⁠￣** punch (in a song, speech, etc.); impact<br>Other: punch (with the fist) / punching (a hole); hole punch | — | — | パンチ⁠￣ noun · 迫力 「〜の利いた歌／キャッチフレーズ」<br>パ⁠＼⁠ンチ noun · フルーツジュースに洋酒・砂糖・香料などをまぜた飲み物 | — | — |
+| マジック | マジック | **マ⁠＼⁠ジック / マジ⁠＼⁠ック** magic<br>**マジ⁠＼⁠ック** Magic Marker; felt-tip pen; permanent marker / magic number | — | — | — | マ⁠＼⁠ジック / マジ⁠＼⁠ック 手品<br>マジ⁠＼⁠ック マジックインキ・マジックナンバーの略 | — |
+| お水 | おみず | **おみず⁠￣** water; (drinking) water; (glass of) water<br>**おみ⁠＼⁠ず** night entertainment business; nightlife worker; hostess<br>Other: racy; titillating; sexy; suggestive | — | — | おみず⁠￣<br>おみ⁠＼⁠ず 水商売をかろんじて言うことば | — | おみ⁠＼⁠ず slang/informal (三省堂) |
+| リード | リード | lead; leading; taking the lead / leading (in points, goals, etc.); getting ahead / lead (from a base) / lead (of an article); lede / lead (wire) / leash; lead / (sales) lead; prospective client | — | — | — | リ⁠＼⁠ード 指揮した通りに行動させること 「〜のしかたが上手だ」<br>リード⁠￣ 馬・犬などの引き綱 | — |
+| ドライブ | ドライブ | **ドラ⁠＼⁠イブ** drive; trip by car; driving / to (go for a) drive; to go on a trip by car<br>Other: to drive (e.g. a car) / to drive (innovation, change, etc.); to propel / drive | — | ドラ⁠＼⁠イブ noun · 自動車を運転すること 「半島を〜する」<br>ドライブ⁠￣ テニス・卓球などで、順回転するようにボールを打つこと 「サーブに〜をかける」 | — | — | — |
+| 将来 | しょうらい | **しょ⁠＼⁠うらい** future; (future) prospects<br>**しょうらい⁠￣** bringing (from abroad, another region, etc.)<br>Other: bringing about; giving rise to; causing; incurring | — | しょ⁠＼⁠うらい これから先 「〜の日本」<br>しょうらい⁠￣ 引き連れてくること 「中国から〜した書物」 | しょ⁠＼⁠うらい noun · まだ遠いが、そのうちきっとやって来る時 「〜は医者になりたい」<br>しょうらい⁠￣ noun · 持ってくること 「海外から〜した器物」 | しょ⁠＼⁠うらい これから先 「〜に禍根を残す」<br>しょうらい⁠￣ なにヲ 「磁器を〜する」 | しょうらい⁠￣ literary (三省堂) |
+| ベース | ベース | base; basis; theme; basic ingredient / base (e.g. military); depot / base; base bag ‖ bass; low register / bass guitar; electric bass; bass / double bass; contrabass; bass | ベ⁠＼⁠ース / ベース⁠￣ 「〜を踏む，生クリームを〜にする」<br>ベース⁠￣ / ベ⁠＼⁠ース | — | — | — | — |
+| ごと | ごと | **ご⁠＼⁠と** each; every<br>**ごと⁠￣** including ...; with ...; inclusive of; ... and all | — | — | ご⁠＼⁠と それを一つの単位／区切りとすることをあらわす 「会う人〜にたずねてみた」<br>ごと⁠￣ …もいっしょに 「皮〜食べる」 | — | — |
+| 代 | だい | **だ⁠＼⁠い** generation; age; (school) year; cohort; reign<br>Other: charge; cost; price / era / a representative of; on behalf of; for (someone) / switchboard number / counter for decades of ages, eras, etc. / counter for generations (of inheritors to a throne, etc.) / proxy application company / pronoun | だ⁠＼⁠い 「世代。〜が替わる」<br>だい⁠￣ 「代金」 | — | だ⁠＼⁠い noun · 家・位・役目などを受けついでいる期間 「〜が変わる」<br>だい⁠￣ noun · あたい 「お〜」 | だ⁠＼⁠い 家の長として、その地位にある期間 「あの人の〜になってから急に繁盛した」<br>だい⁠￣ / だ⁠＼⁠い それを買ったり 利用したり するのにいるお金 「お〜」 | だ⁠＼⁠い literary, one meaning (三省堂) |
+| ドライバー | ドライバー | **ドラ⁠＼⁠イバー / ドライバー⁠￣** driver (of a vehicle); motorist<br>**ドライバー⁠￣** screwdriver<br>Other: driver (club) / (device) driver | ドラ⁠＼⁠イバー / ドライバー⁠￣ 「運転者」<br>ドライバー⁠￣ 「ねじ回し」 | — | ドラ⁠＼⁠イバー 自動車の、運転者<br>ドライバー⁠￣ ネジマワシ 「〜ショット」 | ドラ⁠＼⁠イバー 自動車の運転者 「オーナー〜」<br>ドライバー⁠￣ / ドラ⁠＼⁠イバー ゴルフの遠距離用のクラブ<br>ドライバー⁠￣ デバイス ドライバーの略 | — |
+| 一本 | いっぽん | **い⁠＼⁠っぽん** one long cylindrical thing; one film, TV show, etc.; one goal, home run, etc.; one telephone call<br>**いっぽん⁠￣** one book; a certain book<br>Other: one version / ippon; one point; a blow / geisha / single-minded focus on ... | — | い⁠＼⁠っぽん 細長い物一つ 「〜の便りもない」<br>い⁠＼⁠っぽん / いっぽん⁠￣ 一冊または一部の書物 | い⁠＼⁠っぽん 一つ 「たんす〜」<br>いっぽん⁠￣ 一冊の書物 | いっぽん⁠￣ / い⁠＼⁠っぽん 一冊の本 「謹んで〜を呈す」<br>い⁠＼⁠っぽん たしかに相手に勝ったと認められる技一つ 「お面〜」<br>いっぽん⁠￣ 他に依存することなく自立していると認められる存在 | いっぽん⁠￣ literary, one meaning (三省堂) |
+| モニター | モニター | **モ⁠＼⁠ニター** person who gives feedback on products, television programs, etc.; customer panel participant<br>**モ⁠＼⁠ニター / モニター⁠￣** (computer) monitor; display<br>Other: monitor (device, software or person); monitoring | モ⁠＼⁠ニター 「〜に意見を聞く」<br>モ⁠＼⁠ニター / モニター⁠￣ 「〜を見つめる」 | — | — | モニター⁠￣ / モ⁠＼⁠ニター 送信・録音などを調整・点検する装置<br>モ⁠＼⁠ニター 頼まれて、放送や記事の内容・商品などについて意見を述べる人<br>モニター⁠￣ ディスプレー | — |
+| 何だって | なんだって | **な⁠＼⁠んだって** why?; what for?; for what reason?<br>**なんだって⁠￣ / な⁠＼⁠んだって** anyone; anything<br>Other: what?!; what did you say?! | — | — | — | な⁠＼⁠んだって 「なんだと言って」の圧縮表現 「〜隠すんだ」<br>なんだって⁠￣ / な⁠＼⁠んだって 「なんであっても」の圧縮表現 「〜いいよ」 | — |
+| 虎 | とら | **とら⁠￣** tiger (Panthera tigris) / drunkard; drunk; sot | — | — | とら⁠￣ 猛獣の名 「〜になる」<br>と⁠＼⁠ら 「〜ねこ」 | — | とら⁠￣ slang/informal, one meaning (三省堂) |
+| バッテリー | バッテリー | **バッテリー⁠￣** battery<br>**バッ⁠＼⁠テリー** battery (pitcher and catcher) | バ⁠＼⁠ッテリー 「〜を組む」<br>バッテリー⁠￣ / バ⁠＼⁠ッテリー 「自動車の〜」 | — | バッテリー⁠￣ 蓄電池<br>バッ⁠＼⁠テリー 投手と捕手 | バ⁠＼⁠ッテリー ピッチャーとキャッチャーの組合せ<br>バッテリー⁠￣ 蓄電池 | — |
+| 年生 | ねんせい | nth-year student; nth-year pupil | — | — | ね⁠＼⁠んせい 学校に入学してからの年数で数えた生徒・学生 「一〜」<br>ねんせい⁠￣ 芽が出てから生長して枯れるまでのサイクル 「一〜」 | — | — |
+| アトラクション | アトラクション | attraction | — | アトラ⁠＼⁠クション 人を引き付けるもの<br>アトラクション⁠￣ 催事などで、人寄せのため余興として行われる出し物 | — | — | — |
+| クラブ | クラブ | **クラブ⁠￣** nightclub<br>**ク⁠＼⁠ラブ** sports club; team<br>Other: (golf) club / clubs (suit) ‖ club; fraternity; sorority; clubhouse | ク⁠＼⁠ラブ 「〜に所属する，〜のホステス」<br>クラブ⁠￣ 「〜で踊る」 | ク⁠＼⁠ラブ 政治・社交・文芸・スポーツ・娯楽などで、共通の目的をもつ人々によって組織された会<br>クラブ⁠￣ トランプで、三つ葉の模様 | ク⁠＼⁠ラブ 同じ目的を持つ人々の団体 「日本記者〜」<br>クラブ⁠￣ 若者がダンス音楽に合わせておどって楽しむ店 | ク⁠＼⁠ラブ 共通の目的を持った人びとの組織する団体<br>クラブ⁠￣ 音楽を流し、踊ることのできる飲食店 | — |
+| ヤンキー | ヤンキー | **ヤンキー⁠￣** (juvenile) delinquent<br>**ヤ⁠＼⁠ンキー** Yankee; Yank; American | — | — | ヤンキー⁠￣ 不良っぽい若者 「〜座り」<br>ヤ⁠＼⁠ンキー 典型的なアメリカ人 | — | — |
+| 巨人 | きょじん | **きょじん⁠￣** giant; great man<br>**きょ⁠＼⁠じん** Tokyo Giants (baseball team) | きょ⁠＼⁠じん 「プロ野球のチーム名」<br>きょじん⁠￣ 「近代絵画の〜」 | — | — | — | — |
+| 汚れ | よごれ | dirt; filth; stain; blot; spot | — | — | よごれ⁠￣ よごれたこと／所 「〜を落とす」<br>よ⁠＼⁠ごれ 下ネタなどで必死に笑わせようとする、つまらない芸人 | — | — |
+| 寝起き・寝起 | ねおき | **ね⁠＼⁠おき** lying down and getting up<br>**ねおき⁠￣** waking; getting up<br>Other: living (with); staying (with) | ね⁠＼⁠おき 「居間で〜する」<br>ねおき⁠￣ 「〜が悪い」 | — | ねおき⁠￣ noun · 朝、起きたばかりであること<br>ね⁠＼⁠おき noun | ねおき⁠￣ 眠っていた人が起きること 「〜が悪い」<br>ね⁠＼⁠おき 寝ることと起きること 「〜を共にする」 | — |
+| タップ | タップ | **タ⁠＼⁠ップ** tap dance<br>**タップ⁠￣** tap (electrical)<br>Other: tap; faucet / tap (on a touchscreen) | — | — | タップ⁠￣ noun · コンセントから電気を分けてとるための器具 「テーブル〜」<br>タ⁠＼⁠ップ noun · short for タップダンス 「〜をふむ」 | — | — |
+| 今の所 | いまのところ | at present; currently; so far; for now; for the time being | — | — | — | いまのところ⁠＼ / いまのところ⁠￣ 今の段階 「〜をもう一度読む」<br>いまのところ⁠￣ 今の段階で判断される様子 「〜無事だ」 | — |
+| コツ・骨 | こつ | **こつ⁠￣** knack; skill; trick; secret; know-how; the ropes; hang<br>**こつ⁠＼⁠** cremated remains (esp. the bones); ashes<br>Other: bone; skeleton | コツ⁠＼ 「〜を削る」<br>コツ⁠￣ 「〜をつかむ」 | — | — | こつ⁠＼ 死んだ人の ほね 「〜壺」<br>こつ⁠￣ 物事をうまくやる上で、外してはならない大事な点 「仕事の〜を吞み込む」 | — |
+| 親分 | おやぶん | boss; leader; kingpin; chief; head (e.g. of a crime syndicate) | — | お⁠＼⁠やぶん 侠客・ばくち打ちなどの仲間で、頭として頂く人 「〜子分の杯を交わす」<br>おやぶん⁠￣ 仮に親と決めて、頼りにする人 「伯母婿ながらそなたの〜」 | — | お⁠＼⁠やぶん 部下の生殺与奪の権を握る、グループ・閥などの長 「〜肌」<br>おやぶん⁠￣ 仮の親子関係の親 | — |
+| タグ | タグ | tag; label / game of tag / tag-team match / working together as a team | — | — | — | タ⁠＼⁠グ<br>タグ⁠￣ データの集まりや終りを示す記号 「〜付け」 | — |
+| 作 | さく | **さく⁠￣ / さ⁠＼⁠く** work (e.g. of art); piece; production<br>**さく⁠＼⁠** harvest; crop; yield; cultivation; tillage<br>Other: technique | さく⁠＼ 「作柄。ことしは稲の〜がよい」<br>さく⁠￣ / さ⁠＼⁠く 「円空の〜と伝えられている」 | — | — | さ⁠＼⁠く / さく⁠＼ 芸術作品として作った物 「左甚五郎の〜」<br>さく⁠￣ / さく⁠＼ 「作柄」の略 | — |
+| キャップ | キャップ | **キャップ⁠￣** cap (hat)<br>**キャ⁠＼⁠ップ** leader; chief; head; captain (of a team)<br>Other: cap (of a bottle, pen, etc.) | — | — | キャップ⁠￣ 運動するときなどにかぶる、つばのない／前にひさしのついた帽子<br>キャ⁠＼⁠ップ 責任者 | — | — |
+| 同期 | どうき | **ど⁠＼⁠うき** same year (of graduation, entering a company, etc.); contemporary; classmate<br>**どうき⁠￣** synchronization; synchronism<br>Other: same period; corresponding period | ど⁠＼⁠うき 「会社の〜」<br>どうき⁠￣ 「コンピューター」 | — | ど⁠＼⁠うき noun · 同じ時期 「〜生」<br>どうき⁠￣ noun · 複数の機械の動作／コンピューターのデータを連動させること 「〜信号」 | ど⁠＼⁠うき 同じ時期 「〜生」<br>どうき⁠￣ 二つ以上のものの動作が時間的にそろうこと | ど⁠＼⁠うき literary, one meaning (三省堂) |
+| リーダー | リーダー | **リ⁠＼⁠ーダー** leader<br>**リーダー⁠￣** leaders; dotted line; ellipsis<br>Other: reader (textbook) / reader (i.e. a person who reads) / microreader | — | — | — | リ⁠＼⁠ーダー その組織を正しく機能させ、より良い状態に保ち、また、ある目標を達成するなどのために選ばれたり 推挙されたり して、その任を果たすべく努める（と目される）指導者（指揮者） 「クラブ活動の〜」<br>リーダー⁠￣ 点線 「三点〜」 | — |
+| 化 | か | change to ...; becoming ...; making into ...; -ization; -ification | — | — | か⁠￣ なること 「機械〜」<br>か⁠＼ noun · 開化 「文明の〜」 | — | か⁠＼ literary, one meaning (三省堂) |
+| セカンド | セカンド | **セカンド⁠￣** second (in boxing, etc.); assistant / second (gear)<br>**セカンド⁠￣ / セ⁠＼⁠カンド** second base; second baseman<br>Other: second / second (time unit) | — | — | — | セカンド⁠￣ 〔ボクシング・決闘などの〕介添人<br>セカンド⁠￣ / セ⁠＼⁠カンド 〔野球で〕二塁 | — |
+| 賃貸 | ちんたい | leasing (out); renting out; hiring out; letting | — | — | — | ちんたい⁠￣ / ち⁠＼⁠んたい 「ちんがし」の意の漢語的表現 「〜価格」<br>ち⁠＼⁠んたい 「賃貸住宅」の略 | — |
+| 頂戴 | ちょうだい | **ちょうだい⁠￣** receiving; getting; accepting; being given / eating; drinking; having<br>Other: please (give me; do for me) | — | ちょうだい⁠￣ もらうこと、また、もらって飲食することをへりくだっていう語 「結構な品を〜いたしました」<br>ちょうだ⁠＼⁠い / ちょうだい⁠￣ | — | ちょうだい⁠￣ 人からもらった物を目の上まで差し上げ、頭を低く下げて敬意（感謝の気持）を表わすこと 「お目玉を〜する」<br>ちょうだ⁠＼⁠い / ちょうだい⁠￣ 親しい相手に対して何かを依頼する意を表わすのに用いる語 「このお菓子、もっと〜」 | — |
+| 振り・風 | ふり | **ふり⁠￣** swing; shake; sweep; wave; wag<br>**ふり⁠＼⁠** appearance; behaviour; behavior<br>Other: pretence; pretense; (false) show; pretending / (a customer) coming to restaurant, ryokan, etc. without a reservation or introduction / postures (of a dance) / lead in (to a joke, question, etc.); setup / unsewn part of a hanging sleeve on a traditional Japanese woman's garment / counter for swords, blades, etc. | ふり⁠￣ 「〜の客」<br>ふり⁠＼ 「寝た〜をする」 | — | ふり⁠￣ noun · ふること 「バットの〜がにぶい」<br>ふり⁠＼ noun · そのように見せかけること 「見ない〜をする」 | ふり⁠￣ 「振る」こと 「腕の〜」<br>ふり⁠＼ 様子 「他人の〜見て、我が〜直せ」<br>ふり⁠￣ / ふ⁠＼⁠り 予告が無いこと 「〜の客」 | ふり⁠＼ old-fashioned, one meaning (三省堂) |
+| 具 | ぐ | **ぐ⁠＼⁠** tool; means<br>**ぐ⁠￣** ingredients (added to soup, rice, etc.)<br>Other: counter for sets of armor, utensils, furniture, etc. | ぐ⁠＼ 「政争の〜になる」<br>ぐ⁠￣ 「〜を炒める」 | — | ぐ⁠＼ ある目的のための道具／手段 「政争の〜に供する」<br>ぐ⁠￣ 料理に刻んで入れる材料 「ちらしずしの〜」 | ぐ⁠＼ 何かをするために使う物 「政争の〜にする」<br>ぐ⁠￣ 汁や ちらしずし・五目めしなどに入れる魚・肉・野菜など | ぐ⁠＼ literary (三省堂) |
+| 世 | よ | **よ⁠＼⁠** world; society; public<br>**よ⁠＼ / よ⁠￣** reign; rule<br>Other: life; lifetime / age; era; period; epoch; generation / the times / world (of existence) | — | — | — | よ⁠＼ 人間が互いにかかわりを持って生活を営んでいる場 「〜を渡る」<br>よ⁠＼ / よ⁠￣ ある人（力）が支配する期間 「〜が〜ならば」<br>よ⁠＼ 三世のそれぞれ 「この〜」 | — |
+| トレーナー | トレーナー | **トレ⁠＼⁠ーナー** trainer (person who trains people or animals)<br>**トレーナー⁠￣** sweatshirt | トレ⁠＼⁠ーナー / トレーナー⁠￣ 「人。専門の〜をつける」<br>トレーナー⁠￣ / トレ⁠＼⁠ーナー 「服。〜を着る」 | — | トレ⁠＼⁠ーナー 練習の指導者 「ボイス〜」<br>トレーナー⁠￣ | トレ⁠＼⁠ーナー / トレーナー⁠￣ 練習の指導者<br>トレーナー⁠￣ 厚手のもめん地で作った、運動着 | — |
+| ダイヤ | ダイヤ | **ダ⁠＼⁠イヤ / ダイヤ⁠￣** diamond<br>**ダ⁠＼⁠イヤ** (railway) schedule; timetable<br>Other: diagram | — | — | — | ダ⁠＼⁠イヤ / ダイヤ⁠￣ 小粒や小さい塊で、価値あるものの称 「黒い〜」<br>ダイヤ⁠￣ / ダ⁠＼⁠イヤ 赤い菱形のしるし<br>ダ⁠＼⁠イヤ ダイヤグラムの略 「猛吹雪で〜が乱れる」 | — |
+| カッと | かっと | **か⁠＼⁠っと** flaring up; burning hotly; suddenly becoming bright<br>**かっと⁠￣** flying into a rage; losing one's cool<br>**かっと⁠￣ / か⁠＼⁠っと** opening suddenly and widely (e.g. eyes, mouth) | — | — | — | か⁠＼⁠っと 日差しや火の勢いが瞬間的に激しくなる様子 「〜照りつける太陽」<br>かっと⁠￣ 怒りにかられて思わず興奮する様子 「〜なって手を出す」<br>かっと⁠￣ / か⁠＼⁠っと 目や口などを一気に大きく開く様子 「〜目を見開いて森羅万象を追う」 | — |
+| 根 | ね | **ね⁠＼⁠** root (of a plant)<br>**ね⁠￣** one's true nature<br>Other: root (of a tooth, hair, etc.); center (of a pimple, etc.) / root (of all evil, etc.); source; origin; cause; basis / (fishing) reef | — | ね⁠＼ 維管束植物の基本器官の一 「植木の〜がつく」<br>ね⁠￣ 本来の性質 「〜は心のやさしい人だ」 | ね⁠＼ 植物の、地下にある部分で、植物を支え、また栄養分を地中からすいとり、たくわえるはたらきをするもの 「歯の〜」<br>ね⁠￣ 生まれつきの性質 「〜はおとなしい子だ」 | — | — |
+| 背・脊 | せ | **せ⁠￣ / せ⁠＼⁠** back<br>**せ⁠＼⁠** height; stature<br>Other: reverse; rear side; back (e.g. of a chair); spine (of a book) / ridge (of a mountain) | せ⁠＼ 「〜が高い」<br>せ⁠￣ / せ⁠＼ 「〜を向ける」 | せ⁠￣ / せ⁠＼ 動物の胸腹部の反対側で、両肩の間から腰のあたりまでの部分 「〜に負う」<br>せ⁠＼ 頭頂から足元までの長さ 「〜が高い」 | せ⁠￣ からだのうち、胴のうしろがわの部分 「山を〜にする／負う」<br>せ⁠＼ 立っているものの、高さ 「〜が高い」 | せ⁠￣ / せ⁠＼ せなか 「山を〜にする」<br>せ⁠＼ 立っているものの、高さ 「〜の順」 | せ⁠＼ literary, one meaning (三省堂) |
+| 学 | がく | **が⁠＼⁠く** learning; scholarship; study; erudition; knowledge; education<br>Other: study of ...; -ology; -ics | — | — | が⁠＼⁠く 学問 「〜にこころざす」<br>がく⁠￣ 知識 「〜がある」 | が⁠＼⁠く 学問 「〜の〜たる所以は…」<br>がく⁠￣ / が⁠＼⁠く 知識 「〜のある人」 | が⁠＼⁠く literary, one meaning (三省堂); がく⁠￣ slang/informal (三省堂) |
+| 船長 | せんちょう | **せ⁠＼⁠んちょう** ship's captain; skipper<br>**せんちょう⁠￣** length of a ship | せ⁠＼⁠んちょう 「船の責任者」<br>せんちょう⁠￣ 「船の長さ」 | せ⁠＼⁠んちょう 船舶の乗組員の長<br>せんちょう⁠￣ 船首から船尾までの長さ | せ⁠＼⁠んちょう 船のかしら<br>せんちょう⁠￣ 船首から船尾までの長さ | せ⁠＼⁠んちょう その船を船主から預かり、航海に関する一切の指揮をする人<br>せんちょう⁠￣ 船首から船尾までの長さ | せんちょう⁠￣ literary (三省堂) |
+| 抜き | ぬき | **ぬ⁠＼⁠き** leaving out; omitting; skipping; dispensing with<br>Other: (beating) in succession; in a row | — | ぬ⁠＼⁠き 取り除くこと 「堅苦しいあいさつは〜にする」<br>ぬき⁠￣ ドジョウなどの骨を取ること | — | — | — |
+| ハウス | ハウス | **ハ⁠＼⁠ウス** house<br>**ハウス⁠￣** house music<br>Other: greenhouse / go to your kennel (cage, bed, etc.)! | — | ハ⁠＼⁠ウス 家 「セカンド〜」<br>ハウス⁠￣ 「ビニールハウス」の略 「〜もののトマト」 | ハ⁠＼⁠ウス 家 「組み立て〜」<br>ハウス⁠￣ 「クラブ」でかかる、メロディーよりもリズムを強調したダンス音楽 | — | — |
+| 覚え | おぼえ | **おぼ⁠＼⁠え / おぼえ⁠＼⁠** memory; sense; experience<br>**おぼえ⁠＼ / おぼえ⁠￣ / おぼ⁠＼⁠え** favour; trust; confidence (of a superior)<br>Other: confidence in one's skill or ability / learning; acquisition (of a skill, etc.) / memo; note | — | — | — | おぼ⁠＼⁠え / おぼえ⁠＼ 経験した事や習得した事などを、忘れずに心に とどめたり 身につけたり しておくこと 「〜が早い」<br>おぼえ⁠＼ / おぼ⁠＼⁠え 「覚え書」の略 「たしか、あの時の〜が取っておいてあるはずだ」<br>おぼえ⁠＼ / おぼえ⁠￣ / おぼ⁠＼⁠え 上の人から思われること 「社長の〜がめでたい」 | — |
+| 度 | たび | time (three times, each time, etc.); times | たび⁠＼ 「見る〜に思い出す」<br>み⁠＼⁠る たび⁠＼⁠に | — | — | — | — |
+| 書 | しょ | **しょ⁠＼⁠** book; document<br>Other: calligraphy (esp. Chinese); penmanship / handwriting / letter; note | しょ⁠＼ 「書籍」<br>しょ⁠￣ / しょ⁠＼ 「筆跡」 | — | しょ⁠￣ noun · 文字 「親鸞の〜」<br>しょ⁠＼ noun · 本 「〜を読んで暮らす」 | しょ⁠＼ / しょ⁠￣ 文字を書いたもの 「良寛の〜」<br>しょ⁠＼ 文字の書き方 「〜を習う」 | しょ⁠￣ literary, one meaning (三省堂); しょ⁠＼ literary, one meaning (三省堂) |
+| メンツ | メンツ | **メ⁠＼⁠ンツ / メンツ⁠￣** face; honour; honor<br>**メンツ⁠￣** lineup (of players participating in a mahjong game) / attendees (e.g. at a meeting); members; participants<br>Other: meld | — | — | — | メ⁠＼⁠ンツ / メンツ⁠￣ 体面 「〜を立てる」<br>メンツ⁠￣ メンバー | — |
+| サークル | サークル | **サークル⁠￣** group with a common interest (e.g. students); club (e.g. company sports club); circle<br>Other: circle (shape) | サ⁠＼⁠ークル / サークル⁠￣ 「円形」<br>サークル⁠￣ / サ⁠＼⁠ークル 「大学で〜に所属する」 | — | サークル⁠￣ 同好会 「大学の〜」<br>サ⁠＼⁠ークル short for ベビーサークル | — | — |
+| 東海 | とうかい | **とうかい⁠￣** Tōkai region (of Honshu; incl. Aichi, Shizuoka, Mie and southern Gifu prefectures)<br>**と⁠＼⁠うかい** eastern sea<br>Other: East Sea (Korean name for the Sea of Japan) | — | と⁠＼⁠うかい 東の方の海<br>とうかい⁠￣ 東海地方 | — | — | — |
+| 気味 | きみ | **きみ⁠＼⁠** sensation; feeling<br>**きみ⁠＼ / き⁠＼⁠み** tendency; propensity | きみ⁠＼ 「〜が悪い」<br>きみ⁠＼ / き⁠＼⁠み 「慢心の〜」 | — | — | — | — |
+| ショット | ショット | **ショ⁠＼⁠ット** shot<br>**ショット⁠￣** shot (of a gun)<br>Other: shot; hit; strike / shooting (a basketball) / shot (of alcohol) | — | ショ⁠＼⁠ット 銃などを発砲すること<br>ショット⁠￣ 生きのままのアルコール飲料 「〜バー」 | — | — | — |
+| タブレット | タブレット | **タ⁠＼⁠ブレット / タブレ⁠＼⁠ット** tablet; pill<br>**タ⁠＼⁠ブレット** tablet; tablet computer<br>Other: tablet; (inscribed) slab / drawing tablet; graphics tablet | タ⁠＼⁠ブレット / タブレ⁠＼⁠ット 「錠剤」<br>タ⁠＼⁠ブレット 「コンピューター」 | — | — | — | — |
+| ガード | ガード | **ガ⁠＼⁠ード** guarding; guard<br>Other: railway bridge (over a road); (railroad) overpass; flyover; elevated railway; girder bridge | — | — | ガ⁠＼⁠ード noun · 護衛 「〜がかたい」<br>ガード⁠￣ noun · 後衛 | — | — |
+| ドリル | ドリル | **ド⁠＼⁠リル / ドリル⁠￣** drill bit; drill<br>**ド⁠＼⁠リル** drill (practice)<br>Other: drill (Mandrillus leucophaeus) | — | — | — | ド⁠＼⁠リル / ドリル⁠￣ 回転して穴をあける きり<br>ド⁠＼⁠リル / ドリル⁠￣ 鑿岩機<br>ド⁠＼⁠リル 繰り返してする練習 「漢字の〜」 | — |
+| プレイヤー | プレーヤー | player | プレ⁠＼⁠ーヤー 「人。野球の〜」<br>プレ⁠＼⁠ーヤー / プレーヤー⁠￣ 「機械。ＤＶＤの〜」 | — | — | プレ⁠＼⁠ーヤー / プレーヤー⁠￣ 「プレー」をする人<br>プレーヤー⁠￣ / プレ⁠＼⁠ーヤー 音楽プレーヤーの略 | — |
+| 何とも | なんとも | **な⁠＼⁠んとも** really; very; extremely; terribly; awfully<br>Other: (not) anything; (not) at all; (not) a bit | な⁠＼⁠んとも 「〜ユニークだ」<br>な⁠＼⁠んとも / なんとも⁠￣ 「〜言えない」<br>なんとも⁠￣ 「〜思わない」 | な⁠＼⁠んとも 言葉にいえないほど程度がはなはだしいさま 「〜あきれた話だ」<br>な⁠＼⁠んとも / なんとも⁠￣ どうという限定のないさま 「結果は〜言えない」<br>なんとも⁠￣ 問題にするほどでないさま 「悪口なんか〜思わない」 | — | なんとも⁠￣ 特に問題とするほどのことは何も無いと否定する様子 「ころんだが〜なかった」<br>なんとも⁠￣ / な⁠＼⁠んとも 適切な対処の方法が無いと否定する様子 「〜言えない心地よさ」<br>な⁠＼⁠んとも 予想を超えた事態に当面して、言葉では言い表わしようがないと驚き入る（あきれかえる）様子 「〜閉口した」 | — |
+| 陽気 | ようき | **ようき⁠￣** cheerful; jovial; merry; lively / weather; season<br>**よ⁠＼⁠うき** spirit of yang | ようき⁠￣ 「秋らしい〜，〜な人」<br>よ⁠＼⁠うき 「〜が発する」 | — | — | — | — |
+| ファイル | ファイル | **ファ⁠＼⁠イル** file (for holding papers)<br>**ファイル⁠￣** file (for holding papers)<br>Other: file (collection of documents); filing; keeping on file / file | — | — | — | ファ⁠＼⁠イル 書類ばさみ<br>ファイル⁠￣ 一つのプログラムや 一まとまりのデータなどを、ある記録媒体に記録したもの 「プログラム〜」 | — |
+| お座り・お坐り | おすわり | **おすわり⁠￣** sitting down; sitting up<br>**おす⁠＼⁠わり** sit! | おす⁠＼⁠わり 「犬の〜」<br>おすわり⁠￣ 「〜ください」 | — | おすわり⁠￣<br>おす⁠＼⁠わり 犬がしりを下げてじっとしていること | — | — |
+| 駒 | こま | **こ⁠＼⁠ま / こま⁠￣** piece (in shogi, chess, etc.)<br>**こま⁠￣** bridge (of a violin, etc.) | こ⁠＼⁠ま / こま⁠￣ 「将棋の〜」<br>こま⁠￣ 「三味線の〜」 | — | — | — | — |
+| レディース | レディース | **れでぃ（ー）す⁠￣** female bōsōzoku gang<br>Other: ladies' (fashion, etc.) | — | — | れ⁠＼⁠でぃーす 女性用の服 「〜入荷」<br>れでぃーす⁠￣ 女の暴走族 「〜の総長」 | — | slang/informal, one meaning (三省堂) |
+| 遠慮 | えんりょ | **えんりょ⁠￣** reserve; constraint; restraint; modesty; diffidence; hesitation; holding back; discretion; tact; thoughtfulness<br>**え⁠＼⁠んりょ** forethought; foresight<br>Other: declining; refraining | え⁠＼⁠んりょ 「〜をめぐらす」<br>えんりょ⁠￣ 「〜はいらない」 | — | えんりょ⁠￣ noun · ひかえること 「〜なく発言する」<br>え⁠＼⁠んりょ noun · 遠い先までを見通した考え 「深謀〜」 | えんりょ⁠￣ だれニ／なにヲ他人に対し、言葉や行動を控えめにすること 「先輩に〜して口を出さない」<br>え⁠＼⁠んりょ 遠い先ざきの事まで見通した考え 「深謀〜、-」 | え⁠＼⁠んりょ literary (三省堂) |
+| おしまい・御仕舞 | おしまい | **おしまい⁠￣** the end; closing; being done for<br>Other: that's it; that's enough; that's all | おし⁠＼⁠まい performing arts 「能」<br>おしまい⁠￣ 「終わり。〜にする」 | — | — | — | — |
+| 手入れ・手入 | ていれ | **ていれ⁠＼⁠** care; looking after; repair; maintenance; tending; trimming; grooming<br>**て⁠＼⁠いれ / ていれ⁠＼⁠** (police) raid; crackdown | — | — | — | ていれ⁠＼ 現状に手を加えて、よい状態に整えること 「庭の〜」<br>て⁠＼⁠いれ / ていれ⁠＼ 犯罪の捜査や犯人の検挙のために、警察官が現場に入りこむこと | — |
+| サーバー | サーバー | server / (cake) server / (water) dispenser / server (tennis, volleyball, etc.) | サ⁠＼⁠ーバー / サーバー⁠￣ 「〜で料理を取り分ける，ビールの〜」<br>サーバー⁠￣ / サ⁠＼⁠ーバー 「〜に保存する」 | — | サ⁠＼⁠ーバー サーブをする人 「サラダ〜」<br>サーバー⁠￣ ネットワークを通じてほかのコンピューターにサービスを提供するコンピューター 「ウェブ〜」 | サ⁠＼⁠ーバー / サーバー⁠￣ サーブをする側<br>サーバー⁠￣ / サ⁠＼⁠ーバー そのネットワークにおける管理や特定の仕事を受け持つコンピューターの称 「ファイル〜」 | さーばー⁠￣ slang/informal (三省堂) |
+| 乗馬 | じょうば | **じょうば⁠￣** horse riding; horseback riding; mounting a horse<br>**じょ⁠＼⁠うば** mount; riding horse; saddle horse; horse one is riding | — | — | — | じょうば⁠￣ 馬に乗ること 「颯爽たる〜姿」<br>じょ⁠＼⁠うば 乗る馬 | — |
+| 余・予・餘 | よ | I; me; (royal) we ‖ other; another; remaining; leftover / over; more than / I; me; (royal) we | よ⁠＼ 「一人称」<br>よ⁠＼ / よ⁠￣ 「〜の儀にあらず」 | — | — | — | — |
+| ピッチ | ピッチ | **ピ⁠＼⁠ッチ** pace; speed; rate<br>Other: pitch (distance between evenly spaced things, e.g. gear teeth); spacing; interval / pitch (of a sound) / pitch; pitching / stroke rate (in rowing) / pitch (in climbing); section between rest stops (in mountaineering) / pitch (from distilling petroleum, coal tar, etc.) / pitch (soccer, rugby, etc.); field / personal handy-phone system; PHS | — | — | — | ピ⁠＼⁠ッチ 一定時間内に繰り返す回数 「〜を上げる」<br>ピッチ⁠￣ 競技場 | — |
+| 中古 | ちゅうこ | **ちゅうこ⁠￣ / ちゅ⁠＼⁠うこ** used; second-hand; old<br>**ちゅ⁠＼⁠うこ** Middle Ages (in Japan esp. Heian period) | ちゅ⁠＼⁠うこ 「平安時代」<br>ちゅうこ⁠￣ / ちゅ⁠＼⁠うこ 「〜の車を買う」 | ちゅうこ⁠￣ 使って、やや古くなっていること 「〜のカメラ」<br>ちゅ⁠＼⁠うこ 主として日本文学史の時代区分で、平安時代のこと 「〜の物語文学」 | ちゅうこ⁠￣ 少し古いこと／もの 「〜品」<br>ちゅ⁠＼⁠うこ 平安時代 「〜中世和歌」 | ちゅ⁠＼⁠うこ 上古と近古との間<br>ちゅうこ⁠￣ / ちゅ⁠＼⁠うこ 「中古品」の略 | — |
+| 礼 | れい | **れい⁠￣** thanks; gratitude / reward; gift<br>**れ⁠＼⁠い** bow (i.e. bending of the body); bowing<br>Other: manners; etiquette / ceremony; ritual / key money | れ⁠＼⁠い 「敬礼。起立〜着席」<br>れい⁠￣ 「謝礼。友達に〜をする」 | れ⁠＼⁠い 社会秩序を保ち、人間関係を円滑に維持するために守るべき、社会生活上の規範 「〜にかなったやり方」<br>れい⁠￣ 謝意を表すこと 「本を借りた〜を言う」 | れ⁠＼⁠い 礼儀 「即位〜」<br>れい⁠￣ ありがたいと思う心をあらわすこと／お金や品物 「〜を言う」 | れ⁠＼⁠い その社会で慣習化されている、敬意表現の規範的形式 「〜を尽くす」<br>れい⁠￣ 感謝の気持を表わすこと 「〜を言う」 | — |
+| 手札 | てふだ | **て⁠＼⁠ふだ / てふだ⁠￣** one's hand<br>**てふだ⁠￣** wallet-sized (photo) | — | てふだ⁠￣ / て⁠＼⁠ふだ トランプや花札などのカードゲームで、各人が手に持っている札<br>て⁠＼⁠ふだ 名ふだ | — | て⁠＼⁠ふだ / てふだ⁠￣ 各自が手に持っている札 「〜を捨てる」<br>てふだ⁠￣ 「手札型」の略 | — |
+| 坊や | ぼうや | **ぼ⁠＼⁠うや** boy; son; child<br>Other: mere boy; stripling; greenhorn | — | — | ぼ⁠＼⁠うや 男の子を親しんで呼ぶことば 「〜、おいで」<br>ぼうや⁠￣ バンドボーイ | — | ぼうや⁠￣ slang/informal (三省堂) |
+| Dr・doctor・ドクター | ドクター | doctor | — | ド⁠＼⁠クター 医師<br>ドクター⁠￣ 博士; 「ドクターコース」の略 「〜を取得する」 | — | — | — |
+| 流し・流 | ながし | **ながし⁠＼⁠** sink (e.g. in a kitchen)<br>**な⁠＼⁠がし** cruising (e.g. taxi); strolling (entertainer, musician, etc.)<br>Other: washing area (in a Japanese-style bath) / back-washing service (in a public bath) / floating (something on water); setting adrift; washing away | な⁠＼⁠がし 「新内の〜，〜のタクシー」<br>ながし⁠＼ 「台所の〜」 | ながし⁠＼ 流すこと 「島〜」<br>な⁠＼⁠がし 銭湯で入浴客の背中などを洗うこと 「〜をとる」 | ながし⁠＼ 流すこと<br>な⁠＼⁠がし 客をもとめて、あたりを移動すること 「〜の芸人」 | ながし⁠＼ 流すこと<br>な⁠＼⁠がし 三助にからだを洗わせること 「〜を取る」 | な⁠＼⁠がし slang/informal, one meaning (三省堂) |
+| ブリッジ | ブリッジ | **ブリ⁠＼⁠ッジ** bridge (road, railway, ship, etc.)<br>**ブリッジ⁠￣** (contact) bridge<br>Other: Seven Bridge (Japanese rummy game) / bridge / bridge (of a pair of glasses) / bridge (in wrestling) / bridge (circuit) / (network) bridge / bridge / bridge (exercise) | — | ブリ⁠＼⁠ッジ 橋<br>ブリッジ⁠￣ ⇒架工歯 | — | — | — |
+| 定 | じょう | **じょ⁠＼⁠う / じょう⁠￣** certainty; reality; actuality<br>**じょ⁠＼⁠う** samadhi (state of intense concentration achieved through meditation)<br>Other: regular; permanent | — | — | — | じょ⁠＼⁠う / じょう⁠￣ 「その通り」の意の古語的表現 「案の〜」<br>じょ⁠＼⁠う 禅定 「〜に入る」 | — |
+| 本店 | ほんてん | **ほんてん⁠￣** head office; main office; main store; flagship store<br>**ほ⁠＼⁠んてん** this store; our store | ほ⁠＼⁠んてん 「この店」<br>ほんてん⁠￣ 「〜と支店」 | ほ⁠＼⁠んてん / ほんてん⁠￣ 営業の本拠となる店<br>ほ⁠＼⁠んてん この店 | ほんてん⁠￣ 事業の中心となる店 「〜所在地」<br>ほ⁠＼⁠んてん この店 | ほんてん⁠￣ 営業の中心となる店<br>ほ⁠＼⁠んてん この店 | ほ⁠＼⁠んてん literary (三省堂) |
+| 一品 | いっぴん | **い⁠＼⁠っぴん** dish; course<br>**いっぴん⁠￣** finest item<br>Other: item; article | いっぴん⁠￣ 「価値のある〜が」<br>い⁠＼⁠っぴん 「料理〜を注文する」<br>い⁠＼⁠っぴん / いっぴん⁠￣ 「おかずをもう〜作る」 | — | — | — | — |
+| 日中 | にっちゅう | **にっちゅう⁠￣** daytime; during the day<br>**に⁠＼⁠っちゅう** Japan and China; Japanese-Chinese; Sino-Japanese | — | — | にっちゅう⁠￣ 太陽の出ている間<br>に⁠＼⁠っちゅう 日本と中国 「〜貿易」 | — | — |
+| 一世 | いっせい | **い⁠＼⁠っせい** generation; lifetime<br>**いっせい⁠￣** the age; the day<br>Other: the first (e.g. Elizabeth I) / issei; first-generation Japanese (or Korean, etc.) | い⁠＼⁠っせい 「エリザベス〜」<br>いっせい⁠￣ 「〜をふうびする」 | いっせい⁠￣ 一生<br>い⁠＼⁠っせい 一人の君主・家長が国や家を治めている間 | い⁠＼⁠っせい 一生 「ジョージ〜」<br>いっせい⁠￣ 当時 | いっせい⁠￣ その人が生きていて活躍した時代 「〜の名人と仰がれる」<br>い⁠＼⁠っせい / いっせい⁠￣ 一代 「〜一元」<br>い⁠＼⁠っせい 同名の君主・教皇の中で最初に即位した人 「エリザベス〜」 | — |
+| 南部 | なんぶ | southern part; the south (of a region) | — | — | な⁠＼⁠んぶ 南の部分<br>なんぶ⁠￣ 青森県東部から岩手県中部に広がる地域 「〜せんべい」 | な⁠＼⁠んぶ その地域のうちで 南寄りの部分<br>なんぶ⁠￣ 盛岡地方 「〜鉄瓶」 | — |
+| 急ぎ | いそぎ | **いそぎ⁠＼⁠** haste; hurry; urgency; pressingness<br>**いそ⁠＼⁠ぎ** in a hurry; quickly; with haste | — | — | いそぎ⁠＼ noun · 急ぐこと 「〜の用」<br>いそ⁠＼⁠ぎ いそいで 「〜帰京した」 | いそぎ⁠￣ / いそぎ⁠＼ 急ぐこと 「〜の用」<br>いそぎ⁠￣ adverb · 切迫した事態に直面し、一刻を争って行動する様子 「事故発生の知らせを受けて〜帰国した」 | — |
+| インナー | インナー | **インナー⁠￣ / イ⁠＼⁠ンナー** underwear; undergarment; innerwear<br>Other: inner | — | — | — | インナー⁠￣ / イ⁠＼⁠ンナー インナーウエアの略<br>イ⁠＼⁠ンナー 両ウイングの内側に居て、攻撃を受け持つ二名の選手 | — |
 
-<sub>Source: 新明解 rule 22 (pp. 33–34) · names: kezi, “Family Names”</sub>
+### 20.3 Sound words
 
-### 16.3 Given names
+Usually head-high (⁠＼ after the first mora) as an adverb, and flat before だ, な, に or の. The table lists only words for which a dictionary says so. 181 words in all: the 10 most common are here, the other 171 are in the [second file](ACCENT-BY-USE.md#sound-words).
 
-| Type | Usual accent | Examples |
-|---|---|---|
-| 1–2 moras | Drop after the first mora | はな は＼な, そら そ＼ら |
-| From a verb | Flat | ひかる￣, まなぶ￣, まもる￣ |
-| From an adjective | Drop after the first mora | 清 き＼よし, 明 あ＼きら, 隆 た＼かし, 正 た＼だし |
-| From a flat or tail-high noun | Flat | めぐみ￣, ひかり￣, はじめ￣ |
-| Ends in 〜え, 〜お, 〜み, 〜へい, 〜さく | Flat | まさえ￣, かずお￣, ひとみ￣ |
-| Ends in 〜子, 〜香, 〜吾, 〜二, 〜次, 〜治, 〜太 | Drop after the first mora in 3-mora names | 花子 は＼なこ |
-| 3 or more moras + 子 | Drop right before 子 | さくらこ さくら＼こ |
-| 〜郎 | Varies | 太郎 た＼ろう, 一郎 いちろう varies |
-| Other names | Drop after the third mora from the end | — |
+| Word | Reading | Meaning | NHK | 大辞泉 | 三省堂 | 新明解 | Note |
+|---|---|---|---|---|---|---|---|
+| ごちゃごちゃ | ごちゃごちゃ | **ごちゃごちゃ⁠￣** messy; confused; chaotic; disorderly; mixed-up; jumbled up<br>**ご⁠＼⁠ちゃごちゃ** in a nagging manner; (complaining) about various things | ごちゃごちゃ⁠￣ 「〜になる」<br>ご⁠＼⁠ちゃごちゃ 「〜言う」 | ご⁠＼⁠ちゃごちゃ adverb 「注釈を〜書き込む」<br>ごちゃごちゃ⁠￣ with だ/な 「あれとこれとを〜に考えている」 | ご⁠＼⁠ちゃごちゃ adverb<br>ごちゃごちゃ⁠￣ with だ/な · 多くのものが入り乱れているようす 「部屋の中が〜だ」 | ご⁠＼⁠ちゃごちゃ adverb 「人形を〜並べてある」<br>ごちゃごちゃ⁠￣ with だ/な 「〜に散らかった部屋」 | — |
+| ぐちゃぐちゃ | ぐちゃぐちゃ | **ぐちゃぐちゃ⁠￣** pulpy; soppy<br>Other: sloppy; untidy; in a disarray; chaotic | ぐちゃぐちゃ⁠￣ 「ぬれて〜になった本」<br>ぐ⁠＼⁠ちゃぐちゃ 「〜文句を言う」 | ぐ⁠＼⁠ちゃぐちゃ adverb 「〜した雪どけ道」<br>ぐちゃぐちゃ⁠￣ with だ/な · 水気をたっぷり含んでやわらかくなったり形が崩れたりしているさま 「ぬれて〜になった新聞紙」 | ぐ⁠＼⁠ちゃぐちゃ adverb 「〜書く」<br>ぐちゃぐちゃ⁠￣ with だ/な · 水分でやわらかく／きたなくなったようす 「〜になったごはん」 | ぐ⁠＼⁠ちゃぐちゃ 口に入れた食べ物を、音を立てながら嚙み続ける様子<br>ぐちゃぐちゃ⁠￣ with だ/な · 水気を多く含んだため、形が崩れたり 本来の機能を果たせなくなったり する様子だ 「雨でグラウンドが〜だ」 | — |
+| ふわふわ | ふわふわ | **ふ⁠＼⁠わふわ** lightly (floating, drifting, etc.); buoyantly<br>**ふわふわ⁠￣** soft; fluffy; spongy<br>Other: unsteadily; flightily; fickly; frivolously | ふわふわ⁠￣ 「〜のケーキ」<br>ふ⁠＼⁠わふわ 「〜浮かぶ」 | ふ⁠＼⁠わふわ adverb 「カーテンが風に〜揺れる」<br>ふわふわ⁠￣ with だ/な 「〜な羽毛布団」 | ふ⁠＼⁠わふわ adverb<br>ふわふわ⁠￣ with だ/な · 軽くうかんでただようようす 「雲が〜うかんでいる」 | ふ⁠＼⁠わふわ adverb 「風船が〜飛んでいく」<br>ふわふわ⁠￣ with だ/な · 柔らかくふくらんでいて軽やかな様子だ 「〜のオムレツ」 | — |
+| もちもち | もちもち | springy (texture); doughy; elastic | もちもち⁠￣ 「〜の肌」<br>も⁠＼⁠ちもち 「〜したうどん」 | — | — | — | — |
+| ちゃんちゃん | ちゃんちゃん | **ちゃ⁠＼⁠んちゃん** regularly; promptly<br>Other: sound of clashing swords / Manchu queue / padded sleeveless kimono jacket; Japanese vest (often for children) | — | — | — | ちゃんちゃ⁠＼⁠ん 「おしまい」の意の幼児語 「〜にする」<br>ちゃ⁠＼⁠んちゃん adverb · なすべきことを一つひとつ てきぱきと処理していく様子 | — |
+| ぼちぼち | ぼちぼち | **ぼ⁠＼⁠ちぼち** soon; shortly<br>**ぼちぼ⁠＼⁠ち** not bad; passable; so-so<br>Other: leisurely; slowly; gradually; steadily; little by little / here and there; scattered; dotted | — | ぼ⁠＼⁠ちぼち adverb 「〜出かけよう」<br>ぼちぼち⁠￣ noun 「背中に〜がある」 | ぼ⁠＼⁠ちぼち adverb 「このへんで〜身をかためたい」<br>ぼちぼ⁠＼⁠ち adverb 「『もうかりまっか？』『〜でんな』」<br>ぼちぼち⁠￣ noun · 散らばっている小さな点 「赤い〜がある虫」 | — | — |
+| もやもや | もやもや | hazy; misty; foggy; murky; fuzzy / hazy feeling; uncertain feeling; feeling gloomy; feeling depressed; pent-up feelings; ill feeling | もやもや⁠￣ 「〜が晴れる」<br>も⁠＼⁠やもや 「心が〜する」 | も⁠＼⁠やもや adverb 「湯気で〜している浴室」<br>もやもや⁠￣ noun · わだかまりがあって心がさっぱりしないこと 「胸の〜を晴らす」 | も⁠＼⁠やもや adverb 「〜してよく見えない」<br>もやもや⁠￣ noun · すっきりと解決しない状態 「〜が残る」 | も⁠＼⁠やもや adverb 「〜した空気」<br>もやもや⁠￣ 「党内に〜がある」 | — |
+| ラブラブ | ラブラブ | lovey-dovey; head-over-heels in love | — | — | ラブラブ⁠￣ noun, with だ/な<br>ラ⁠＼⁠ブラブ 恋人どうしがなかよくするようす／こと 「彼氏と〜だね」 | — | ら⁠＼⁠ぶらぶ slang/informal (三省堂) |
+| ぶらぶら | ぶらぶら | **ぶらぶら⁠￣** dangling; swaying; swinging<br>**ぶ⁠＼⁠らぶら** (walking) leisurely; aimlessly; strolling; wandering; rambling<br>Other: idly; lazily; leisurely; aimlessly | ぶらぶら⁠￣ 「金具が〜になる」<br>ぶ⁠＼⁠らぶら 「町を〜する」 | ぶ⁠＼⁠らぶら adverb 「両手を〜させる」<br>ぶらぶら⁠￣ with だ/な 「切れて〜な電線」 | — | ぶ⁠＼⁠らぶら adverb 「通りを〜する」<br>ぶらぶら⁠￣ with だ/な 「手が麻痺して〜になる」 | — |
+| ぎりぎり | ぎりぎり | **ぎ⁠＼⁠りぎり** grinding (sound); grating; gnashing<br>**ぎりぎり⁠￣** just barely; only just; at the very limit; at the last moment<br>Other: forcefully; strongly; with effort; (binding) tightly | ぎ⁠＼⁠りぎり 「〜締めつける」<br>ぎりぎり⁠￣ 「〜で間に合う」 | — | ぎりぎり⁠￣ noun · 頭のつむじ<br>ぎ⁠＼⁠りぎり adverb · 歯をくいしばるようす | ぎりぎり⁠￣ それが許される限界で、それを越えることは認められない様子 「容認出来る〜の線」<br>ぎりぎり⁠￣ / ぎりぎり⁠＼ 頭のつむじ<br>ぎ⁠＼⁠りぎり adverb · 強く歯をくいしばる様子 | ぎりぎり⁠￣ slang/informal (三省堂) |
 
-<sub>Source: 新明解 rules 23–26 (pp. 34–38) · kezi, “Given Names”</sub>
+### 20.4 Alone, after another word, or as an ending
 
-### 16.4 Full names
+One accent alone, another after a modifier (この, 〜の) or as an ending. 71 words in all: the 43 most common are here, the other 28 are in the [second file](ACCENT-BY-USE.md#alone-after-another-word-or-as-an-ending).
 
-The family name and given name are said as two phrases, or run together.
+| Word | Reading | Meaning | NHK | 大辞泉 | 三省堂 | 新明解 | Note |
+|---|---|---|---|---|---|---|---|
+| 人・他人 | ひと | person; someone; somebody / human beings; mankind; man; people; humans / human (Homo sapiens) / (other) people; others / character; personality; nature / capable person; competent person; suitable person; right person / adult; grown-up / I; me; one ‖ another person; other people; others | ひと⁠￣ 「〜を呼ぶ」<br>ひと⁠＼ after a modifier | — | ひと⁠￣ noun · いちばん知能の発達した動物<br>ひと⁠＼ after a modifier<br>この⁠＼⁠ひと, その⁠＼⁠ひと after この or その | ひと⁠￣ 直立二足歩行をする霊長類種<br>ひと⁠￣ / ひと⁠＼ 社会を構成している人 「田中という〜」 | — |
+| 好き | すき | **すき⁠＼⁠** liking; being fond of; to one's liking; to one's taste; preferred; favourite<br>Other: liking (romantically); being in love with; beloved / faddism; eccentricity / as one likes; as it suits one / lecherous; lustful; salacious | — | — | すき⁠＼ with だ/な · 心が引きつけられるようす 「〜な食べ物」<br>ずき⁠￣ suffix · それをよろこぶ性質 「外出〜」 | — | — |
+| 前 | まえ | **ま⁠＼⁠え** in front (of); before (e.g. a building) / before; earlier; previously; prior; ago; (minutes) to (the hour) / (the) front; frontal part; fore; head (e.g. of a line) / forward; ahead<br>Other: (in the) presence (of); in front (of someone) / previous (e.g. page); prior (e.g. engagement); first (e.g. half); former (e.g. example) / portion; helping / front (of one's body or clothing); breast (of a coat, kimono, etc.) / privates; private parts / criminal record; previous conviction; (a) prior | — | ま⁠＼⁠え noun ·<br>まえ⁠￣ suffix · 名詞や動詞の連用形などに付いて、それに相当する分量や部分などを表す 「五人〜」 | — | — | — |
+| 上 | うえ | above; over; up / top; summit; upper part; head (e.g. of a staircase) / surface; on (top of) / the above (in a piece of writing); earlier part / superior; better; higher (position, rank, etc.); upper (class) / elder; older; senior / with respect to ...; in terms of; as far as ... is concerned; when (e.g. drunk) / besides ...; in addition to ...; on top of ...; as well as ... / after ...; upon ...; on ...; with (e.g. full awareness); as a result of ... / since ...; now that ...; because ... / honorable; venerable; dear | うえ⁠￣ 「〜を向く」<br>うえ⁠＼ after a modifier | うえ⁠￣ 「立体的に見て、高い所」<br>うえ⁠＼ after 〜の / before に | うえ⁠￣ noun · 位置が高いこと／ところ／がわ 「地図では北が〜になる」<br>うえ⁠＼ after a modifier | うえ⁠￣ / うえ⁠＼ 高いこと 「玄関から〜へ上がる」<br>うえ⁠＼ after a modifier | — |
+| 下 | した | below; down; under; younger (e.g. daughter) / bottom / beneath; underneath / just after; right after / inferiority; one's inferior (i.e. one's junior) / trade-in / preliminary; preparatory | した⁠￣ without a modifier<br>した⁠＼ / した⁠￣ after a modifier | した⁠￣ 「木の〜で休む」<br>した⁠＼ after 〜の / before に | した⁠￣ noun · 位置が低いこと／ところ／がわ 「文字の〜に赤線を引く」<br>した⁠＼ after a modifier 「〜打ち合わせ」 | した⁠￣ / した⁠＼ 低いこと 「二階は子供部屋、〜は居間」<br>した⁠￣ without a modifier<br>した⁠＼ / した⁠￣ after a modifier | — |
+| 日・陽 | ひ | **ひ⁠￣** sun; sunshine; sunlight<br>Other: day; days / (the) day; daytime; daylight / date; deadline / (past) days; time (e.g. of one's childhood) / case (esp. unfortunate); event ‖ sun; sunshine; sunlight | ひ⁠￣ 「〜がたつ，〜が昇る」<br>ひ⁠＼ after a modifier | — | ひ⁠￣ noun · 太陽 「〜が出る」<br>ひ⁠＼ after a modifier | ひ⁠￣ 太陽 「〜が出る」<br>ひ⁠＼ in 〜の日 | — |
+| 系 | けい | **けい⁠￣** system; lineage; group<br>**け⁠＼⁠い** corollary<br>Other: system (range of strata that correspond to a particular time period) / (taxonomical) series / -type; -ish | — | — | け⁠＼⁠い noun · 一つの定理から理論的に推理できる、別の定理<br>けい⁠￣ suffix · 系統 「左派〜」 | — | けい⁠￣ slang/informal, one meaning (三省堂) |
+| 内・家 | うち | **うち⁠￣ / うち⁠＼⁠** inside; within<br>Other: while (e.g. one is young); during; within (e.g. a day); in the course of / among; amongst; (out) of; between / in (secret, chaos, poverty, etc.); amidst; with (e.g. success) / within oneself; one's feelings; inner thoughts / we; our company; our organization / one's home; one's family / my spouse; my husband; my wife / signed on behalf of (husband's name) by his wife / I; me ‖ one's house; one's home; one's family; one's household / house | うち⁠￣ 「〜に帰る」<br>うち⁠＼ after a modifier | うち⁠￣ / うち⁠＼ ある一定の区域・範囲の中<br>う⁠＼⁠ち pronoun · 一人称の人代名詞 「〜は嫌やわ」 | うち⁠￣ いえ 「〜においでよ」<br>うち⁠＼ after a modifier | うち⁠￣ 何かで区切られた中 「寒いから〜で遊ぶ」<br>うち⁠＼ after a modifier<br>う⁠＼⁠ち pronoun · わたし | うち⁠￣ slang/informal, one meaning (三省堂) |
+| 中 | ちゅう | **ちゅ⁠＼⁠う** medium (size); average (grade, level, etc.); middle<br>**ちゅう⁠￣** in; within; out of (e.g. ten people); among<br>Other: during; while; in (the course of); within (a period); throughout / currently (doing); in the process of; in the middle of; under (e.g. construction, investigation) / middle way; moderation / second volume (of three) / junior high school; middle school / China | — | ちゅ⁠＼⁠う noun · 物の大きさが、大と小との間であること 「〜サイズの衣服」<br>～ちゅう⁠￣ suffix · 名詞に付く | ちゅ⁠＼⁠う noun · まんなか 「大〜小」<br>ちゅう⁠￣ suffix · なか 「血液〜」 | — | ちゅ⁠＼⁠う literary, one meaning (三省堂) |
+| 始め | はじめ | **はじめ⁠￣** beginning; start; outset; opening<br>Other: first (in line, etc.) / origin / such as ...; not to mention ... | — | — | はじめ⁠￣ noun · ものごとを、これからしようというとき 「郵便の〜」<br>は⁠＼⁠じめ suffix · そのことを始めるとき／こと 「商売〜の日」 | — | — |
+| 心 | こころ | **ここ⁠＼⁠ろ** mind; heart; spirit<br>Other: the meaning of a phrase (riddle, etc.) | — | — | ここ⁠＼⁠ろ noun · 人間の中にあって、喜び・怒り・悲しみや、感動、相手への思いやりなどを生み出すおおもとと考えられるもの 「〜が残る」<br>ご⁠＼⁠ころ suffix · 絵・歌などについての心得 「歌〜」 | — | — |
+| 相当 | そうとう | **そうとう⁠￣** corresponding to (in meaning, function, etc.); being equivalent to<br>Other: appropriate; suitable; befitting; proportionate / to be proportionate to; to be in keeping with; to be deserving of; to be worthy of / considerable; substantial / considerably; rather; quite; fairly; pretty | — | — | そうとう⁠￣ noun · あてはまること 「自衛隊の一佐は陸軍の大佐に〜する」<br>そ⁠＼⁠うとう suffix · …ぐらい 「五千円〜の品」 | — | — |
+| 辛い | つらい | **つらい⁠￣** painful; bitter; heart-breaking; difficult (emotionally)<br>**づら⁠＼⁠い** tough; difficult; hard (usu. of situations)<br>Other: cruel; harsh; cold | — | — | つらい⁠￣ 経験／見聞きすることにたえられない気持ち／ようすだ 「〜別れ」<br>づら⁠＼⁠い suffix · …するのがつらい 「居〜」 | — | — |
+| 思い・想い | おもい | **おも⁠＼⁠い** thought<br>Other: imagination; mind; heart / desire; wish; hope; expectation / love; affection / feelings; emotion; sentiment; experience | — | — | おも⁠＼⁠い noun · 思うこと 「〜にふける」<br>お⁠＼⁠もい suffix · …を思いやること／人 「お母さん〜のむすめ」 | — | — |
+| 嫌い | きらい | **きらい⁠￣** disliking; hating; detesting<br>Other: tendency; smack (of); touch (of) / distinction; discrimination | — | — | きらい⁠￣ with だ/な · 好きでなくて、心が受けつけないようす 「勉強は〜だ」<br>ぎ⁠＼⁠らい suffix · …を嫌う性質 「勉強〜」 | — | — |
+| 当たり | あたり | hit / success / guess; prediction / affability; friendliness / sensation; touch / bruise (on fruit) / atari; situation in which a stone or chain of stones may be captured on the next move / bite (of a fish on a hook); strike / per; each | — | — | あたり⁠￣ noun · 当たること 「火の〜がやわらかいなべ」<br>あ⁠＼⁠たり suffix · …を単位とすること 「一日〜一万円の日当」 | — | — |
+| 国・故郷 | くに | country; state / region / national government; central government / home (i.e. hometown, home country) | — | — | くに⁠￣ noun · 国家 「日本の〜」<br>くに⁠＼ after a modifier | — | — |
+| 階 | かい | **か⁠＼⁠い** stairs<br>**かい⁠￣** counter for storeys and floors of a building<br>Other: storey; story; floor / stage (in chronostratigraphy) | — | か⁠＼⁠い noun · 上がり段<br>かい⁠￣ suffix · 助数詞 | — | — | — |
+| 祭り | まつり | **まつり⁠￣** festival; feast; matsuri<br>Other: harassment by an Internet pitchfork mob; online shaming; flaming / galore (as in "goals galore"); frenzy; mania | — | — | まつり⁠￣ noun · 祭ること 「祖先の〜を絶やさない」<br>ま⁠＼⁠つり suffix · 品物などを多くそろえた、特別企画 「ジーンズ〜」 | — | — |
+| 余り | あまり | **あまり⁠＼⁠** remainder; remnant; rest; balance; surplus; remains (of a meal); leftovers<br>**あまり⁠￣** too much; excessively; overly<br>Other: (not) very; (not) much / extreme; great; severe; tremendous; terrible / not very good; so-so; mediocre / more than; over | あ⁠＼⁠まり 「程度。１０個〜」<br>あまり⁠＼ 「残り。〜は１０個」 | あまり⁠＼ noun · 使ったり処理したりしたあとになお残ったもの 「〜の布切れ」<br>あまり⁠￣ adverb · 度を越しているさま 「〜勉強するとからだを壊すよ」<br>あ⁠＼⁠まり suffix · 数量を表す語に付いて、それよりも少し多い意を表す 「百名〜の従業員」 | あまり⁠＼ noun · 一定の数／量以上にあること 「プリントの〜がある」<br>あ⁠＼⁠まり noun · …程度が大きすぎて 「感激の〜、泣き出した」<br>あまり⁠￣ adverb · ふつうの程度を大きくこえているようす | あまり⁠＼ 余ること 「〜が出る」<br>あまり⁠￣ / あ⁠＼⁠まり その気持や感情が高ぶって抑えることが出来ない状態になって、の意を表わす 「恐怖の〜その場に釘付けになってしまった」<br>あまり⁠￣ adverb · 普通だと思われる程度をはるかに超えている様子 「〜勉強し過ぎると体をこわす」 | — |
+| 付き・附き | つき | **づき⁠￣** attached to<br>**つき⁠＼⁠** impression; appearance<br>Other: furnished with; including / luck / sociality / under; assistant (e.g. to a manager) / soup base | — | — | つき⁠＼ noun · つくこと 「顔〜」<br>づき⁠￣ suffix · 付属していること 「部屋〜の親方」 | — | — |
+| 作り | つくり | making; producing; manufacturing; building; construction; make; structure / appearance (attire, make-up, etc.) / build; physique / sashimi / forced (smile, etc.) | — | — | つくり⁠＼ noun · 作ること 「家の〜」<br>つ⁠＼⁠くり suffix · 作ること 「野菜作り」 | — | — |
+| 丼 | どんぶり | **どんぶり⁠￣** porcelain bowl<br>**ど⁠＼⁠んぶり** donburi; bowl of meat, fish, etc. served over rice<br>Other: front pocket in a haragake | — | — | どんぶり⁠￣ noun · 深くて厚い、陶器の大形食器<br>ど⁠＼⁠んぶり suffix 「親子〜」 | — | — |
+| 鉄 | てつ | **てつ⁠￣** iron (Fe)<br>**て⁠＼⁠つ** railway<br>Other: steel / iron (will, discipline, lady, etc.) / railway enthusiast | — | — | てつ⁠￣ noun · かたくて重い、黒ずんだ色の金属 「〜の意志」<br>て⁠＼⁠つ noun, suffix 「地下〜」 | — | て⁠＼⁠つ slang/informal (三省堂) |
+| 警察 | けいさつ | **けいさつ⁠￣** police<br>**け⁠＼⁠いさつ** self-appointed enforcer (of a rule, standard, etc.); busybody; vigilante; gatekeeper<br>Other: police officer / police station | — | — | けいさつ⁠￣ noun · 社会の安全を守り、法令違反を取りしまる、公的な機関 「〜官」<br>け⁠＼⁠いさつ suffix · 特定のことを細かく点検して、何かというと批判する人 「マナー〜」 | — | けいさつ⁠￣ slang/informal, one meaning (三省堂); け⁠＼⁠いさつ slang/informal (三省堂) |
+| 版 | はん | **ばん⁠￣** edition; version; printing; impression; implementation (of software)<br>**は⁠＼⁠ん** plate; block; cast<br>Other: counter for editions of a publication | — | — | は⁠＼⁠ん noun · 印刷用のインクを塗ればすぐ印刷ができるように、活字や写真などを整えたもの 「活字を〜に組む」<br>ばん⁠￣ suffix · 出版 「豪華〜」 | — | — |
+| 劇場 | げきじょう | theatre; theater; playhouse | — | — | げきじょう⁠￣ noun · 劇・映画を見せるための建物 「国立〜」<br>げ⁠＼⁠きじょう suffix · 劇・映画・ドラマなどの放送枠の名前 「洋画〜」 | — | — |
+| 産 | さん | **さ⁠＼⁠ん** native (of)<br>**さん⁠￣** (giving) birth; childbirth; delivery<br>Other: product of; produced in; -grown; -bred / assets; property; fortune | さ⁠＼⁠ん 「甲州の〜」<br>さん⁠￣ 「出産。〜が軽い」 | — | さ⁠＼⁠ん noun 「九州の〜」<br>さん⁠￣ suffix · 生産されたこと／もの 「魚沼〜のコシヒカリ」 | さん⁠￣ 子を生むこと 「お〜が軽い」<br>さ⁠＼⁠ん 出生地 「九州の〜」 | — |
+| 計 | けい | **け⁠＼⁠い** plan<br>**けい⁠￣** meter; measuring device<br>Other: (in) total; total (of) | — | — | け⁠＼⁠い noun · 計画 「百年の〜」<br>けい⁠￣ suffix · 分量・はやさ・程度などをはかる器具 「体重〜」 | — | け⁠＼⁠い literary, one meaning (三省堂) |
+| 仕様 | しよう | **しよう⁠￣** (technical) specification<br>Other: way; method; means; resource; remedy | — | — | しよう⁠￣ noun · 機械・器具・コンピュータープログラムなどの、方式や性能など 「新型テレビの〜」<br>し⁠＼⁠よう suffix · …と同じように作っていること 「現地〜の味」 | — | — |
+| 向き | むき | **む⁠＼⁠き** direction; orientation; aspect; exposure<br>Other: suited to; suitable for; designed for / tendency; inclination / nature (of a request or desire) / person | — | — | む⁠＼⁠き noun · 方向 「風の〜」<br>むき⁠￣ suffix · …のほうを向くこと 「南〜の部屋」 | — | — |
+| 仕込み | しこみ | **しこみ⁠￣** training; education; upbringing<br>Other: stocking up; laying in / preparation (e.g. ingredients) / girl studying to become a geisha | — | — | しこみ⁠￣ noun · しこむこと 「きびしい〜」<br>じ⁠＼⁠こみ suffix · その場所／やり方でしこんだこと 「本場〜の語学力」 | — | — |
+| 扱い | あつかい | **あつかい⁠￣** treatment; service; dealing (with); handling; management<br>Other: handling (of a machine, tool, etc.); operation; use / treating as; treating like | — | — | あつかい⁠￣ noun · あつかうこと 「人からひどい〜を受ける」<br>あ⁠＼⁠つかい suffix · …をあつかうこと 「客〜になれている」 | — | — |
+| 活 | かつ | **か⁠＼⁠つ** living; life<br>**かつ⁠￣** action; activity<br>Other: judo art of resuscitation | — | — | か⁠＼⁠つ noun · 生きること／方法 「死中に〜を求める」<br>かつ⁠￣ suffix · ある目的のために行動すること 「美〜」 | — | か⁠＼⁠つ literary, one meaning (三省堂) |
+| 銀座 | ぎんざ | **ぎんざ⁠￣** Ginza (district in Tokyo)<br>**ぎ⁠＼⁠んざ** busy shopping district; bustling location | — | — | ぎんざ⁠￣ noun · 東京都中央区にある目ぬき通り<br>ぎ⁠＼⁠んざ suffix · その町の、中心となる商店街に使われる呼び名 「熱海〜」 | — | — |
+| 惚け・呆け | ぼけ | fool; idiot / dotage; senility; dementia / touched in the head (from); out of it (from); feeling sluggish (from); not yet up to par (after) / funny man (of a comedy duo) | — | — | ぼけ⁠＼ noun · ぼけること 「時差〜」<br>ぼけ⁠￣ suffix · …に身をおきすぎて、危機感のないこと 「平和〜」 | — | ぼけ⁠＼ slang/informal, one meaning (三省堂) |
+| 加減 | かげん | **かげん⁠￣** adjustment; moderation; regulation / addition and subtraction<br>**か⁠＼⁠げん** degree; extent; amount; balance; state; condition<br>Other: (health) condition; state of health / slight sign of ...; slight state of ... / just right for ... | — | — | かげん⁠￣ noun · 加えることと減らすこと 「ねじのしめ方を〜する」<br>か⁠＼⁠げん suffix · ぐあいのよしあし 「糸の張り〜で」 | — | — |
+| 盛り | さかり | **さかり⁠￣ / ざ⁠＼⁠かり** height (e.g. of summer); peak (e.g. of cherry blossom season); (in) season; full bloom; full swing (of a party, etc.)<br>Other: prime (of one's life); (one's) best days; bloom / (being in) heat; rut | — | — | さかり⁠￣ noun · さかえていること／とき 「花の〜」<br>ざ⁠＼⁠かり suffix · いちばんさかんなこと 「花〜」 | — | — |
+| 育ち | そだち | **そだち⁠＼⁠** growth; breeding<br>**そ⁠＼⁠だち** growing up (in, as); upbringing | — | — | そだち⁠＼ noun · そだつこと 「さかなの〜がいい」<br>そ⁠＼⁠だち suffix · …でそだったこと 「温室〜」 | — | — |
+| 漬け | づけ | **づけ⁠￣** pickled (something) / pickled in (something); preserved in; dipped in<br>Other: overreliance on (e.g. medication); excessive use of; addiction to; immersion in; intense involvement in | — | — | づけ⁠＼ noun · マグロの赤身などをしょうゆにつけたもの 「〜サーモン」<br>づけ⁠￣ suffix · つけること 「みそ〜」 | — | — |
+| 日和 | ひより | **ひより⁠￣** weather; climatic conditions<br>**び⁠＼⁠より** fine weather; clear day<br>Other: situation; state of affairs / sea conditions; good day for sailing | — | — | ひより⁠￣ noun · 天気 「〜が定まる」<br>び⁠＼⁠より suffix · …にふさわしい、いい天気 「行楽〜」 | — | — |
+| 教 | きょう | -ism (religion) | — | — | きょう⁠￣ suffix · おしえ 「天理〜」<br>きょ⁠＼⁠う noun · 教育学部 | — | — |
+| 知らず | しらず | not having; unaffected by / aside; I don't know about ... | — | — | しらず⁠￣ adverb · 知らない 「余人は〜」<br>し⁠＼⁠らず suffix · 知らないようす／人 「世間〜」 | — | しらず⁠￣ literary, one meaning (三省堂) |
 
-| Family name | What happens | Example |
-|---|---|---|
-| Flat | The two usually join into one phrase | 中村雅之 なかむらまさ＼ゆき |
-| Accented | Usually two phrases | 山崎昌子 やま＼ざき・ま＼さこ |
+### 20.5 Other differences in use
 
-<sub>Source: Vance §7.6 (pp. 183–184) · 新明解 rule 27 (pp. 39–40)</sub>
+Pronoun or interjection, prefix or noun, one fixed phrase, and so on. 40 words in all: the 15 most common are here, the other 25 are in the [second file](ACCENT-BY-USE.md#other-differences-in-use).
 
-### 16.5 Titles, companies and short names
+| Word | Reading | Meaning | NHK | 大辞泉 | 三省堂 | 新明解 | Note |
+|---|---|---|---|---|---|---|---|
+| 何 | なに | **な⁠＼⁠に** what<br>**なに⁠￣** you-know-what; that thing<br>Other: whatsit; whachamacallit; what's-his-name; what's-her-name / penis; (one's) thing; dick / (not) at all; (not) in the slightest / what?; huh? / hey!; come on! / oh, no (it's fine); why (it's nothing); oh (certainly not) | な⁠＼⁠に 「人間とは〜か，〜をぼんやりしているんだ」<br>なに⁠￣ 「うちの〜が言うには」 | — | な⁠＼⁠に pronoun · わからなくて、はっきりさせたいものごとをさすことば 「〜を言ってもむだだ」<br>なに⁠￣ noun · 名前のわからないとき、また、思い出せないときに使うことば 「〜を取ってくれ」 | な⁠＼⁠に 対象として取り上げる事物・事象・事柄などについて、その名称や実体が分からない（はっきりと特定できない）ことを表わす 「愛とは〜か」<br>なに⁠￣ / な⁠＼⁠に 聞き手との間に了解は行なわれているが、はっきりそれと言えない（言わない）ものを指す 「例の〜を頼む」<br>な⁠＼⁠に / なに⁠￣ interjection · 意外なことを聞かされて、それが事実なのか念を押して確かめようとする気持を表わす 「〜、あしたやるのですか」 | なに⁠￣ spoken, one meaning (三省堂) |
+| 何 | なん | **な⁠＼⁠ん** what<br>**なん⁠￣** many; a lot of<br>Other: how many / several; a few; some | — | — | な⁠＼⁠ん pronoun 「なに」の変化 「これは〜ですか」<br>なん⁠￣ noun · 述語をぼかして言うときのことば 「〜人もやってきた」 | — | なん⁠￣ spoken, one meaning (三省堂) |
+| 結構 | けっこう | **け⁠＼⁠っこう** splendid; nice; wonderful; delightful; lovely; excellent; fine<br>Other: sufficient; satisfactory; enough; fine; all right; OK / not needing (any more of something); (already) having enough; fine (as in "I'm fine"); no, thank you / rather; quite; fairly; pretty; surprisingly; quite a bit; fairly well / structure; construction; framework; architecture | — | けっこう⁠￣ noun · 全体の構造や組み立てを考えること 「布置〜」<br>け⁠＼⁠っこう with だ/な · すぐれていて欠点がないさま 「〜な眺め」 | け⁠＼⁠っこう with だ/な · たいへんいいようす 「この品で〜です」<br>けっこう⁠￣ noun · 作り方 「壮大な〜の寺院」 | けっこう⁠￣ 建物などについて、全体の構成をどうするか、どこをどのように強調するかなどの、全体の組立て（についての計画） 「〜に趣向を凝らす」<br>け⁠＼⁠っこう with だ/な · 非難すべき点は何も無いと評価する様子だ 「働かないでも暮らせる〜な身分だ」 | けっこう⁠￣ literary (三省堂) |
+| そりゃ | そりゃ | **そりゃ⁠￣** that is<br>Other: very; extremely / of course; naturally | — | — | そりゃ⁠￣ それは<br>そ⁠＼⁠りゃ interjection · 注意をうながす声 「〜、王手！」 | そりゃ⁠￣ 「それは」の口頭語的表現<br>そ⁠＼⁠りゃ interjection · そら | そ⁠＼⁠りゃ old-fashioned, one meaning (三省堂); そりゃ⁠￣ spoken (新明解) |
+| 何の | なんの | what; what kind of; what sort of / no ...; any / adds emphasis to the preceding word / no; not at all; oh (it's nothing) | — | — | なんの⁠￣ before a noun · なにほどの<br>な⁠＼⁠んの before a noun · なんのための 「酒がなくて〜人生だ」 | なんの⁠￣ before a noun · その物事の名前について限定しないことを表わす 「〜本だか私には分からない」<br>な⁠＼⁠んの interjection · 打ち消す気持を表わす 「〜、これしき」 | — |
+| 大 | だい | **だ⁠＼⁠い** large; big; great; huge; vast; major; important; serious; severe<br>**だい⁠￣** -sized; as big as; the size of<br>Other: great; prominent; eminent; distinguished / university / large (e.g. serving size); large option / long month (i.e. having 31 days) / feces; faeces; excrement; stool | — | だ⁠＼⁠い noun, with だ/な · 形・規模・数量などの大きいこと 「声を〜にする」<br>だい⁠￣ 物を表す語の下に付いて、それとほぼ同じ大きさであることを表す 「こぶし〜の石」 | — | — | — |
+| 彼女 | かのじょ | **か⁠＼⁠のじょ** she; her<br>**かのじょ⁠￣** girlfriend<br>Other: you | — | か⁠＼⁠のじょ pronoun · 三人称の人代名詞 「〜は遅れるらしい」<br>かのじょ⁠￣ noun · 愛人、恋人である女性 「〜ができた」 | — | — | — |
+| 御免 | ごめん | I'm sorry; my apologies; excuse me; pardon me / may I come in? / permission; leave; license / dismissal; discharge / not wanting; objecting to; being fed up with; wishing to avoid | — | ごめん⁠￣ 正式に免許・認可することを、その決定を下す者を敬っていう語 「名字帯刀が〜になる」<br>ごめ⁠＼⁠ん 過失などをわびるときや許しを乞こうときに言う語 「遅くなって〜」 | ごめん⁠￣ noun · 認められていること 「天下〜の通行手形」<br>ごめ⁠＼⁠ん interjection · 人の家をたずねたとき、許可を求めるとき、別れるときなどの、軽い／いばったあいさつ 「では、これにて〜」 | — | ごめん⁠￣ old-fashioned, one meaning (三省堂); ごめ⁠＼⁠ん old-fashioned (三省堂) |
+| これこれ | これこれ | this and that; such and such | — | — | これ⁠＼⁠これ pronoun · 多くのものごとを一つ一つとりあげる代わりに言うことば 「理由は〜だ」<br>こ⁠＼⁠れ こ⁠＼⁠れ interjection · 目下の人に注意をするときなどに使う呼びかけのことば | — | こ⁠＼⁠れ こ⁠＼⁠れ spoken (三省堂) |
+| 雑 | ざつ | **ざつ⁠￣** rough; crude; sloppy; messy<br>**ざ⁠＼⁠つ** miscellaneous | ざつ⁠￣ 「〜な字」<br>ざ⁠＼⁠つ 「分類できないもの」 | — | ざつ⁠￣ with だ/な · 整頓されていないようす 「〜に散らかった部屋」<br>ざ⁠＼⁠つ noun · 何かの基準ではっきりと分類することができないもの 「〜の部」 | ざ⁠＼⁠つ 一定の基準で分類した時、どの項目にもはいらないこと 「〜の部」<br>ざつ⁠￣ with だ/な · 細かな所まで注意が行き届いていない様子だ 「〜な扱いをする」 | — |
+| いらっしゃい | いらっしゃい | **いらっしゃ⁠＼⁠い** come; go; stay<br>**いらっしゃい⁠￣** welcome | — | — | いらっしゃ⁠＼⁠い 動詞・補助動詞「いらっしゃる」の命令形 「こっちへ〜」<br>いらっしゃい⁠￣ interjection · たずねてきた人をむかえ入れるときのあいさつ 「やあ、〜」 | — | いらっしゃい⁠￣ spoken, one meaning (三省堂); いらっしゃい⁠￣ slang/informal, one meaning (三省堂) |
+| 何々・何何 | なになに | what / so-and-so; such and such; something (or other) / what?; wait; hang on / well, well; let's see / no; oh (not at all); please; there, there | — | — | なに⁠＼⁠なに pronoun · ことばをぼかして言うことば 「必要なものは〜と書き出す」<br>な⁠＼⁠になに interjection · もっとよく知りたくて発することば 「〜、値上げのお知らせ？」 | なに⁠＼⁠なに / な⁠＼⁠になに pronoun · 具体的な名をあげるかわりに、幾つかの物がそこにあることを表わす 「必要なものは〜と書き出しなさい」<br>な⁠＼⁠になに interjection · 相手の言葉をそのまま了解出来ずに いぶかしく思うことを表わす | な⁠＼⁠になに old-fashioned (三省堂) |
+| 直 | ちょく | direct / night duty; night watch / being on duty (in a factory); shift | — | — | — | ちょ⁠＼⁠く 正しいこと 「〜を〜とする」<br>ちょく⁠￣ / ちょ⁠＼⁠く with だ/な · 率直で人の言うことなどに従順に従う様子だ 「〜な人」 | ちょく⁠￣ old-fashioned, one meaning (新明解) |
+| 野生 | やせい | **やせい⁠￣** wild / growing wild; living in the wild | — | — | やせい⁠￣ noun · 自然の中に生活する／生えること 「〜植物」<br>や⁠＼⁠せい pronoun | — | や⁠＼⁠せい literary (三省堂) |
+| アロハ | アロハ | aloha / aloha shirt | ア⁠＼⁠ロハ / アロ⁠＼⁠ハ 「アロハシャツの略」<br>アロ⁠＼⁠ハ / ア⁠＼⁠ロハ 「〜とあいさつする」 | — | アロ⁠＼⁠ハ interjection 「ようこそ」 「さようなら」などに使う、ハワイのあいさつ語<br>ア⁠＼⁠ロハ noun · short for アロハシャツ | アロ⁠＼⁠ハ interjection · 「ようこそ」<br>ア⁠＼⁠ロハ / アロ⁠＼⁠ハ 上着として着る、色や模様の はでなシャツ | — |
 
-- **Titles** like 先生 and 部長 don’t change the name’s accent, and keep their own. (NotOrange, “Other Tidbits”)
-- **さん, くん, ちゃん, 様** don’t change the accent. See [14.10 Naming](#1410-naming).
-- **Companies and groups** follow the noun rules. (新明解 rule 28, p. 40)
-- **Shortened names:** 2 moras drop after the first mora. 3–4 moras are flat. (新明解 rule 29, pp. 40–41)
+### 20.6 Before だ, の, な, に or と
+
+The accent changes only before certain small words. 16 words in all.
+
+| Word | Reading | Meaning | NHK | 大辞泉 | 三省堂 | 新明解 | Note |
+|---|---|---|---|---|---|---|---|
+| 大事 | だいじ | **だいじ⁠￣ / だいじ⁠＼⁠** important; serious; crucial<br>**だ⁠＼⁠いじ / だいじ⁠＼⁠** serious matter; major incident; matter of grave concern; crisis<br>Other: valuable; precious / great undertaking; great enterprise; great thing / safe; OK | だいじ⁠￣ / だいじ⁠＼ 「〜なこと」<br>だ⁠＼⁠いじ / だいじ⁠＼ 「お家の〜」 | だ⁠＼⁠いじ noun · 重大な事柄 「国家の〜」<br>だいじ⁠＼ with だ/な · 価値あるものとして、大切に扱うさま 「〜な品」 | だ⁠＼⁠いじ noun · たいへんなこと 「国家の〜」<br>だいじ⁠￣ with だ/な · 失ったり、そこなったりしないように、気をつけるようす 「〜な皿」 | だ⁠＼⁠いじ / だいじ⁠＼ 重大な事態 「〜が起こる」<br>だいじ⁠＼ / だいじ⁠￣ with だ/な · こわさないように気をつける様子だ 「からだを〜にしろ」<br>だいじ⁠￣ before な<br>だいじ⁠＼ before に | だ⁠＼⁠いじ literary, one meaning (三省堂) |
+| 嫌・イヤ・否・厭 | いや | **いや⁠￣** no<br>**いや⁠＼⁠** disliking; not wanting; unwilling (to do); reluctant<br>Other: unpleasant; disagreeable; nasty; horrible; disgusting; undesirable; unwelcome / no!; quit it!; stop! | イヤ⁠＼ 「〜だ」<br>イヤ⁠￣ / イ⁠＼⁠ヤ 「〜そうではない」 | — | いや⁠＼ noun · 承知しないこと 「〜も応もない」<br>いや⁠￣ interjection · 否定や不同意をあらわすことば 「〜、ちがいます」<br>い⁠＼⁠や strong denial | いや⁠＼ / いや⁠￣ 不承知を表わす<br>いや⁠￣ / いや⁠＼ / い⁠＼⁠や 肯定・否定の判断が未分の状態、また何か決定的な事を言いかけて結局は中途でやめたことを表わす 「〜、何でもないんですがね」<br>いや⁠＼ / いや⁠￣ / い⁠＼⁠や conjunction · すぐ前に言った数量や範囲などを打ち消し、本当は次のように言いたいのだという気持を表わす 「日本、〜世界の名作だ」<br>いや⁠＼ with だ/な · それを受け入れることに不快感を覚え、そうしなくて済むようにしたいと思う気持 「仕事が〜になる」 | いや⁠＼ literary (三省堂); いや⁠￣ spoken, one meaning (三省堂) |
+| 楽 | らく | **らく⁠＼⁠** comfort; ease; relief; (at) peace; relaxation<br>Other: easy; simple; without trouble; without hardships / (economically) comfortable / raku pottery / sukha (happiness) / final day (of a tournament); final performance (of a run) | ら⁠＼⁠く 「千秋楽。芝居の〜を迎える」<br>らく⁠＼ 「〜をする」 | らく⁠＼ noun, with だ/な · 心身に苦痛などがなく、快く安らかなこと 「気が〜になる」<br>ら⁠＼⁠く noun 「千秋楽」の略 「今日で〜を迎える」 | らく⁠＼ noun, with だ/な · きゅうくつさ・苦しみ・苦労など、精神的・肉体的ななやみがなくて、安らかなようす 「〜に勝った」<br>ら⁠＼⁠く noun · short for 千秋楽 | らく⁠＼ with だ/な · 肉体的・精神的な苦痛や負担を感じない状態になること 「両親に〜をさせる」<br>ら⁠＼⁠く 「千秋楽・楽焼き」の略 | — |
+| 様 | さま | Mr; Mrs; Miss; Ms / makes a word more polite (usu. in fixed expressions) / state; situation; appearance; manner | — | — | — | さま⁠＼ そとに現われている様子<br>さま⁠￣ in 〜にならない<br>さ⁠＼⁠ま pronoun · いとしいあの方 「田中〜」 | — |
+| 彼氏 | かれし | **かれし⁠￣** boyfriend<br>**か⁠＼⁠れし** he; him | — | か⁠＼⁠れし pronoun · 三人称の人代名詞 「〜もなかなかやるね」<br>かれし⁠￣ noun · 恋人である男性 「〜ができる」 | — | か⁠＼⁠れし pronoun 「彼」を第三者的にとらえて言う語<br>かれし⁠￣ also used for the second meaning: 恋人・婚約者などを指す婉曲表現 | — |
+| 馬鹿・莫迦 | ばか | idiot; moron; fool / stupid; foolish; dull; absurd; ridiculous / trivial; insignificant; disappointing / malfunctioning; defective; losing sensation / incredibly; unusually; exceptionally / fervent enthusiast; nut; person singularly obsessed with something / Mactra chinensis (species of trough shell) | — | — | — | ば⁠＼⁠か with だ/な · 記憶力や理解力が世間一般の人に比べてひどく劣っているととらえられること（人・様子） 「おだてに乗るほど〜ではない」<br>ばか⁠￣ in 〜にする / 〜にならない | — |
+| 式 | しき | **しき⁠＼⁠** ceremony; rite; ritual; celebration<br>Other: way; style; fashion; method; system; form; type / wedding (ceremony) / equation; formula; expression | — | — | — | しき⁠＼ 一定の順序・作法で行なう、改まった行事 「〜をあげる」<br>しき⁠￣ sense ㊁ only | — |
+| 限り・限 | かぎり | limit; limits; bounds / degree; extent; scope / the end; the last / as long as ...; as far as ...; as much as ...; to the limits of ...; all of ... / unless ... / (not) included in ...; (not) part of ... / being very much (in a certain state); extreme amount (of a feeling, etc.) / ... only (e.g. "one time only", "today only") | か⁠＼⁠ぎり / かぎり⁠＼ 「この〜にあらず」<br>かぎり⁠＼ 「〜がない」 | — | かぎり⁠＼ noun · これで終わり、というさかいめ<br>か⁠＼⁠ぎり noun · 範囲 「見わたす〜」 | か⁠＼⁠ぎり / かぎり⁠＼ その人にとってそれ以上望むことの出来ないところまで達した段階 「力強い〜だ」<br>か⁠＼⁠ぎり 限ったもの 「この場〜の話」<br>かぎり⁠＼ in 〜がある / 〜がない | — |
+| それから | それから | — | — | — | — | それから⁠￣ conjunction · その次に 「会社の帰りに銀行へ寄った。〜デパートへ行った」<br>それから⁠＼ before は / も | — |
+| 一点 | いってん | **いって⁠＼⁠ん** one point (in a game, exam, etc.); one mark<br>**い⁠＼⁠ってん** one item; one article; one piece<br>Other: point; dot; speck / one point; one matter; one detail / slightest bit; trace; speck | い⁠＼⁠ってん 「個数」<br>いって⁠＼⁠ん 「得点」 | — | いって⁠＼⁠ん 一つの点 「〜のうたがいもはさまない」<br>い⁠＼⁠ってん 品物、一つ 「〜物」 | いって⁠＼⁠ん 一つの点 「この〜に係る」<br>いってん⁠￣ before の; also as an adverb | 大辞林 also: flat as an adverb |
+| 受け・請け | うけ | popularity; favour; favor; reception / defense; defence; reputation / agreement / receiver of technique (e.g. in martial arts) / bottom (submissive partner of a homosexual relationship) | — | — | — | うけ⁠＼ 受けること 「一月十日〜の書類」<br>うけ⁠￣ in お受け | — |
+| 凸凹 | でこぼこ | unevenness; roughness; ruggedness; bumpiness / inequality; imbalance; unevenness; difference | でこぼこ⁠￣ 「〜の道，〜が目立つ」<br>で⁠＼⁠こぼこ 「道が〜している」 | — | でこぼこ⁠￣ noun, with だ/な<br>で⁠＼⁠こぼこ 表面に高低があること 「〜道」 | でこぼこ⁠￣ with だ/な · 表面に高低があって、平らでないこと 「〜な道」<br>で⁠＼⁠こぼこ before する | — |
+| 儘・侭 | まま | as (it is); remaining (in a state); keeping (the same); leaving (unchanged) / with (e.g. one's eyes closed, the light on); while (e.g. standing, alive); as / as (one pleases, one is told, etc.); according to / sic | — | — | — | まま⁠＼ 「〜にならない」<br>まま⁠￣ in 〜にならない | — |
+| 目通し・目通 | めどおし | glancing through | — | — | — | めど⁠＼⁠おし 一通り見ること 「お〜」<br>めどおし⁠￣ in お目通し | — |
+| 目零し・目零 | めこぼし | connivance; overlooking | — | — | — | めこ⁠＼⁠ぼし とがめないで、知らぬふりして過ごすこと 「お〜」<br>めこぼし⁠￣ in お目こぼし | — |
+| 彼の・彼 | あの | that; those; the | — | — | — | あの⁠￣ before a noun · 話し手・聞き手から離れて存在し、両者が共に認め得る事物を指し示すことを表わす 「〜人、林さんじゃない」<br>あの⁠＼ in あの人 | — |
+
+### 20.7 Counters
+
+These counters have a different accent for different things. Numbers 1 to 5 show the pattern.
+
+| Counter | Counting | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|---|
+| 組 | sets (靴下○組) | ひと⁠＼⁠くみ | ふた⁠＼⁠くみ | さ⁠＼⁠んくみ<br>also み⁠＼⁠くみ | よ⁠＼⁠んくみ<br>also よ⁠＼⁠くみ | ご⁠＼⁠くみ |
+| 組 | school class (○年○組) | いち⁠＼⁠くみ<br>いちく⁠＼⁠み | に⁠＼⁠くみ | さ⁠＼⁠んくみ | よ⁠＼⁠んくみ | ご⁠＼⁠くみ |
+| 選 | times elected (当選) | — | にせん⁠￣ | さんせん⁠￣ | よんせん⁠￣ | ごせん⁠￣ |
+| 選 | things chosen | — | に⁠＼⁠せん | さ⁠＼⁠んせん | よ⁠＼⁠んせん | ご⁠＼⁠せん |
+| 段 | steps of a staircase | いち⁠＼⁠だん | に⁠＼⁠だん | さ⁠＼⁠んだん<br>さんだん⁠￣ | よ⁠＼⁠んだん<br>also よだん⁠￣ | ごだん⁠￣ |
+| 段 | rank (段位) | しょだん⁠￣ | に⁠＼⁠だん | さんだん⁠￣ | よだん⁠￣ | ごだん⁠￣ |
+| 着 | clothes | いっちゃく⁠＼ | に⁠＼⁠ちゃく<br>にちゃく⁠＼ | さ⁠＼⁠んちゃく | よ⁠＼⁠んちゃく | ご⁠＼⁠ちゃく |
+| 着 | place in a race | いっちゃく⁠＼ | にちゃく⁠＼⁠<br>に⁠＼⁠ちゃく | さんちゃく⁠＼⁠<br>さ⁠＼⁠んちゃく | よんちゃく⁠＼⁠<br>よ⁠＼⁠んちゃく | ごちゃく⁠＼⁠<br>ご⁠＼⁠ちゃく |
+| 点 | items | い⁠＼⁠ってん | に⁠＼⁠てん | さ⁠＼⁠んてん | よ⁠＼⁠んてん | ご⁠＼⁠てん |
+| 点 | points scored | いって⁠＼⁠ん | にて⁠＼⁠ん | さんて⁠＼⁠ん | よんて⁠＼⁠ん | ごて⁠＼⁠ん |
+| 両 | train cars | いち⁠＼⁠りょう | に⁠＼⁠りょう | さ⁠＼⁠んりょう | よ⁠＼⁠んりょう | ご⁠＼⁠りょう |
+| 両 | old money | いちりょ⁠＼⁠う<br>いち⁠＼⁠りょう | にりょ⁠＼⁠う<br>に⁠＼⁠りょう | さんりょ⁠＼⁠う<br>さ⁠＼⁠んりょう | よんりょ⁠＼⁠う<br>よ⁠＼⁠んりょう | ごりょ⁠＼⁠う<br>ご⁠＼⁠りょう |
+
+位 and 日 differ only in a few numbers: 三位 is さ⁠＼⁠んい as a place and さ⁠＼⁠んい or さ⁠＼⁠んみ as an old court rank; 一日 is いちにち⁠＼ for a length of time and ついたち⁠＼ for the date.
+
+<sub>Source: NHK 2016. “also” = NHK accepts it (許容)</sub>
+
+<sub>Sources for 20.1–20.6: NHK 2016 · 大辞泉 · 三省堂国語辞典 · 新明解国語辞典. Notes marked 大辞林 are from that dictionary. Meanings: JMdict.</sub>
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
