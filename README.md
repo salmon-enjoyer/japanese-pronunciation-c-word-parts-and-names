@@ -24,7 +24,7 @@
 > [!TIP]
 > For counters and suffixes, read the general patterns first: [12.5 General Patterns](#125-general-patterns) and [14.6 General Patterns](#146-general-patterns).
 
-**The guide has four parts:** [A. Pronunciation](https://github.com/salmon-enjoyer/japanese-pronunciation-a-sounds) · [B. Word accent](https://github.com/salmon-enjoyer/japanese-pronunciation-b-word-accent) · **C. Word parts and names** · [D. Phrases and sentences](https://github.com/salmon-enjoyer/japanese-pronunciation-d-phrases-and-sentences)
+**The guide has four parts** (🔒 = private for now while it is being reworked): A. Pronunciation 🔒 · [B. Word accent](https://github.com/salmon-enjoyer/japanese-pronunciation-b-word-accent) · **C. Word parts and names** · D. Phrases and sentences 🔒
 
 ---
 
