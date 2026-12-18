@@ -10,7 +10,7 @@ Every word of NHK, 大辞泉, 三省堂 and 新明解 that starts with お, ご,
 | ￣ | Flat: no drop. |
 | ⚠ | The word exists, but no source gives its accent. Only the reading is shown. |
 | — | Nothing in the sources. In **Base**: the word isn’t used without its prefix. |
-| (NHK, 新明解 2nd) | The dictionaries that give this accent. “2nd” means the dictionary lists it second; its main accent is the one without a number. “by use” means the dictionary gives different accents for different meanings: see [accent by use](https://github.com/salmon-enjoyer/japanese-pronunciation-b-word-accent/blob/main/ACCENT-BY-USE.md). |
+| (NHK, 新明解 2nd) | The dictionaries that give this accent. “2nd” means the dictionary lists it second; its main accent is the one without a number. “by use” means the dictionary gives different accents for different meanings: see accent by use (part B, 🔒 private for now). |
 | 🔄 | The honorific has a new meaning (base → honorific). |
 | ➕ | The honorific has its usual meaning and an extra one (base → honorific). |
 | (base) | JMdict has no entry for the honorific, so this is the meaning of the base. |

@@ -24,7 +24,7 @@
 > [!TIP]
 > For counters and suffixes, read the general patterns first: [12.5 General Patterns](#125-general-patterns) and [14.6 General Patterns](#146-general-patterns).
 
-**The guide has four parts** (🔒 = private for now while it is being reworked): A. Pronunciation 🔒 · [B. Word accent](https://github.com/salmon-enjoyer/japanese-pronunciation-b-word-accent) · **C. Word parts and names** · D. Phrases and sentences 🔒
+**The guide has four parts** (🔒 = private for now while it is being reworked): A. Pronunciation 🔒 · B. Word accent 🔒 · **C. Word parts and names** · D. Phrases and sentences 🔒
 
 ---
 
@@ -52,7 +52,7 @@
 | Source | Used for |
 |---|---|
 | [NHK日本語発音アクセント新辞典](https://www.amazon.co.jp/dp/4140113456) (2016) | Accents, suffix tables, and the tables of every particle, verb and adjective form (appendix, pp. 1–119) |
-| 大辞泉 第二版 · 大辞林 第四版 · 三省堂国語辞典 第八版 · 新明解国語辞典 第八版 | Accent by use ([20](https://github.com/salmon-enjoyer/japanese-pronunciation-b-word-accent#20-accent-by-use)), honorifics ([15](#15-honorifics)) and looking up words. The English in the 大辞林 and 三省堂 bilingual editions is AI-translated. |
+| 大辞泉 第二版 · 大辞林 第四版 · 三省堂国語辞典 第八版 · 新明解国語辞典 第八版 | Accent by use (20, part B 🔒), honorifics ([15](#15-honorifics)) and looking up words. The English in the 大辞林 and 三省堂 bilingual editions is AI-translated. |
 | [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) — EDRDG | English meanings |
 | [Namegen](https://namegen.jp/) | Names |
 | [Jiten](https://jiten.moe) word frequency lists (Global and 日常) | Picking common words for examples |
@@ -638,7 +638,7 @@ Short units drop right before the unit (三キロ さ＼んキロ); longer ones 
 | ～京 | ＼けい (NotOrange) | 10^16; 10,000,000,000,000,000; ten quadrillion | — |
 | ～垓 | ＼がい (NotOrange) | 10^20; 100,000,000,000,000,000,000; hundred quintillion | — |
 | ～. | ＼◯てん (NotOrange) | decimal point | ◯ is the sound right before てん (NotOrange) |
-| ～番 | ＼ばん (NHK) | counts: numbers in an order, turns; bouts (Tofugu) | Exceptions: 3 さんばん￣, 4 よ＼んばん / よばん￣ (also), 5 ごばん￣, 7 なな＼ばん / しち＼ばん (also), 9 きゅ＼うばん / くばん￣ (also)<br>Other dictionaries: 一番 いち＼ばん (大辞泉 by use, 三省堂 by use, 新明解 by use) / いちばん￣ (大辞泉 by use, 三省堂 by use, 新明解 by use); 一一八番 ひゃくじゅうはち＼ばん (三省堂); 二番 に＼ばん (新明解); 十八番 じゅうはち＼ばん (大辞泉, 三省堂, 新明解); 千番 せ＼んばん (大辞泉)<br>三番 also さ＼んばん (NotOrange)<br>一番 いち＼ばん = “number one”, いちばん￣ = “the most” ([all four dictionaries](https://github.com/salmon-enjoyer/japanese-pronunciation-b-word-accent/blob/main/ACCENT-BY-USE.md)) |
+| ～番 | ＼ばん (NHK) | counts: numbers in an order, turns; bouts (Tofugu) | Exceptions: 3 さんばん￣, 4 よ＼んばん / よばん￣ (also), 5 ごばん￣, 7 なな＼ばん / しち＼ばん (also), 9 きゅ＼うばん / くばん￣ (also)<br>Other dictionaries: 一番 いち＼ばん (大辞泉 by use, 三省堂 by use, 新明解 by use) / いちばん￣ (大辞泉 by use, 三省堂 by use, 新明解 by use); 一一八番 ひゃくじゅうはち＼ばん (三省堂); 二番 に＼ばん (新明解); 十八番 じゅうはち＼ばん (大辞泉, 三省堂, 新明解); 千番 せ＼んばん (大辞泉)<br>三番 also さ＼んばん (NotOrange)<br>一番 いち＼ばん = “number one”, いちばん￣ = “the most” (all four dictionaries; see part B, 🔒 private for now) |
 | ～ドル | ＼ドル (NHK) | dollar | — |
 | ～センチ | セ＼ンチ (NHK) | centimeter; centimetre | Exceptions: 1 いっセ＼ンチ, 8 はっセ＼ンチ, 10 じっセ＼ンチ / じゅっセ＼ンチ |
 | ～キロ | ＼キロ (NHK) | kilogram; kilogramme | Exceptions: 6 ろ＼っキロ, 10 じ＼っキロ / じゅ＼っキロ |
@@ -2773,7 +2773,7 @@ Counted over the [full list](HONORIFICS.md): 814 words with お, ご or み whos
 
 ### 15.8 Full list
 
-All 1,963 words, in kana order: [Honorifics: the full list](HONORIFICS.md). Words whose accent depends on use are in [section 20](https://github.com/salmon-enjoyer/japanese-pronunciation-b-word-accent#20-accent-by-use).
+All 1,963 words, in kana order: [Honorifics: the full list](HONORIFICS.md). Words whose accent depends on use are in section 20 (part B, 🔒 private for now).
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -2793,7 +2793,7 @@ Accent of people, places and companies. People from a place may say its name dif
 | 3-mora prefectures | Mostly a drop after the first mora | 愛知 あ＼いち<br>秋田 あ＼きた<br>岩手 い＼わて<br>京都 きょ＼うと<br>群馬 ぐ＼んま<br>富山 と＼やま |
 | 4 moras | Often a drop after the second mora | 青森 あお＼もり<br>岡山 おか＼やま<br>神奈川 かな＼がわ<br>山梨 やま＼なし<br>静岡 しず＼おか<br>福岡 ふく＼おか |
 | | Or flat | 東京 とうきょう￣<br>大阪 おおさか￣<br>横浜 よこはま￣<br>札幌 さっぽろ￣<br>新宿 しんじゅく￣ |
-| Foreign, in katakana | Like loanwords. See [6.4](https://github.com/salmon-enjoyer/japanese-pronunciation-b-word-accent#64-loanwords-外来語). | — |
+| Foreign, in katakana | Like loanwords. See 6.4 in part B (🔒 private for now). | — |
 
 **With an ending**
 
